@@ -31,7 +31,12 @@ _PUNISHMENT_CUE = re.compile(
     r"liable to (?:imprisonment|death))\b",
     re.I,
 )
-_NAMED_OFFENCE = re.compile(r"\b(murder|theft|robbery|culpable homicide|rape|trespass)\b", re.I)
+_NAMED_OFFENCE = re.compile(
+    r"\b(murder|theft|robbery|culpable homicide|rape|trespass|defamation|"
+    r"criminal breach of trust|criminal intimidation|assault|hurt|grievous hurt|"
+    r"mischief|forgery|cheating|wrongful restraint|wrongful confinement)\b",
+    re.I,
+)
 _EXCEPTION_CUE = re.compile(
     r"\b(?:exception|defen[cs]e|justification|not an offence if|not murder if|"
     r"private defence|private defense|provocation)\b",
@@ -39,7 +44,8 @@ _EXCEPTION_CUE = re.compile(
 )
 _PROCEDURE_CUE = re.compile(
     r"\b(?:admissible|admitted in evidence|admit(?:ted|s)? in evidence|"
-    r"procedure|appeal|bail|trial|filing|jurisdiction|limitation)\b",
+    r"procedure|appeal|bail|trial|filing|jurisdiction|limitation|confession|"
+    r"burden of proof|whoever desires|suit)\b",
     re.I,
 )
 _LEGAL_RULE_CUE = re.compile(r"\b(?:means|shall|must|may be|is defined|constitutes)\b", re.I)
@@ -74,8 +80,10 @@ def _has_named_offence_relation(text: str, offence: str) -> bool:
     # Require a direct “commits <offence> … shall be punished” structure.
     # Mere co-occurrence of a crime name and a punishment phrase is ambiguous.
     escaped = re.escape(offence)
+    if offence.casefold() == "defamation":
+        return bool(re.search(r"\bwhoever\s+defames\b.{0,100}\bshall be punished\b", text, re.I | re.S))
     pattern = re.compile(
-        rf"\bcommits\s+(?:the\s+)?{escaped}\b.{{0,100}}\bshall be punished\b",
+        rf"\bcommits\s+(?:(?:the\s+)?offence\s+of\s+)?(?:the\s+)?{escaped}\b.{{0,100}}\bshall be punished\b",
         re.I | re.S,
     )
     return bool(pattern.search(text))

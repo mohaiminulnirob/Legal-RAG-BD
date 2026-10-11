@@ -39,6 +39,12 @@ class NextActionTests(unittest.TestCase):
         self.assertEqual(result.clarification_targets, ("whether the act was intentional",))
         self.assertEqual(result.clarification_attempt, 1)
 
+    def test_explicit_missing_user_fact_clarifies_even_when_statute_evidence_is_supported(self):
+        state = NextActionState(missing_user_facts=("the circumstances of the act",))
+        result = decide_next_action(assessment(SufficiencyStatus.SUPPORTED), state)
+        self.assertEqual(result.action, NextAction.CLARIFY)
+        self.assertEqual(result.clarification_targets, ("the circumstances of the act",))
+
     def test_unsupported_gets_bounded_retry(self):
         state = NextActionState(retrieval_attempts=1, max_retrieval_attempts=2)
         result = decide_next_action(assessment(SufficiencyStatus.UNSUPPORTED), state)
@@ -61,6 +67,20 @@ class NextActionTests(unittest.TestCase):
             requires_clarification=True,
         )
         result = decide_next_action(empty)
+        self.assertEqual(result.action, NextAction.RETRIEVE_MORE)
+
+    def test_uncertain_low_support_with_candidates_gets_bounded_retrieval_retry(self):
+        partial = EvidenceAssessment(
+            step_id="step-1",
+            status=SufficiencyStatus.UNCERTAIN,
+            evidence_count=5,
+            relevant_evidence_ids=(),
+            missing_requirements=("punishment_provision",),
+            support_signals=(),
+            reason_codes=(SufficiencyReasonCode.MISSING_REQUIRED_EVIDENCE,),
+            requires_clarification=False,
+        )
+        result = decide_next_action(partial)
         self.assertEqual(result.action, NextAction.RETRIEVE_MORE)
 
     def test_uncertain_with_explicit_critical_fact_missing_clarifies(self):

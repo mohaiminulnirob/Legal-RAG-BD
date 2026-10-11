@@ -1,0 +1,42 @@
+{
+  "report_schema_version": "1.0",
+  "dataset_version": "1.0.1-pilot",
+  "query_count": 55,
+  "categories": {
+    "ambiguous_scenario": 3,
+    "case_application": 1,
+    "competing_provisions": 1,
+    "direct_legal_lookup": 21,
+    "evidence_grounded_retrieval": 9,
+    "evidence_question": 1,
+    "insufficient_evidence": 2,
+    "missing_facts": 2,
+    "multi_step_case": 5,
+    "multi_step_procedural": 1,
+    "out_of_scope": 3,
+    "procedural_question": 6
+  },
+  "validation": {
+    "status": "passed",
+    "checks": [
+      "required fields and labels",
+      "unique query IDs and step IDs",
+      "step dependencies reference earlier steps",
+      "annotation consistency including explicit clarification facts",
+      "out-of-scope items contain no legal reasoning steps",
+      "evidence chunk IDs and metadata match the selected corpus"
+    ],
+    "corpus_references_valid": true
+  },
+  "inputs": {
+    "benchmark": "data\\benchmark\\reasoning_queries.json",
+    "benchmark_sha256": "c33ae9162f58ad9aa7c176dc49d902751e06ae5a0420d9ff19b26c0a3745825f",
+    "corpus": "data\\processed\\legal_sections_v2.json",
+    "corpus_sha256": "c8e663650ba83d3076fa25b052ddd2644cf4acbee8454eaa0eb1dd79f976d00b"
+  },
+  "annotation_limits": {
+    "legal_review": "pending",
+    "corpus_matching_is_not_legal_validation": true,
+    "sample_is_a_development_pilot_not_a_statistically_sufficient_test_set": true
+  }
+}

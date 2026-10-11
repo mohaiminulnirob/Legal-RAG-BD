@@ -3,11 +3,11 @@
 This is the living implementation record for the Bangladesh Legal RAG project.
 Update it whenever code, dependencies, data artifacts, tests, or project structure change.
 
-Last updated: 2026-09-26
+Last updated: 2026-10-11
 
 ## Current phase
 
-**Phase 14 - End-to-end adaptive reasoning orchestration: complete**
+**Phase 16 - Corrected comparison complete; Phase 15 pilot frozen, independent legal-domain review pending**
 
 Phase 8 conventional baseline remains available as the comparison system.
 
@@ -43,6 +43,9 @@ Phase 8 conventional baseline remains available as the comparison system.
 | 2026-09-25 | Phase 12 next-action policy | Added a pure deterministic policy mapping per-step Phase 11 assessments and bounded execution state to continue, retrieve more, clarify, acknowledge uncertainty, or stop. Clarification requires explicitly identified missing user facts. | 12 policy tests pass; the Phase 9-12 targeted suite passes. |
 | 2026-09-26 | Phase 13 clarification and uncertainty handling | Added deterministic clarification question construction, bounded evidence-based uncertainty acknowledgements, and immutable versioned execution state. Phase 12 remains the sole action selector; no end-to-end loop or LLM phrasing was added. | 16 Phase 13 tests and 52 combined Phase 9-13 tests pass. |
 | 2026-09-26 | Phase 14 adaptive reasoning orchestration | Connected analysis, planning, per-step retrieval, sufficiency, next-action policy, clarification, uncertainty, bounded retries, dependency order, resumable state, and terminal-only optional answer generation. | Nine orchestrator integration tests and 61 combined Phase 9-14 tests pass. |
+| 2026-10-11 | Phase 15 adaptive reasoning benchmark construction | Added a 55-query pilot with reasoning steps/dependencies, corpus-linked provisions, sufficiency, clarification, uncertainty, support labels, provenance, and per-item review status. Added annotation guidelines, a dataset card, and a validating loader. Existing 36-query retrieval benchmark left unchanged. | Benchmark loader verifies schema, annotation consistency, and citation metadata against the v2 corpus; focused validation tests pass. Independent legal-domain review remains pending. |
+| 2026-10-11 | Phase 15 pilot freeze and Phase 16 evaluator | Validator errors now include query IDs and field paths; added a frozen validation report with category counts and SHA-256 hashes. Added a same-query Phase 8/14 evidence and deterministic-outcome comparison runner. | Ten benchmark/comparison unit tests pass. Initial 55-query comparison completed with local indexes and no answer-generation API. |
+| 2026-10-11 | Phase 16 evaluator audit and Phase 14 failure debugging | Split initial retrieval, per-step retrieval, final evidence coverage, retrieval cost, outcome labels, and failure-stage reporting. Fixed direct legal lookup planning, procedural/contract query classification, narrow provision sufficiency matches, and explicit missing-fact action priority. Clarification cases depending on external fact annotations are flagged as unobservable when those facts are not supplied. | Corrected 55-query comparison completed as version 1.1 on benchmark 1.0.1; focused regression/evaluator tests pass. Historical comparison remains unchanged. Independent legal review remains pending. |
 
 ## Current project artifacts
 
@@ -76,6 +79,15 @@ Phase 8 conventional baseline remains available as the comparison system.
 | `src/reasoning/execution_state.py` | Versioned state for query, plan, active step, bounded attempts, user facts, assessments, and action history. | Implemented and verified; immutable updates and JSON serialization. |
 | `src/reasoning/orchestrator.py` | Bounded end-to-end reasoning loop with clarification pause/resume, uncertainty terminal handling, and optional final LLM generation. | Implemented and verified with injectable retrieval/LLM interfaces. |
 | `tests/test_orchestrator.py` | Multi-step, retrieval budget, clarification/resume, uncertainty, and terminal-generation orchestration coverage. | Eight tests pass. |
+| `data/benchmark/reasoning_queries.json` | Pilot benchmark for adaptive legal reasoning behavior. | 55 annotated scenarios; corpus references structurally checked; independent legal review pending. |
+| `data/benchmark/reasoning/annotation_guidelines.md`, `dataset_card.md` | Annotation protocol, dataset provenance, intended use, and limitations. | Added; review workflow and pending validation status documented. |
+| `src/evaluation/reasoning_benchmark.py` | Loads and validates the reasoning benchmark, decision labels, dependencies, and corpus references. | Implemented; CLI reports corpus match and review state. |
+| `tests/test_reasoning_benchmark.py` | Pilot size/categories, schema, unique IDs, dependencies, annotation consistency, and corpus provenance coverage. | Focused tests pass. |
+| `data/benchmark/reasoning/validation_report.json` | Frozen Phase 15 structural/source validation summary and input hashes. | Generated by the benchmark validator; qualified legal review remains pending. |
+| `src/evaluation/reasoning_comparison.py` | Runs matched Phase 8 retrieval and Phase 14 orchestration; scores evidence and deterministic outcome labels. | Implemented; results are limited to the measures in the report. |
+| `tests/test_reasoning_comparison.py` | Evidence metric and comparison report checks. | Passing. |
+| `data/benchmark/reasoning/results/phase16_comparison.json` | Historical Phase 16 comparison using the original pooled/truncated evidence metric. | Preserved unchanged for audit; superseded methodologically by the corrected report. |
+| `data/benchmark/reasoning/results/phase16_comparison_corrected.json` | Corrected Phase 16 comparison, per-query traces, and failure analysis. | Complete: 55 matched queries; separate initial, per-step, final-coverage, cost, and outcome metrics; legal review pending. |
 | `tests/test_clarification.py`, `tests/test_uncertainty.py`, `tests/test_execution_state.py` | Phase 13 request, uncertainty, bounded-state, and serialization coverage. | 16 tests pass. |
 | `tests/test_next_action.py` | Supported, partial, unsupported, uncertain, budget, clarification, stop, validation, and serialization policy coverage. | Ten tests pass. |
 | `data/processed/legal_sections_v2.json` | Corrected section labels with stable source positions and chunk IDs. | Generated; 35,633 valid records. |
@@ -142,6 +154,51 @@ The source act number cannot serve as a unique identifier because it may be reus
 
 ## Retrieval evaluation results
 
+## Phase 16 adaptive reasoning comparison
+
+The original `phase16_comparison.json` is preserved as a historical run. Its pooled
+adaptive evidence was truncated to five records, which did not compare like-for-like
+with the baseline. The corrected run is
+`data/benchmark/reasoning/results/phase16_comparison_corrected.json` (comparison
+version 1.1, benchmark version 1.0.1-pilot). It keeps distinct measures rather
+than combining first-call, multi-step, and post-retry evidence.
+
+Initial retrieval compares the Phase 8 query-level top five with the first
+retrieval call made by Phase 14. Evidence averages include the 52 queries with
+gold evidence. Final coverage is the union of all final evidence attached to
+adaptive steps after retries, with no top-five truncation. Per-step metrics
+match expected and system steps by issue type and occurrence order; this is an
+approximation, not semantic equivalence.
+
+| Measure | Phase 8 baseline | Phase 14 adaptive |
+| --- | ---: | ---: |
+| Initial mean Recall@5 | 0.759615 | 0.785256 |
+| Initial mean Precision@5 | 0.176923 | 0.180769 |
+| Initial Hit@5 | 0.807692 | 0.865385 |
+| Retrieval calls | 55 | 74 |
+| Returned records | 275 | 465 |
+
+Adaptive final evidence coverage over 52 evidence-evaluable queries is mean
+Recall 0.801282, mean Precision 0.165865, and Hit 0.865385. Its 62 matched
+reasoning steps have mean first-call Recall@5 0.413978 and final per-step
+coverage 0.430108. Adaptive retrieval returned 337 unique records overall
+(6.127 unique records per query on average), compared with 275 for the baseline.
+These figures answer different questions and should not be collapsed into one
+comparison score.
+
+Raw outcome-label accuracy against annotations is 0.781818. Evidence-conditioned
+outcome accuracy is 0.472727 (0.530612 on the information-comparable subset).
+The latter changes expected `answer` to `uncertainty` when no annotated evidence
+was retrieved. Six clarification cases depend on externally annotated missing
+facts that were not supplied to the system; those cases are marked
+unobservable for evaluating the system's current fact-detection behavior. The
+failure report groups all queries by expected/predicted outcome, category, and
+failure stage. Phase 8 answer quality is not scored, and none of these pilot
+metrics establish comparative legal reasoning quality.
+
+The benchmark has not received independent legal-domain review and is neither
+held out nor statistically powered. Treat the results as development diagnostics,
+not legal-correctness claims.
 | Retriever | Recall@5 | Recall@10 | MRR |
 | --- | ---: | ---: | ---: |
 | BM25 | 0.694444 | 0.833333 | 0.541545 |
@@ -153,11 +210,11 @@ These results are from the initial 36-query benchmark. Hybrid RRF is the stronge
 
 ## Deferred work
 
-- Benchmark construction and comparative evaluation remain for Phases 15-17.
+- Phase 17 ablation/error analysis remains deferred until independent legal-domain review of the Phase 15 annotations. Corrected Phase 16 findings are development diagnostics, not legal-correctness claims.
 
 ## Next implementation task
 
-Phase 15: construct a benchmark for adaptive reasoning decisions, clarification quality, uncertainty handling, and end-to-end outcomes.
+Phase 17: after independent legal-domain review, analyze the corrected Phase 16 failure traces and run ablations for clarification, sufficiency assessment, adaptive retrieval, and uncertainty handling.
 
 ## Update rule
 

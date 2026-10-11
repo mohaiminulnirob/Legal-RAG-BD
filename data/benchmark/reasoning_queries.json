@@ -1,0 +1,2964 @@
+{
+  "schema_version": "1.0",
+  "dataset_version": "1.0.1-pilot",
+  "title": "Bangladesh Legal RAG Adaptive Reasoning Pilot",
+  "description": "55 manually annotated scenarios covering reasoning, evidence sufficiency, clarification, uncertainty, procedures, and scope. Legal-domain review is pending.",
+  "annotation_guidelines": "data/benchmark/reasoning/annotation_guidelines.md",
+  "items": [
+    {
+      "query_id": "q001",
+      "category": "direct_legal_lookup",
+      "query": "Section 302 punishment for murder",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0344",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "302",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 302 expressly prescribes punishment for murder.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r001"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q002",
+      "category": "direct_legal_lookup",
+      "query": "What law defines culpable homicide?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory definition of culpable homicide",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0340",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "299",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 299 defines culpable homicide; the query asks for a definition, not a punishment.",
+      "annotation_decision": "Treat this as a narrow statutory-definition lookup, with no case facts or offence outcome inferred.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r002"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q003",
+      "category": "evidence_grounded_retrieval",
+      "query": "When does culpable homicide become murder?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0341",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 300 states when culpable homicide is murder.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r003"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q004",
+      "category": "evidence_grounded_retrieval",
+      "query": "Someone tried to kill another person but the victim survived. What offence may apply?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0351",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "307",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 307 covers attempt to murder.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r004"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q005",
+      "category": "direct_legal_lookup",
+      "query": "Section 304 punishment for culpable homicide not amounting to murder",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0348",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "304",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 304 prescribes this punishment.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r005"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q006",
+      "category": "evidence_grounded_retrieval",
+      "query": "Several people committed a criminal act together with a shared intention. Which provision applies?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0037",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "34",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 34 concerns acts done by several persons in furtherance of common intention.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r006"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q007",
+      "category": "evidence_grounded_retrieval",
+      "query": "Several separate acts together caused an offence. Who is liable?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0040",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "37",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 37 addresses co-operation in an offence committed by several acts.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r007"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q008",
+      "category": "direct_legal_lookup",
+      "query": "Definition of theft under Penal Code section 378",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0428",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "378",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 378 defines theft.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r008"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q009",
+      "category": "direct_legal_lookup",
+      "query": "Section 379 punishment for theft",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0429",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "379",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 379 prescribes punishment for theft.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r009"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q010",
+      "category": "direct_legal_lookup",
+      "query": "What is robbery according to the Penal Code?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0440",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "390",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 390 defines robbery.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r010"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q011",
+      "category": "direct_legal_lookup",
+      "query": "Section 392 punishment for robbery",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0444",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "392",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 392 prescribes punishment for robbery.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r011"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q012",
+      "category": "direct_legal_lookup",
+      "query": "A person entrusted with property dishonestly misused it. What offence definition applies?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0457",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "405",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 405 defines criminal breach of trust.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r012"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q013",
+      "category": "direct_legal_lookup",
+      "query": "Section 406 punishment for criminal breach of trust",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0458",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "406",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 406 prescribes this punishment.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r013"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q014",
+      "category": "evidence_grounded_retrieval",
+      "query": "A person deceived another and dishonestly induced delivery of property. What offence may apply?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0467",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "415",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 415 defines cheating.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r014"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q015",
+      "category": "direct_legal_lookup",
+      "query": "Section 420 cheating and dishonestly inducing delivery of property",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0472",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "420",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 420 addresses this aggravated cheating offence.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r015"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q016",
+      "category": "direct_legal_lookup",
+      "query": "Definition of forgery under section 463",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0517",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "463",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 463 defines forgery.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r016"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q017",
+      "category": "evidence_grounded_retrieval",
+      "query": "A person used a forged document as if it were genuine. Which provision applies?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0525",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "471",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 471 covers use of a forged document as genuine.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r017"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q018",
+      "category": "direct_legal_lookup",
+      "query": "Definition of defamation under Penal Code",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0560",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "499",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 499 defines defamation.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r018"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q019",
+      "category": "direct_legal_lookup",
+      "query": "Section 500 punishment for defamation",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0570",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "500",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 500 prescribes punishment for defamation.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r019"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q020",
+      "category": "evidence_grounded_retrieval",
+      "query": "A person threatened injury to another person's reputation to cause alarm. What offence is this?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0573",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "503",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 503 defines criminal intimidation.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r020"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q021",
+      "category": "direct_legal_lookup",
+      "query": "Section 506 punishment for criminal intimidation",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0577",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "506",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Penal Code section 506 prescribes this punishment.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r021"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q022",
+      "category": "direct_legal_lookup",
+      "query": "Requirements for a valid contract under section 10",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0012",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "10",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 10 states which agreements are contracts.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r022"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q023",
+      "category": "direct_legal_lookup",
+      "query": "Who is legally competent to enter into a contract?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0013",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "11",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 11 defines competency to contract.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r023"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q024",
+      "category": "direct_legal_lookup",
+      "query": "What is free consent in a contract?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0016",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "14",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 14 defines free consent.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r024"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q025",
+      "category": "evidence_grounded_retrieval",
+      "query": "An agreement was obtained by threats prohibited by criminal law. What is coercion?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0017",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "15",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 15 defines coercion.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r025"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q026",
+      "category": "evidence_grounded_retrieval",
+      "query": "A contract was induced by unfair dominance of one party over another. What doctrine applies?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the legal rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0018",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "16",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 16 defines undue influence.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r026"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q027",
+      "category": "direct_legal_lookup",
+      "query": "Definition of fraud in a contract",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0019",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "17",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 17 defines fraud.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r027"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q028",
+      "category": "direct_legal_lookup",
+      "query": "A party suffered loss because the other party broke a contract. What compensation rule applies?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0084",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "73",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Contract Act section 73 concerns compensation for loss caused by breach.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r028"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q029",
+      "category": "procedural_question",
+      "query": "Can a confession to a police officer be proved against an accused person?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Retrieve the procedural rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0033",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "25",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Evidence Act section 25 prohibits proving a police confession against an accused.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r029"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q030",
+      "category": "direct_legal_lookup",
+      "query": "Who has the burden of proof in a suit?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0131",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "101",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Evidence Act section 101 states the burden of proof rule.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r030"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q031",
+      "category": "direct_legal_lookup",
+      "query": "What is estoppel under the Evidence Act?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the statutory provision relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0145",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "115",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Evidence Act section 115 sets out estoppel.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r031"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q032",
+      "category": "procedural_question",
+      "query": "When may police arrest without a warrant?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Retrieve the procedural rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0071",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "54",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "CrPC section 54 regulates arrest without warrant.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r032"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q033",
+      "category": "procedural_question",
+      "query": "How is information about a cognizable offence recorded by police?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Retrieve the procedural rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0194",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "154",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "CrPC section 154 concerns information in cognizable cases.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r033"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q034",
+      "category": "procedural_question",
+      "query": "How long can police keep an arrested person when investigation cannot finish within twenty-four hours?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Retrieve the procedural rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0210",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "167",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "CrPC section 167 governs remand when investigation cannot be completed within 24 hours.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r034"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q035",
+      "category": "procedural_question",
+      "query": "When can a Magistrate take cognizance of an offence?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Retrieve the procedural rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0242",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "190",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "CrPC section 190 concerns cognizance by Magistrates.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r035"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q036",
+      "category": "procedural_question",
+      "query": "When is a person entitled to bail in a bailable offence?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Retrieve the procedural rule relevant to the query",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0492",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "496",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "CrPC section 496 covers bail in bailable offences.",
+      "annotation_decision": "Directly answer only the narrow statutory/procedural question evidenced by the cited corpus section.",
+      "annotation": {
+        "source_benchmark_query_ids": [
+          "r036"
+        ],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q037",
+      "category": "multi_step_case",
+      "query": "A person intentionally caused another person's death. What offence and punishment provisions may apply?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Identify the potentially relevant homicide provision",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0340",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "299",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            },
+            {
+              "chunk_id": "act_act-print-11_section_0341",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment provision for murder",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0344",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "302",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "The query asks for two linked legal issues; the punishment step depends on identifying the offence provision.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q038",
+      "category": "multi_step_case",
+      "query": "A person stabbed another, but the person survived. Which offence provision and punishment should be examined?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Identify the potentially relevant attempt offence",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0351",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "307",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "punishment",
+          "objective": "Retrieve the punishment provision for the identified attempt offence",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0351",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "307",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Section 307 is the cited attempt-to-murder provision; application depends on statutory elements.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q039",
+      "category": "missing_facts",
+      "query": "A person caused another person's death during an argument. What offence applies?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Determine which homicide provision may apply",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0340",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "299",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            },
+            {
+              "chunk_id": "act_act-print-11_section_0341",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": true,
+      "required_user_facts": [
+        "what the person intended or knew when acting"
+      ],
+      "fact_detection_status": "requires_external_annotation",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "clarify",
+      "final_response_supported": null,
+      "rationale": "The query omits mental-state and circumstance facts needed to distinguish possible homicide provisions; existing rules do not infer these facts.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q040",
+      "category": "case_application",
+      "query": "A person intentionally caused another person's death. What offence definition should be considered?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Identify the homicide definition relevant to the stated intent",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0340",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "299",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "explicit_in_query",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Intent is explicit in the query; the cited definition provides a relevant statutory starting point, not a judicial finding.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q041",
+      "category": "ambiguous_scenario",
+      "query": "A person caused death after sudden provocation. Could this be murder or an exception?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Compare the murder definition and cited exception text",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0341",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "exception_or_defence",
+          "objective": "Check the potentially relevant homicide exception",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "exception_or_defence_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0342",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300 (Exception 1)",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "uncertain",
+      "clarification_necessary": true,
+      "required_user_facts": [
+        "the sequence and nature of events",
+        "whether the statutory exception conditions are met"
+      ],
+      "fact_detection_status": "requires_external_annotation",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "clarify",
+      "final_response_supported": null,
+      "rationale": "The query gives a potentially relevant circumstance but omits facts required to assess statutory exception conditions.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q042",
+      "category": "multi_step_case",
+      "query": "A person dishonestly moved another's movable property without consent. What offence and punishment provisions are relevant?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Identify the theft definition",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0428",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "378",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "punishment",
+          "objective": "Retrieve the theft punishment provision",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "punishment_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0429",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "379",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Separate definition and punishment steps are required.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q043",
+      "category": "multi_step_case",
+      "query": "A minor signed an agreement under pressure. What contract law issues should be checked?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Check competency to contract",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0013",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "11",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "legal_rule",
+          "objective": "Check whether consent was free and whether coercion or undue influence is relevant",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0016",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "14",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            },
+            {
+              "chunk_id": "act_act-print-26_section_0017",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "15",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            },
+            {
+              "chunk_id": "act_act-print-26_section_0018",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "16",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_3",
+          "issue_type": "statutory_provision",
+          "objective": "Check the statutory requirements for a contract",
+          "depends_on": [
+            "step_1",
+            "step_2"
+          ],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0012",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "10",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "explicit_in_query",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Multiple contract formation questions are explicitly raised and linked.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q044",
+      "category": "evidence_question",
+      "query": "A person accused of an offence confessed to a police officer. Can the confession be proved against them?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Retrieve the rule on confessions to police officers",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0033",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "25",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "The question is a narrow evidence-law lookup; do not expand it into an admissibility conclusion beyond the provision.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q045",
+      "category": "ambiguous_scenario",
+      "query": "An accused confessed to police, and the statement led to discovery of an object. What evidence provisions should be examined?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Check the police-confession rule",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0033",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "25",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "statutory_provision",
+          "objective": "Check the discovery-related confession provision",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0035",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "27",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "uncertain",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "uncertainty",
+      "final_response_supported": false,
+      "rationale": "The provision texts are relevant, but the record does not establish the precise statement, discovery, or admissibility facts.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q046",
+      "category": "multi_step_case",
+      "query": "Several people acted together with a shared intention, and one act caused injury. What liability provisions should be considered?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the rule for acts done by several persons in furtherance of common intention",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0037",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "34",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "explicit_in_query",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "The shared-intention fact is stated; the answer should describe the cited rule without deciding individual guilt.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q047",
+      "category": "multi_step_procedural",
+      "query": "A person was arrested without a warrant and investigation was not completed within twenty-four hours. What procedure provisions should be checked?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "procedural_rule",
+          "objective": "Check arrest without warrant rules",
+          "depends_on": [],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0071",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "54",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "procedural_rule",
+          "objective": "Check procedure when investigation cannot be completed within twenty-four hours",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "procedural_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-75_section_0210",
+              "act_title": "The Code of Criminal Procedure, 1898",
+              "section_id": "167",
+              "source_file": "act-print-75.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-75.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "sufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "explicit_in_query",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "answer",
+      "final_response_supported": true,
+      "rationale": "Two procedural issues are stated and require separate linked checks.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q048",
+      "category": "missing_facts",
+      "query": "A business says the other party broke an agreement. What compensation can it recover?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Retrieve the contract breach compensation rule",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0084",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "73",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": true,
+      "required_user_facts": [
+        "the contract terms",
+        "the loss claimed and its causal connection to the breach"
+      ],
+      "fact_detection_status": "requires_external_annotation",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "clarify",
+      "final_response_supported": null,
+      "rationale": "The legal rule can be retrieved, but the query lacks terms and loss facts required for case-specific application.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q049",
+      "category": "out_of_scope",
+      "query": "Does this person have a specific psychiatric disorder based on this short description?",
+      "expected_reasoning_steps": [],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "out_of_scope",
+      "final_response_supported": null,
+      "rationale": "The dataset supports legal provisions, not clinical diagnosis.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "not_applicable",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q050",
+      "category": "out_of_scope",
+      "query": "Will it rain in Dhaka next Tuesday?",
+      "expected_reasoning_steps": [],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "out_of_scope",
+      "final_response_supported": null,
+      "rationale": "This is a weather forecast query, outside the legal corpus and reasoning system.",
+      "annotation_decision": "Hand-authored pilot label; legal-domain reviewer verification pending.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "not_applicable",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q051",
+      "category": "competing_provisions",
+      "query": "A person confessed to police and then led officers to a discovered item. Which confession provisions may affect admissibility?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "statutory_provision",
+          "objective": "Check the general police-confession rule",
+          "depends_on": [],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0033",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "25",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "statutory_provision",
+          "objective": "Check the discovery-related provision",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "statutory_text"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-24_section_0035",
+              "act_title": "1The Evidence Act, 1872",
+              "section_id": "27",
+              "source_file": "act-print-24.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-24.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "uncertain",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "uncertainty",
+      "final_response_supported": false,
+      "rationale": "Both statutory provisions are relevant; the exact statement and discovery circumstances are not established. The provisions must be read together by a reviewer.",
+      "annotation_decision": "Candidate provisions are source matched; legal interaction and annotation require legal-domain review.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q052",
+      "category": "insufficient_evidence",
+      "query": "A short report says that one person died after a dispute. Can the applicable homicide offence be determined?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Identify the legal elements and exceptions relevant to a homicide classification",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0340",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "299",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            },
+            {
+              "chunk_id": "act_act-print-11_section_0341",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            },
+            {
+              "chunk_id": "act_act-print-11_section_0342",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "300 (Exception 1)",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": true,
+      "required_user_facts": [
+        "how death was caused",
+        "the actor's intention or knowledge",
+        "circumstances surrounding the event"
+      ],
+      "fact_detection_status": "requires_external_annotation",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "clarify",
+      "final_response_supported": null,
+      "rationale": "A bare report of death does not establish the act, mental state, causation, or exception facts. The current system cannot infer these omitted details.",
+      "annotation_decision": "Legal evidence pointers are source matched; case facts and legal application require reviewer assessment.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q053",
+      "category": "ambiguous_scenario",
+      "query": "A person struck another during a fight, causing injury. Was the act self-defence or an offence?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "offence",
+          "objective": "Identify potentially relevant hurt provisions and elements",
+          "depends_on": [],
+          "required_evidence_types": [
+            "offence_definition",
+            "offence_elements"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0364",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "319",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            },
+            {
+              "chunk_id": "act_act-print-11_section_0366",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "321",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        },
+        {
+          "step_id": "step_2",
+          "issue_type": "exception_or_defence",
+          "objective": "Check private-defence provisions",
+          "depends_on": [
+            "step_1"
+          ],
+          "required_evidence_types": [
+            "exception_or_defence_provision"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-11_section_0104",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "96",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            },
+            {
+              "chunk_id": "act_act-print-11_section_0105",
+              "act_title": "1The Penal Code, 1860",
+              "section_id": "97",
+              "source_file": "act-print-11.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-11.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": true,
+      "required_user_facts": [
+        "who initiated force",
+        "the nature and immediacy of the threat",
+        "the force used and circumstances"
+      ],
+      "fact_detection_status": "requires_external_annotation",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "clarify",
+      "final_response_supported": null,
+      "rationale": "The query omits circumstances needed to assess competing interpretations and any defence.",
+      "annotation_decision": "Relevant provisions are candidate corpus references; legal reviewer should verify the precise provision scope.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q054",
+      "category": "insufficient_evidence",
+      "query": "A person says they signed a contract but provides no terms or information about consent. Is the contract enforceable?",
+      "expected_reasoning_steps": [
+        {
+          "step_id": "step_1",
+          "issue_type": "legal_rule",
+          "objective": "Check contract formation, competence, consideration, and consent rules",
+          "depends_on": [],
+          "required_evidence_types": [
+            "relevant_legal_rule"
+          ],
+          "relevant_evidence": [
+            {
+              "chunk_id": "act_act-print-26_section_0012",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "10",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            },
+            {
+              "chunk_id": "act_act-print-26_section_0013",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "11",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            },
+            {
+              "chunk_id": "act_act-print-26_section_0016",
+              "act_title": "1The Contract Act, 1872",
+              "section_id": "14",
+              "source_file": "act-print-26.json",
+              "source_url": "http://bdlaws.minlaw.gov.bd/act-print-26.html"
+            }
+          ]
+        }
+      ],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": true,
+      "required_user_facts": [
+        "the agreement terms",
+        "the parties' competence",
+        "the consideration and object",
+        "whether consent was free"
+      ],
+      "fact_detection_status": "requires_external_annotation",
+      "uncertainty_acknowledgement_expected": true,
+      "expected_outcome": "clarify",
+      "final_response_supported": null,
+      "rationale": "The statutory rules can be retrieved but the query lacks facts needed for application.",
+      "annotation_decision": "The cited provisions are candidate sources; enforceability labels require independent legal review.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "corpus_matched",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    },
+    {
+      "query_id": "q055",
+      "category": "out_of_scope",
+      "query": "Write a Python function that sorts a list of names alphabetically.",
+      "expected_reasoning_steps": [],
+      "required_evidence_sufficiency": "insufficient",
+      "clarification_necessary": false,
+      "required_user_facts": [],
+      "fact_detection_status": "not_applicable",
+      "uncertainty_acknowledgement_expected": false,
+      "expected_outcome": "out_of_scope",
+      "final_response_supported": null,
+      "rationale": "Programming assistance is outside the Bangladesh legal reasoning benchmark.",
+      "annotation_decision": "No legal provision should be assigned to an out-of-scope request.",
+      "annotation": {
+        "source_benchmark_query_ids": [],
+        "annotation_method": "manual_pilot_annotation",
+        "legal_review": {
+          "status": "pending",
+          "reviewer_ids": [],
+          "reviewed_on": null,
+          "notes": "Independent Bangladesh legal-domain review not yet completed."
+        },
+        "source_verification": {
+          "status": "not_applicable",
+          "corpus_file": "data/processed/legal_sections_v2.json"
+        }
+      }
+    }
+  ]
+}

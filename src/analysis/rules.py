@@ -16,17 +16,21 @@ _FACT_TERMS = re.compile(
     re.I,
 )
 _LEGAL_ISSUES = re.compile(
-    r"\b(offen[cs]e|punishment|penalty|liable|liability|whether|"
+    r"\b(offen[cs]e|punishment|penalty|liable|liability|whether|provision|statute|"
     r"exception|defence|defense|bail|limitation|jurisdiction|procedure|"
     r"theft|steal|murder|crime|court|law|legal|contract|evidence|"
-    r"rights|tort|property)\b",
+    r"rights|tort|property|confession|accused|burden\s+of\s+proof|suit|"
+    r"compensation|damages|breach|agreement)\b",
     re.I,
 )
 _PROCEDURAL_TERMS = re.compile(
     r"\b(procedure|procedural|admitted|admissible|file|filing|appeal|"
-    r"bail|trial|court|evidence|limitation|jurisdiction)\b",
+    r"bail|trial|court|evidence|limitation|jurisdiction|confession|accused|"
+    r"proved|burden\s+of\s+proof|suit|arrest|warrant|remand|investigation|"
+    r"police)\b",
     re.I,
 )
+_NAMED_LEGAL_CODE = re.compile(r"\b(?:penal\s+code|evidence\s+act|contract\s+act|criminal\s+procedure\s+code)\b", re.I)
 _ISSUE_GROUPS = (
     re.compile(r"\b(offen[cs]e|theft|steal|murder|crime|tort)\b", re.I),
     re.compile(r"\b(punishment|penalty|sentence|fine)\b", re.I),
@@ -51,7 +55,7 @@ def analyze_signals(query: str) -> tuple[QueryKind, Complexity, tuple[str, ...]]
         signals.append("statute_or_section_reference")
     if _FACT_TERMS.search(query):
         signals.append("fact_pattern_language")
-    if _LEGAL_ISSUES.search(query):
+    if _LEGAL_ISSUES.search(query) or _NAMED_LEGAL_CODE.search(query):
         signals.append("legal_issue_language")
     if _PROCEDURAL_TERMS.search(query):
         signals.append("procedural_language")
@@ -63,13 +67,13 @@ def analyze_signals(query: str) -> tuple[QueryKind, Complexity, tuple[str, ...]]
     multi_issue = question_count > 1 or (issue_group_count >= 2 and has_issue_connector)
     if multi_issue:
         kind = QueryKind.MULTI_ISSUE
-    elif _FACT_TERMS.search(query):
-        kind = QueryKind.FACT_PATTERN
     elif _SECTION_TERMS.search(query):
         kind = QueryKind.SECTION_LOOKUP
     elif _PROCEDURAL_TERMS.search(query):
         kind = QueryKind.PROCEDURAL_QUESTION
-    elif _LEGAL_ISSUES.search(query):
+    elif _FACT_TERMS.search(query):
+        kind = QueryKind.FACT_PATTERN
+    elif _LEGAL_ISSUES.search(query) or _NAMED_LEGAL_CODE.search(query):
         kind = QueryKind.GENERAL_QUESTION
     else:
         kind = QueryKind.UNKNOWN

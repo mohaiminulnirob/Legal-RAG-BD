@@ -19,7 +19,14 @@ _EXCEPTION_CUES = re.compile(
     r"unless|except|provided that|subject to)\b",
     re.I,
 )
-_PROVISION_CUES = re.compile(r"\b(section|article|act\s+no\.?|under\s+which\s+section)\b", re.I)
+_PROVISION_CUES = re.compile(
+    r"\b(section|article|provision|statute|act\s+no\.?|under\s+which\s+section|"
+    r"penal\s+code|evidence\s+act|contract\s+act|criminal\s+procedure\s+code|"
+    r"confession|burden\s+of\s+proof|compensation|damages|breach|contract|"
+    r"agreement|consent|coercion|fraud|dominance|competent)\b",
+    re.I,
+)
+_DEFINITION_CUES = re.compile(r"\b(defin(?:e|es|ed|ition)|what law defines)\b", re.I)
 
 
 def _step(
@@ -51,13 +58,28 @@ def build_reasoning_plan(analysis: QueryAnalysis) -> ReasoningPlan:
     if analysis.kind is QueryKind.UNKNOWN:
         return ReasoningPlan(query=query, analysis_kind=analysis.kind.value, steps=())
 
-    offence_needed = analysis.kind in {QueryKind.FACT_PATTERN, QueryKind.MULTI_ISSUE} or bool(
-        _OFFENCE_CUES.search(query)
-    )
     punishment_needed = bool(_PUNISHMENT_CUES.search(query))
+    fact_pattern = analysis.kind in {QueryKind.FACT_PATTERN, QueryKind.MULTI_ISSUE}
+    explicit_offence_question = bool(re.search(r"\b(?:what|which)\s+offen[cs]e\b", query, re.I))
+    civil_law_cue = bool(re.search(r"\b(contract|agreement|consent|coercion|fraud|dominance|compensation|damages)\b", query, re.I))
+    offence_needed = (fact_pattern and not civil_law_cue) or explicit_offence_question or (
+        not punishment_needed
+        and analysis.kind is not QueryKind.PROCEDURAL_QUESTION
+        and not civil_law_cue
+        and bool(_OFFENCE_CUES.search(query))
+    )
     exception_needed = bool(_EXCEPTION_CUES.search(query))
     procedural_needed = "procedural_language" in analysis.signals
-    provision_needed = analysis.kind is QueryKind.SECTION_LOOKUP or bool(_PROVISION_CUES.search(query))
+    explicit_provision_reference = bool(re.search(
+        r"\b(section|article|provision|provisions|statute|penal\s+code|evidence\s+act|contract\s+act|criminal\s+procedure\s+code)\b",
+        query,
+        re.I,
+    ))
+    provision_needed = (
+        analysis.kind is QueryKind.SECTION_LOOKUP
+        or bool(_PROVISION_CUES.search(query))
+        or bool(_DEFINITION_CUES.search(query) and re.search(r"\b(?:law|act|section|article|provision|statute)\b", query, re.I))
+    ) and not punishment_needed and not (procedural_needed and not explicit_provision_reference)
 
     specs: list[tuple[IssueType, str, str, tuple[str, ...], tuple[str, ...]]] = []
     if offence_needed:

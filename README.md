@@ -292,3 +292,46 @@ python -m src.rag.baseline --query "What punishment applies for murder?" --top-k
 ```
 
 The default path uses Hybrid RRF directly. `--use-reranker` is available only for comparison experiments because it performed worse than Hybrid RRF on the initial 36-query benchmark.
+
+## Phase 15 adaptive reasoning benchmark
+
+Validate the 55-query pilot and its cited records against the corrected v2 legal
+corpus:
+
+```powershell
+python -m src.evaluation.reasoning_benchmark
+python -m unittest tests.test_reasoning_benchmark -v
+```
+
+The dataset in `data/benchmark/reasoning_queries.json` labels expected reasoning
+steps and dependencies, relevant corpus records, evidence sufficiency,
+clarification, uncertainty, and whether a final answer is supported. Annotation
+provenance and decisions are recorded per item. See
+`data/benchmark/reasoning/annotation_guidelines.md` and `dataset_card.md`.
+Current fact-detection limits are labeled explicitly: a fact absent from the
+query may still require external annotation if the system's rules cannot detect
+it. The existing 36-query retrieval benchmark is unchanged.
+
+The loader checks schema and source-record metadata; it does not validate legal
+interpretations. Independent legal-domain review remains pending, so treat this
+as a development pilot rather than a legally validated benchmark.
+
+Run the Phase 16 evidence-aware comparison over the same benchmark queries:
+
+```powershell
+$env:HF_HUB_OFFLINE = "1" # if the embedding model is already cached
+$env:TRANSFORMERS_OFFLINE = "1"
+python -m src.evaluation.reasoning_comparison
+python -m unittest tests.test_reasoning_comparison -v
+```
+
+The default run saves to
+`data/benchmark/reasoning/results/phase16_comparison_corrected.json`, preserving
+the original `phase16_comparison.json` as a historical run. It reports separate
+initial retrieval, per-step evidence, final evidence coverage, retrieval cost,
+and outcome/error-analysis metrics. The evaluator does not call an LLM. Evidence
+averages use only queries with at least one gold evidence ID. Baseline answer
+quality and legal correctness still require blinded human review. The report
+marks clarification cases whose required facts are annotated externally but
+not supplied to Phase 14. Output is checkpointed and marked `complete` only
+after the full benchmark finishes.

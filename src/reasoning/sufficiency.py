@@ -154,7 +154,10 @@ def assess_step(step: ReasoningStep) -> EvidenceAssessment:
                 reasons.append(ReasonCode.REQUIRED_TYPE_MATCH)
         else:
             missing.append(requirement)
-        if match.ambiguous_evidence_ids:
+        # Ambiguous candidate records do not negate a direct match for the
+        # requirement. Keep the step uncertain only when the retrieved pool
+        # offers cues but no directly matched evidence for that requirement.
+        if match.ambiguous_evidence_ids and not match.matched_evidence_ids:
             ambiguous = True
             signals.append(f"ambiguous_type_cue:{requirement}")
 

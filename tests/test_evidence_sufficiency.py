@@ -83,6 +83,38 @@ class EvidenceSufficiencyTests(unittest.TestCase):
         self.assertIn(ReasonCode.AMBIGUOUS_REQUIREMENT_MATCH, result.reason_codes)
         self.assertEqual(result.missing_requirements, ("punishment_provision",))
 
+    def test_ambiguous_candidates_do_not_override_a_direct_punishment_match(self) -> None:
+        current = step(
+            IssueType.PUNISHMENT,
+            ("punishment_provision",),
+            [
+                evidence("direct", "Whoever commits murder shall be punished with death or imprisonment for life."),
+                evidence("other-offence", "If death is caused, the person shall be punished with imprisonment."),
+            ],
+            query="punishment for murder",
+        )
+        result = assess_step(current)
+        self.assertEqual(result.status, SufficiencyStatus.SUPPORTED)
+        self.assertNotIn(ReasonCode.AMBIGUOUS_REQUIREMENT_MATCH, result.reason_codes)
+
+    def test_direct_defamation_punishment_relation_is_recognized(self) -> None:
+        current = step(
+            IssueType.PUNISHMENT,
+            ("punishment_provision",),
+            [evidence("defamation", "Whoever defames another shall be punished with simple imprisonment.")],
+            query="punishment under section 500 for defamation",
+        )
+        self.assertEqual(assess_step(current).status, SufficiencyStatus.SUPPORTED)
+
+    def test_offence_label_with_offence_of_phrase_matches_punishment(self) -> None:
+        current = step(
+            IssueType.PUNISHMENT,
+            ("punishment_provision",),
+            [evidence("intimidation", "Whoever commits the offence of criminal intimidation shall be punished with imprisonment.")],
+            query="punishment for criminal intimidation",
+        )
+        self.assertEqual(assess_step(current).status, SufficiencyStatus.SUPPORTED)
+
     def test_empty_and_malformed_evidence_are_uncertain(self) -> None:
         requirement = ("punishment_provision",)
         empty_result = assess_step(step(IssueType.PUNISHMENT, requirement))

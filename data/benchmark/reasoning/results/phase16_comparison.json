@@ -1,0 +1,2522 @@
+{
+  "schema_version": "1.0",
+  "query_count": 55,
+  "metrics": {
+    "phase8_baseline": {
+      "evidence_evaluable_query_count": 52,
+      "mean_recall@5": 0.7596153846153846,
+      "mean_precision@5": 0.17692307692307693,
+      "hit_rate@5": 0.8076923076923077
+    },
+    "phase14_adaptive": {
+      "evidence_evaluable_query_count": 52,
+      "mean_recall@5": 0.6352564102564102,
+      "mean_precision@5": 0.15000000000000002,
+      "hit_rate@5": 0.7307692307692307
+    },
+    "adaptive_outcome_accuracy": 0.38181818181818183,
+    "adaptive_outcome_confusion": {
+      "answer": {
+        "answer": 17,
+        "out_of_scope": 6,
+        "uncertainty": 21
+      },
+      "clarify": {
+        "answer": 4,
+        "out_of_scope": 1,
+        "uncertainty": 1
+      },
+      "out_of_scope": {
+        "out_of_scope": 3
+      },
+      "uncertainty": {
+        "out_of_scope": 1,
+        "uncertainty": 1
+      }
+    }
+  },
+  "category_counts": {
+    "ambiguous_scenario": 3,
+    "case_application": 1,
+    "competing_provisions": 1,
+    "direct_legal_lookup": 21,
+    "evidence_grounded_retrieval": 9,
+    "evidence_question": 1,
+    "insufficient_evidence": 2,
+    "missing_facts": 2,
+    "multi_step_case": 5,
+    "multi_step_procedural": 1,
+    "out_of_scope": 3,
+    "procedural_question": 6
+  },
+  "limitations": [
+    "Evidence metrics use manually assigned corpus chunk IDs; gold annotations have not received independent legal review.",
+    "Phase 8 baseline outcome accuracy and generated-answer quality are not scored because this baseline has no deterministic decision labels and answer scoring requires human review.",
+    "The current Phase 14 run receives no oracle missing-fact annotations; clarification performance measures facts surfaced by the system's existing rules only.",
+    "This is a development pilot, not a statistically sufficient or held-out test set."
+  ],
+  "per_query": [
+    {
+      "query_id": "q001",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0344"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0344",
+        "act_act-print-11_section_0351",
+        "act_act-print-11_section_0125",
+        "act_act-print-75_section_0275",
+        "act_act-print-11_section_0352"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0351",
+        "act_act-print-11_section_0344",
+        "act_act-print-11_section_0245",
+        "act_act-print-75_section_0275",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0125",
+        "act_act-print-256_section_0085"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 7
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "continue",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q002",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0340"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0343",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0041",
+        "act_act-print-11_section_0352"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0343",
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0041"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q003",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0341"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0041",
+        "act_act-print-11_section_0343",
+        "act_act-print-11_section_0340"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0041",
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0343"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q004",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0351"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0100",
+        "act_act-print-24_section_0038",
+        "act_act-print-11_section_0040",
+        "act_act-print-467_section_0043"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0100",
+        "act_act-print-11_section_0077",
+        "act_act-print-11_section_0351",
+        "act_act-print-310_section_0106"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q005",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0348"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0348",
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0041",
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0346"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0348",
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0041",
+        "act_act-print-11_section_0346",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0342"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 6
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "continue",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q006",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0037"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0038",
+        "act_act-print-11_section_0037",
+        "act_act-print-11_section_0118",
+        "act_act-print-47_section_0056",
+        "act_act-print-75_section_0058"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q007",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0040"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0038",
+        "act_act-print-11_section_0077",
+        "act_act-print-157_section_0049",
+        "act_act-print-157_section_0028"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0077",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0037",
+        "act_act-print-11_section_0038",
+        "act_act-print-157_section_0028"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q008",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0428"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0441",
+        "act_act-print-91_section_0003",
+        "act_act-print-11_section_0432",
+        "act_act-print-11_section_0429",
+        "act_act-print-11_section_0403"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-91_section_0003",
+        "act_act-print-11_section_0432",
+        "act_act-print-11_section_0441",
+        "act_act-print-11_section_0105",
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0430"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 6
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q009",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0429"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0429",
+        "act_act-print-91_section_0003",
+        "act_act-print-11_section_0432",
+        "act_act-print-11_section_0441",
+        "act_act-print-11_section_0428"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-91_section_0003",
+        "act_act-print-11_section_0429",
+        "act_act-print-11_section_0122",
+        "act_act-print-256_section_0176",
+        "act_act-print-11_section_0432",
+        "act_act-print-391_section_0005",
+        "act_act-print-75_section_0275",
+        "act_act-print-11_section_0441"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 8
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "continue",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q010",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0440"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0441",
+        "act_act-print-11_section_0440",
+        "act_act-print-11_section_0105",
+        "act_act-print-11_section_0444",
+        "act_act-print-11_section_0443"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q011",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0444"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0444",
+        "act_act-print-11_section_0126",
+        "act_act-print-11_section_0446",
+        "act_act-print-11_section_0132",
+        "act_act-print-11_section_0251"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0444",
+        "act_act-print-11_section_0126",
+        "act_act-print-11_section_0251",
+        "act_act-print-11_section_0132",
+        "act_act-print-391_section_0005"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q012",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0457"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0455",
+        "act_act-print-11_section_0456",
+        "act_act-print-11_section_0457",
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0467"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0455",
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0456",
+        "act_act-print-11_section_0457",
+        "act_act-print-11_section_0118"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q013",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0458"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0458",
+        "act_act-print-11_section_0457",
+        "act_act-print-11_section_0459",
+        "act_act-print-11_section_0460",
+        "act_act-print-47_section_0032"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0458",
+        "act_act-print-11_section_0457",
+        "act_act-print-75_section_0294",
+        "act_act-print-11_section_0460",
+        "act_act-print-11_section_0461"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q014",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0467"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0467",
+        "act_act-print-11_section_0472",
+        "act_act-print-11_section_0455",
+        "act_act-print-11_section_0456",
+        "act_act-print-11_section_0428"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0467",
+        "act_act-print-11_section_0472",
+        "act_act-print-11_section_0455",
+        "act_act-print-11_section_0456",
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0457",
+        "act_act-print-310_section_0063",
+        "act_act-print-11_section_0473",
+        "act_act-print-256_section_0053",
+        "act_act-print-24_section_0018",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0031",
+        "act_act-print-11_section_0027",
+        "act_act-print-75_section_0344",
+        "act_act-print-11_section_0476"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q015",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0472"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0467",
+        "act_act-print-11_section_0472",
+        "act_act-print-11_section_0457",
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0455"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0467",
+        "act_act-print-11_section_0457",
+        "act_act-print-11_section_0472",
+        "act_act-print-1241_section_0037",
+        "act_act-print-48_section_0005"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q016",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0517"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0518",
+        "act_act-print-11_section_0517",
+        "act_act-print-11_section_0527",
+        "act_act-print-11_section_0524",
+        "act_act-print-11_section_0519"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0517",
+        "act_act-print-11_section_0518",
+        "act_act-print-46_section_0039",
+        "act_act-print-11_section_0521",
+        "act_act-print-11_section_0007"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q017",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0525"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0525",
+        "act_act-print-11_section_0528",
+        "act_act-print-252_section_0003",
+        "act_act-print-11_section_0530",
+        "act_act-print-11_section_0529"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q018",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0560"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0559",
+        "act_act-print-11_section_0561",
+        "act_act-print-11_section_0565",
+        "act_act-print-11_section_0560",
+        "act_act-print-11_section_0562"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q019",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0570"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0559",
+        "act_act-print-11_section_0560",
+        "act_act-print-11_section_0565",
+        "act_act-print-1241_section_0037",
+        "act_act-print-138_section_0174"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-1241_section_0037",
+        "act_act-print-391_section_0005",
+        "act_act-print-11_section_0332",
+        "act_act-print-310_section_0138",
+        "act_act-print-11_section_0143"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q020",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0573"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0573",
+        "act_act-print-11_section_0397",
+        "act_act-print-11_section_0560",
+        "act_act-print-11_section_0565",
+        "act_act-print-11_section_0109"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0573",
+        "act_act-print-11_section_0397",
+        "act_act-print-11_section_0109",
+        "act_act-print-75_section_0291",
+        "act_act-print-11_section_0247",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0102",
+        "act_act-print-24_section_0073",
+        "act_act-print-11_section_0190",
+        "act_act-print-11_section_0565"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 10
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "retrieve_more",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q021",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0577"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0577",
+        "act_act-print-11_section_0579",
+        "act_act-print-11_section_0573",
+        "act_act-print-75_section_0505",
+        "act_act-print-75_section_0480"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0577",
+        "act_act-print-11_section_0579",
+        "act_act-print-75_section_0275",
+        "act_act-print-11_section_0573",
+        "act_act-print-11_section_0172"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q022",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0012"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0145",
+        "act_act-print-26_section_0109",
+        "act_act-print-232_section_0023",
+        "act_act-print-26_section_0028",
+        "act_act-print-26_section_0166"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0206",
+        "act_act-print-26_section_0028",
+        "act_act-print-36_section_0033",
+        "act_act-print-138_section_0032",
+        "act_act-print-82_section_0012"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q023",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0013"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0013",
+        "act_act-print-26_section_0079",
+        "act_act-print-26_section_0200",
+        "act_act-print-26_section_0019",
+        "act_act-print-26_section_0158"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0079",
+        "act_act-print-26_section_0194",
+        "act_act-print-26_section_0013",
+        "act_act-print-24_section_0057",
+        "act_act-print-26_section_0019"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q024",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0016"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0016",
+        "act_act-print-26_section_0012",
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0028",
+        "act_act-print-26_section_0022"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0016",
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0012",
+        "act_act-print-26_section_0028",
+        "act_act-print-26_section_0015"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q025",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0017"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0017",
+        "act_act-print-11_section_0161",
+        "act_act-print-11_section_0573",
+        "act_act-print-11_section_0579",
+        "act_act-print-391_section_0003"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0017",
+        "act_act-print-11_section_0161",
+        "act_act-print-11_section_0573",
+        "act_act-print-11_section_0493",
+        "act_act-print-24_section_0061"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q026",
+      "category": "evidence_grounded_retrieval",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0018"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0018",
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0022",
+        "act_act-print-26_section_0026",
+        "act_act-print-36_section_0033"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0018",
+        "act_act-print-26_section_0191",
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0026",
+        "act_act-print-36_section_0033"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q027",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0019"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0019",
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0016",
+        "act_act-print-26_section_0207",
+        "act_act-print-26_section_0020"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0019",
+        "act_act-print-271_section_0007",
+        "act_act-print-26_section_0207",
+        "act_act-print-36_section_0030"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q028",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0084"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0084",
+        "act_act-print-26_section_0060",
+        "act_act-print-26_section_0086",
+        "act_act-print-26_section_0085",
+        "act_act-print-26_section_0061"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0084",
+        "act_act-print-48_section_0149",
+        "act_act-print-26_section_0089",
+        "act_act-print-26_section_0086",
+        "act_act-print-26_section_0060",
+        "act_act-print-26_section_0085",
+        "act_act-print-11_section_0025",
+        "act_act-print-26_section_0061",
+        "act_act-print-157_section_0029",
+        "act_act-print-36_section_0018",
+        "act_act-print-46_section_0137",
+        "act_act-print-26_section_0204",
+        "act_act-print-157_section_0052",
+        "act_act-print-36_section_0031",
+        "act_act-print-26_section_0087"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q029",
+      "category": "procedural_question",
+      "gold_evidence_ids": [
+        "act_act-print-24_section_0033"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-24_section_0033",
+        "act_act-print-24_section_0034",
+        "act_act-print-24_section_0035",
+        "act_act-print-435_section_0018",
+        "act_act-print-75_section_0207"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q030",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-24_section_0131"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-24_section_0132",
+        "act_act-print-24_section_0131",
+        "act_act-print-24_section_0133",
+        "act_act-print-24_section_0135",
+        "act_act-print-24_section_0141"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q031",
+      "category": "direct_legal_lookup",
+      "gold_evidence_ids": [
+        "act_act-print-24_section_0145"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-24_section_0145",
+        "act_act-print-24_section_0061",
+        "act_act-print-138_section_0082",
+        "act_act-print-24_section_0039",
+        "act_act-print-138_section_0076"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-24_section_0061",
+        "act_act-print-24_section_0057",
+        "act_act-print-24_section_0039",
+        "act_act-print-271_section_0007",
+        "act_act-print-24_section_0060"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q032",
+      "category": "procedural_question",
+      "gold_evidence_ids": [
+        "act_act-print-75_section_0071"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-75_section_0073",
+        "act_act-print-75_section_0068",
+        "act_act-print-511_section_0104",
+        "act_act-print-75_section_0196",
+        "act_act-print-692_section_0104"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-75_section_0073",
+        "act_act-print-75_section_0077",
+        "act_act-print-75_section_0102",
+        "act_act-print-75_section_0068",
+        "act_act-print-75_section_0078",
+        "act_act-print-511_section_0104",
+        "act_act-print-75_section_0196",
+        "act_act-print-578_section_0104",
+        "act_act-print-75_section_0075",
+        "act_act-print-75_section_0071",
+        "act_act-print-251_section_0006",
+        "act_act-print-75_section_0084",
+        "act_act-print-144_section_0073",
+        "act_act-print-692_section_0104",
+        "act_act-print-12_section_0032"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q033",
+      "category": "procedural_question",
+      "gold_evidence_ids": [
+        "act_act-print-75_section_0194"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-75_section_0190",
+        "act_act-print-75_section_0194",
+        "act_act-print-75_section_0076",
+        "act_act-print-692_section_0103",
+        "act_act-print-132_section_0012"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-75_section_0190",
+        "act_act-print-75_section_0076",
+        "act_act-print-75_section_0194",
+        "act_act-print-75_section_0251",
+        "act_act-print-511_section_0016",
+        "act_act-print-75_section_0242",
+        "act_act-print-75_section_0195",
+        "act_act-print-60_section_0005",
+        "act_act-print-578_section_0015",
+        "act_act-print-61_section_0007"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 10
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "retrieve_more",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q034",
+      "category": "procedural_question",
+      "gold_evidence_ids": [
+        "act_act-print-75_section_0210"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-578_section_0056",
+        "act_act-print-692_section_0056",
+        "act_act-print-87_section_0009",
+        "act_act-print-75_section_0078",
+        "act_act-print-75_section_0210"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-578_section_0056",
+        "act_act-print-87_section_0009",
+        "act_act-print-692_section_0056",
+        "act_act-print-75_section_0078",
+        "act_act-print-75_section_0210",
+        "act_act-print-38_section_0041",
+        "act_act-print-248_section_0077",
+        "act_act-print-256_section_0103",
+        "act_act-print-535_section_0006",
+        "act_act-print-11_section_0234",
+        "act_act-print-248_section_0054",
+        "act_act-print-75_section_0074",
+        "act_act-print-256_section_0051",
+        "act_act-print-11_section_0391",
+        "act_act-print-257_section_0164"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q035",
+      "category": "procedural_question",
+      "gold_evidence_ids": [
+        "act_act-print-75_section_0242"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-75_section_0242",
+        "act_act-print-75_section_0268",
+        "act_act-print-75_section_0243",
+        "act_act-print-75_section_0247",
+        "act_act-print-75_section_0582"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-75_section_0242",
+        "act_act-print-24_section_0056",
+        "act_act-print-75_section_0268",
+        "act_act-print-75_section_0251",
+        "act_act-print-75_section_0243"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q036",
+      "category": "procedural_question",
+      "gold_evidence_ids": [
+        "act_act-print-75_section_0492"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-75_section_0494",
+        "act_act-print-75_section_0492",
+        "act_act-print-65_section_0121",
+        "act_act-print-11_section_0250",
+        "act_act-print-26_section_0146"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-75_section_0494",
+        "act_act-print-75_section_0492",
+        "act_act-print-462_section_0038",
+        "act_act-print-11_section_0250",
+        "act_act-print-75_section_0107",
+        "act_act-print-11_section_0007",
+        "act_act-print-75_section_0008",
+        "act_act-print-24_section_0057",
+        "act_act-print-277_section_0012",
+        "act_act-print-26_section_0082",
+        "act_act-print-75_section_0068",
+        "act_act-print-75_section_0496"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 12
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "retrieve_more",
+        "continue",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q037",
+      "category": "multi_step_case",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0341",
+        "act_act-print-11_section_0344"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0351",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0397"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0351",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0077",
+        "act_act-print-11_section_0397",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0247"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 3,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 3,
+        "retrieved_unique_count": 7
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "continue",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q038",
+      "category": "multi_step_case",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0351"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0077",
+        "act_act-print-11_section_0125",
+        "act_act-print-11_section_0040",
+        "act_act-print-310_section_0113"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0077",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0245",
+        "act_act-print-11_section_0351",
+        "act_act-print-24_section_0057",
+        "act_act-print-310_section_0113",
+        "act_act-print-11_section_0041"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 7
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "continue",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q039",
+      "category": "missing_facts",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0341"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0042",
+        "act_act-print-11_section_0351",
+        "act_act-print-11_section_0100"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0102",
+        "act_act-print-11_section_0351",
+        "act_act-print-24_section_0041"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "clarify",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q040",
+      "category": "case_application",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0340"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0397",
+        "act_act-print-11_section_0351"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0040",
+        "act_act-print-11_section_0397",
+        "act_act-print-11_section_0118",
+        "act_act-print-11_section_0351"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q041",
+      "category": "ambiguous_scenario",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0341",
+        "act_act-print-11_section_0342"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0399",
+        "act_act-print-11_section_0381",
+        "act_act-print-11_section_0380",
+        "act_act-print-11_section_0341"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0399",
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0351",
+        "act_act-print-11_section_0041",
+        "act_act-print-11_section_0380",
+        "act_act-print-11_section_0341",
+        "act_act-print-11_section_0381",
+        "act_act-print-11_section_0102",
+        "act_act-print-11_section_0340"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 10
+      },
+      "expected_outcome": "clarify",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "retrieve_more",
+        "continue",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q042",
+      "category": "multi_step_case",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0429"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0455",
+        "act_act-print-11_section_0467",
+        "act_act-print-11_section_0456",
+        "act_act-print-11_section_0397"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0428",
+        "act_act-print-11_section_0455",
+        "act_act-print-24_section_0012",
+        "act_act-print-11_section_0473",
+        "act_act-print-11_section_0476",
+        "act_act-print-11_section_0397",
+        "act_act-print-11_section_0467",
+        "act_act-print-11_section_0118",
+        "act_act-print-248_section_0043",
+        "act_act-print-24_section_0018",
+        "act_act-print-391_section_0005"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 11
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "continue",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q043",
+      "category": "multi_step_case",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0013",
+        "act_act-print-26_section_0016",
+        "act_act-print-26_section_0017",
+        "act_act-print-26_section_0018",
+        "act_act-print-26_section_0012"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0028",
+        "act_act-print-26_section_0029",
+        "act_act-print-26_section_0043",
+        "act_act-print-26_section_0036",
+        "act_act-print-26_section_0023"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0028",
+        "act_act-print-24_section_0122",
+        "act_act-print-26_section_0017",
+        "act_act-print-88_section_0019",
+        "act_act-print-157_section_0077",
+        "act_act-print-64_section_0018",
+        "act_act-print-26_section_0069",
+        "act_act-print-26_section_0027",
+        "act_act-print-26_section_0026",
+        "act_act-print-26_section_0031",
+        "act_act-print-26_section_0032",
+        "act_act-print-26_section_0043",
+        "act_act-print-64_section_0011",
+        "act_act-print-26_section_0023",
+        "act_act-print-26_section_0036",
+        "act_act-print-36_section_0030"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 5,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.2,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 5,
+        "retrieved_unique_count": 16
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q044",
+      "category": "evidence_question",
+      "gold_evidence_ids": [
+        "act_act-print-24_section_0033"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-24_section_0033",
+        "act_act-print-24_section_0034",
+        "act_act-print-24_section_0035",
+        "act_act-print-24_section_0038",
+        "act_act-print-24_section_0032"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-24_section_0033",
+        "act_act-print-24_section_0035",
+        "act_act-print-24_section_0038",
+        "act_act-print-24_section_0032",
+        "act_act-print-435_section_0018",
+        "act_act-print-24_section_0034",
+        "act_act-print-75_section_0207",
+        "act_act-print-11_section_0376",
+        "act_act-print-75_section_0268",
+        "act_act-print-24_section_0037",
+        "act_act-print-24_section_0028",
+        "act_act-print-75_section_0292",
+        "act_act-print-75_section_0261",
+        "act_act-print-75_section_0291",
+        "act_act-print-75_section_0205"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q045",
+      "category": "ambiguous_scenario",
+      "gold_evidence_ids": [
+        "act_act-print-24_section_0033",
+        "act_act-print-24_section_0035"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-24_section_0035",
+        "act_act-print-24_section_0151",
+        "act_act-print-206_section_0016",
+        "act_act-print-24_section_0177",
+        "act_act-print-24_section_0033"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-24_section_0012",
+        "act_act-print-24_section_0177",
+        "act_act-print-206_section_0016",
+        "act_act-print-24_section_0035",
+        "act_act-print-75_section_0546",
+        "act_act-print-24_section_0013",
+        "act_act-print-24_section_0049",
+        "act_act-print-11_section_0225",
+        "act_act-print-75_section_0205",
+        "act_act-print-24_section_0071",
+        "act_act-print-24_section_0011",
+        "act_act-print-435_section_0018",
+        "act_act-print-11_section_0224",
+        "act_act-print-24_section_0021",
+        "act_act-print-24_section_0151"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "uncertainty",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q046",
+      "category": "multi_step_case",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0037"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0097",
+        "act_act-print-12_section_0023",
+        "act_act-print-11_section_0341",
+        "act_act-print-157_section_0028",
+        "act_act-print-11_section_0037"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0037",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0038",
+        "act_act-print-142_section_0005",
+        "act_act-print-157_section_0028"
+      ],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q047",
+      "category": "multi_step_procedural",
+      "gold_evidence_ids": [
+        "act_act-print-75_section_0071",
+        "act_act-print-75_section_0210"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-75_section_0078",
+        "act_act-print-75_section_0073",
+        "act_act-print-75_section_0210",
+        "act_act-print-75_section_0068",
+        "act_act-print-578_section_0056"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-75_section_0078",
+        "act_act-print-87_section_0009",
+        "act_act-print-75_section_0210",
+        "act_act-print-75_section_0073",
+        "act_act-print-75_section_0077",
+        "act_act-print-578_section_0056",
+        "act_act-print-75_section_0068",
+        "act_act-print-75_section_0106",
+        "act_act-print-38_section_0041",
+        "act_act-print-75_section_0461",
+        "act_act-print-75_section_0102",
+        "act_act-print-692_section_0056",
+        "act_act-print-75_section_0238",
+        "act_act-print-75_section_0079",
+        "act_act-print-75_section_0074"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.5,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "answer",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q048",
+      "category": "missing_facts",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0084"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0060",
+        "act_act-print-26_section_0084",
+        "act_act-print-270_section_0004",
+        "act_act-print-11_section_0566",
+        "act_act-print-157_section_0048"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 1,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "clarify",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q049",
+      "category": "out_of_scope",
+      "gold_evidence_ids": [],
+      "baseline_evidence_ids": [
+        "act_act-print-310_section_0043",
+        "act_act-print-822_section_0021",
+        "act_act-print-256_section_0043",
+        "act_act-print-822_section_0019",
+        "act_act-print-310_section_0075"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 0,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 0,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "out_of_scope",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q050",
+      "category": "out_of_scope",
+      "gold_evidence_ids": [],
+      "baseline_evidence_ids": [
+        "act_act-print-1413_section_0001",
+        "act_act-print-26_section_0155",
+        "act_act-print-1468_section_0032",
+        "act_act-print-318_section_0022",
+        "act_act-print-138_section_0162"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 0,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 0,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "out_of_scope",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q051",
+      "category": "competing_provisions",
+      "gold_evidence_ids": [
+        "act_act-print-24_section_0033",
+        "act_act-print-24_section_0035"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-24_section_0035",
+        "act_act-print-24_section_0033",
+        "act_act-print-75_section_0207",
+        "act_act-print-24_section_0032",
+        "act_act-print-11_section_0376"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 1.0,
+        "precision@5": 0.4,
+        "hit@5": 1,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 2,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "uncertainty",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    },
+    {
+      "query_id": "q052",
+      "category": "insufficient_evidence",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0341",
+        "act_act-print-11_section_0342"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0342",
+        "act_act-print-11_section_0352",
+        "act_act-print-11_section_0040",
+        "act_act-print-642_section_0469"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0340",
+        "act_act-print-24_section_0013",
+        "act_act-print-11_section_0341",
+        "act_act-print-86_section_0098",
+        "act_act-print-11_section_0118"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "hit@5": 1,
+        "gold_evidence_count": 3,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.6666666666666666,
+        "precision@5": 0.4,
+        "hit@5": 1,
+        "gold_evidence_count": 3,
+        "retrieved_unique_count": 5
+      },
+      "expected_outcome": "clarify",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q053",
+      "category": "ambiguous_scenario",
+      "gold_evidence_ids": [
+        "act_act-print-11_section_0364",
+        "act_act-print-11_section_0366",
+        "act_act-print-11_section_0104",
+        "act_act-print-11_section_0105"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-11_section_0077",
+        "act_act-print-24_section_0135",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0397",
+        "act_act-print-192_section_0004"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-11_section_0077",
+        "act_act-print-11_section_0085",
+        "act_act-print-11_section_0122",
+        "act_act-print-11_section_0340",
+        "act_act-print-11_section_0109",
+        "act_act-print-24_section_0135",
+        "act_act-print-11_section_0106",
+        "act_act-print-11_section_0115",
+        "act_act-print-192_section_0004"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 4,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 4,
+        "retrieved_unique_count": 9
+      },
+      "expected_outcome": "clarify",
+      "adaptive_outcome": "answer",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "completed",
+      "selected_actions": [
+        "continue",
+        "continue"
+      ]
+    },
+    {
+      "query_id": "q054",
+      "category": "insufficient_evidence",
+      "gold_evidence_ids": [
+        "act_act-print-26_section_0012",
+        "act_act-print-26_section_0013",
+        "act_act-print-26_section_0016"
+      ],
+      "baseline_evidence_ids": [
+        "act_act-print-26_section_0019",
+        "act_act-print-26_section_0004",
+        "act_act-print-26_section_0028",
+        "act_act-print-26_section_0014",
+        "act_act-print-26_section_0021"
+      ],
+      "adaptive_evidence_ids": [
+        "act_act-print-26_section_0004",
+        "act_act-print-26_section_0019",
+        "act_act-print-26_section_0028",
+        "act_act-print-24_section_0177",
+        "act_act-print-26_section_0016",
+        "act_act-print-26_section_0014",
+        "act_act-print-26_section_0021",
+        "act_act-print-26_section_0022",
+        "act_act-print-24_section_0122",
+        "act_act-print-26_section_0012",
+        "act_act-print-24_section_0121",
+        "act_act-print-46_section_0180",
+        "act_act-print-157_section_0077",
+        "act_act-print-24_section_0013",
+        "act_act-print-36_section_0030"
+      ],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 3,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.3333333333333333,
+        "precision@5": 0.2,
+        "hit@5": 1,
+        "gold_evidence_count": 3,
+        "retrieved_unique_count": 15
+      },
+      "expected_outcome": "clarify",
+      "adaptive_outcome": "uncertainty",
+      "adaptive_outcome_correct": false,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "uncertainty_acknowledged",
+      "selected_actions": [
+        "retrieve_more",
+        "retrieve_more",
+        "acknowledge_uncertainty"
+      ]
+    },
+    {
+      "query_id": "q055",
+      "category": "out_of_scope",
+      "gold_evidence_ids": [],
+      "baseline_evidence_ids": [
+        "act_act-print-645_section_0028",
+        "act_act-print-90_section_0059",
+        "act_act-print-531_section_0051",
+        "act_act-print-90_section_0097",
+        "act_act-print-86_section_0144"
+      ],
+      "adaptive_evidence_ids": [],
+      "baseline_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 0,
+        "retrieved_unique_count": 5
+      },
+      "adaptive_evidence": {
+        "recall@5": 0.0,
+        "precision@5": 0.0,
+        "hit@5": 0,
+        "gold_evidence_count": 0,
+        "retrieved_unique_count": 0
+      },
+      "expected_outcome": "out_of_scope",
+      "adaptive_outcome": "out_of_scope",
+      "adaptive_outcome_correct": true,
+      "baseline_outcome_scored": false,
+      "reasoning_state": "no_reasoning_steps",
+      "selected_actions": []
+    }
+  ],
+  "run_status": "complete",
+  "progress": {
+    "completed_queries": 55,
+    "total_queries": 55
+  }
+}

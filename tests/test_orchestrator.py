@@ -85,6 +85,17 @@ class OrchestratorTests(unittest.TestCase):
         self.assertGreaterEqual(len(resumed.state.assessments), 2)
         self.assertIn("Yes, it was intentional.", search.calls[-1]["query"])
 
+    def test_explicit_missing_fact_is_asked_even_if_retrieved_statute_text_is_supported(self):
+        search = SearchQueue([[record()]])
+        result = orchestrate(
+            "What offence applies for murder?",
+            search_fn=search,
+            missing_user_facts={"step_1": ("the circumstances of the act",)},
+        )
+        self.assertEqual(result.state.assessments[0].status.value, "supported")
+        self.assertEqual(result.status, OrchestrationStatus.AWAITING_CLARIFICATION)
+        self.assertIn("circumstances", result.clarification_requests[0].question)
+
     def test_handler_can_collect_clarification_during_one_run(self):
         search = SearchQueue([[record(content="Murder is an offence.")], [record()]])
         result = orchestrate(

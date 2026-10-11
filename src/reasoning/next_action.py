@@ -97,23 +97,6 @@ def decide_next_action(
 
     if state.stop_requested:
         action, reason = NextAction.STOP, ActionReason.EXECUTION_STOP_REQUESTED
-    elif assessment.status == SufficiencyStatus.SUPPORTED:
-        action, reason = NextAction.CONTINUE, ActionReason.EVIDENCE_SUPPORTED
-    elif assessment.status == SufficiencyStatus.UNCERTAIN:
-        if state.missing_user_facts and state.clarification_attempts < state.max_clarification_attempts:
-            action, reason = NextAction.CLARIFY, ActionReason.USER_FACT_MISSING
-            clarification_attempt += 1
-            targets = state.missing_user_facts
-        elif state.missing_user_facts and state.clarification_attempts >= state.max_clarification_attempts:
-            action, reason = NextAction.ACKNOWLEDGE_UNCERTAINTY, ActionReason.CLARIFICATION_LIMIT_REACHED
-        elif (
-            SufficiencyReasonCode.NO_EVIDENCE in assessment.reason_codes
-            and state.retrieval_attempts < state.max_retrieval_attempts
-        ):
-            action, reason = NextAction.RETRIEVE_MORE, ActionReason.RETRIEVAL_RETRY_AVAILABLE
-            retrieval_attempt += 1
-        else:
-            action, reason = NextAction.ACKNOWLEDGE_UNCERTAINTY, ActionReason.EVIDENCE_INSUFFICIENT
     elif state.missing_user_facts:
         if state.clarification_attempts < state.max_clarification_attempts:
             action, reason = NextAction.CLARIFY, ActionReason.USER_FACT_MISSING
@@ -121,6 +104,21 @@ def decide_next_action(
             targets = state.missing_user_facts
         else:
             action, reason = NextAction.ACKNOWLEDGE_UNCERTAINTY, ActionReason.CLARIFICATION_LIMIT_REACHED
+    elif assessment.status == SufficiencyStatus.SUPPORTED:
+        action, reason = NextAction.CONTINUE, ActionReason.EVIDENCE_SUPPORTED
+    elif assessment.status == SufficiencyStatus.UNCERTAIN:
+        if (
+            any(code in assessment.reason_codes for code in (
+                SufficiencyReasonCode.NO_EVIDENCE,
+                SufficiencyReasonCode.MISSING_REQUIRED_EVIDENCE,
+                SufficiencyReasonCode.LOW_RETRIEVAL_SUPPORT,
+            ))
+            and state.retrieval_attempts < state.max_retrieval_attempts
+        ):
+            action, reason = NextAction.RETRIEVE_MORE, ActionReason.RETRIEVAL_RETRY_AVAILABLE
+            retrieval_attempt += 1
+        else:
+            action, reason = NextAction.ACKNOWLEDGE_UNCERTAINTY, ActionReason.EVIDENCE_INSUFFICIENT
     elif state.retrieval_attempts < state.max_retrieval_attempts:
         action, reason = NextAction.RETRIEVE_MORE, ActionReason.RETRIEVAL_RETRY_AVAILABLE
         retrieval_attempt += 1

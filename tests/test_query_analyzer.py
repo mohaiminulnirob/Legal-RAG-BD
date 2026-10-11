@@ -68,6 +68,16 @@ class QueryAnalyzerTests(unittest.TestCase):
         self.assertEqual([span.text for span in analysis.fact_spans], ["took property"])
         self.assertEqual(query[analysis.fact_spans[0].start:analysis.fact_spans[0].end], "took property")
 
+    def test_direct_statute_questions_are_in_scope_without_fact_pattern_cues(self) -> None:
+        queries = (
+            "Several people committed a criminal act together with a shared intention. Which provision applies?",
+            "What is robbery according to the Penal Code?",
+            "A person used a forged document as if it were genuine. Which provision applies?",
+        )
+        for query in queries:
+            with self.subTest(query=query):
+                self.assertNotEqual(analyze_query(query).kind, QueryKind.UNKNOWN)
+
     def test_malformed_llm_output_falls_back_to_deterministic_result(self) -> None:
         query = "What is the punishment for murder?"
         deterministic = analyze_query(query)
