@@ -1,0 +1,62 @@
+{
+  "key": "f6a602c239449a93678291cdef034c9ab8a97d0f71e4a4b2bb8d1ef3734f50ff",
+  "raw": {
+    "id": "chatcmpl-87a58f27-80ff-4e3e-8e4b-1bf2cd5df367",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"uncertainty\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need to output legal_answer_v1 with outcome \"uncertainty\". Since control \"uncertainty_acknowledged\" means we acknowledge uncertainty. Provide empty info? Probably use limitation \"uncertainty\". No spans. Fill fields with empty arrays. missing_facts maybe none."
+        }
+      }
+    ],
+    "created": 1797647099,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_93703442d9",
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 559,
+      "total_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.371908298,
+      "prompt_time": 0.027171356,
+      "completion_time": 0.249030546,
+      "total_time": 0.276201902
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma61vrkcegd8fe6yb32fhcf5",
+      "seed": 1478935161
+    }
+  },
+  "seconds": 0.7670011000009254,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "22",
+    "x-ratelimit-remaining-tokens": "7049",
+    "x-ratelimit-reset-requests": "18h43m12s",
+    "x-ratelimit-reset-tokens": "7.132s"
+  },
+  "usd": 0
+}

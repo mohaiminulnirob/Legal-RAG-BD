@@ -1,0 +1,21 @@
+query_id,expected_id,issue,original_alignment,original_ranks,control_system_id,control_reached,control_prefix_hit,control_retrospective_hit,control_free_pool_hit,control_hit,control_reuse_hit,control_reason,experimental_system_id,experimental_reached,experimental_prefix_hit,experimental_retrospective_hit,experimental_free_pool_hit,experimental_hit,experimental_reuse_hit,experimental_reason
+q004,step_1,legal_rule,type_absent,"[[1, ""step_1"", 4, ""act_act-print-11_section_0351""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q006,step_1,legal_rule,type_absent,"[[1, ""step_1"", 3, ""act_act-print-11_section_0037""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q007,step_1,legal_rule,type_absent,"[[1, ""step_1"", 2, ""act_act-print-11_section_0040""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q012,step_1,statutory_provision,type_absent,"[[1, ""step_1"", 4, ""act_act-print-11_section_0457""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q014,step_1,legal_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-11_section_0467""], [2, ""step_1"", 1, ""act_act-print-11_section_0467""], [3, ""step_1"", 1, ""act_act-print-11_section_0467""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q017,step_1,legal_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-11_section_0525""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q020,step_1,legal_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-11_section_0573""], [2, ""step_1"", 1, ""act_act-print-11_section_0573""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q025,step_1,legal_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-26_section_0017""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q026,step_1,legal_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-26_section_0018""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q028,step_1,punishment,type_absent,"[[1, ""step_1"", 1, ""act_act-print-26_section_0084""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q030,step_1,statutory_provision,type_absent,"[[1, ""step_1"", 2, ""act_act-print-24_section_0131""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q035,step_1,procedural_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-75_section_0242""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q044,step_1,statutory_provision,type_absent,"[[1, ""step_1"", 1, ""act_act-print-24_section_0033""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q045,step_2,statutory_provision,type_absent,"[[1, ""step_1"", 5, ""act_act-print-24_section_0035""]]",,False,0,0,1,0,0,no matched target,step_2,True,1,1,1,1,1,native hit
+q046,step_1,legal_rule,type_absent,"[[1, ""step_1"", 1, ""act_act-print-11_section_0037""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q047,step_2,procedural_rule,occurrence_shortfall,"[[1, ""step_1"", 2, ""act_act-print-75_section_0210""]]",,False,0,0,1,0,0,no matched target,step_2,True,1,1,1,1,1,native hit
+q048,step_1,legal_rule,type_absent,"[[1, ""step_1"", 3, ""act_act-print-26_section_0084""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target
+q051,step_1,statutory_provision,matched,"[[1, ""step_1"", 5, ""act_act-print-24_section_0033""]]",step_2,True,1,1,1,0,1,recovered,step_1,True,1,1,1,1,1,native hit
+q051,step_2,statutory_provision,occurrence_shortfall,"[[1, ""step_1"", 1, ""act_act-print-24_section_0035""], [2, ""step_2"", 1, ""act_act-print-24_section_0035""]]",,False,0,0,1,0,0,no matched target,step_2,True,1,1,1,1,1,native hit
+q054,step_1,legal_rule,type_absent,"[[1, ""step_1"", 3, ""act_act-print-26_section_0012""]]",,False,0,0,1,0,0,no matched target,,False,0,0,1,0,0,no matched target

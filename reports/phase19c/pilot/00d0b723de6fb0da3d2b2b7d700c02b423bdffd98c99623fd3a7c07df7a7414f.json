@@ -1,0 +1,68 @@
+{
+  "key": "00d0b723de6fb0da3d2b2b7d700c02b423bdffd98c99623fd3a7c07df7a7414f",
+  "raw": {
+    "id": "chatcmpl-dfcf478c-aff6-4851-91d8-36d7db244dc0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"When a contract is broken, the injured party may claim compensation for loss or damage that naturally arose from the breach.\",\n      \"spans\": [\"P4\"]\n    },\n    {\n      \"text\": \"Compensation is limited to losses that were foreseeable at the time of contracting and not remote or indirect.\",\n      \"spans\": [\"P5\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Section 73 creates a right to recover actual loss caused by the breach, provided it was a normal consequence of the breach.\",\n      \"spans\": [\"P4\", \"P5\"]\n    }\n  ],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need output legal_answer_v1 with grounded info. Compensation for breach: sections 73 gives compensation for loss naturally arising, not remote. Also section 53 gives right to compensation when contract voidable. Provide info and explanation. Conditions? maybe none. missing_facts empty. limitation information_only. outcome answer."
+        }
+      }
+    ],
+    "created": 1797647346,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_c16ad5510a",
+    "usage": {
+      "completion_tokens": 251,
+      "prompt_tokens": 2629,
+      "total_tokens": 2880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.059431059,
+      "prompt_time": 0.05600058,
+      "completion_time": 0.414186656,
+      "total_time": 0.470187236
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma6239vee2d8rvsjdeteeqj5",
+      "seed": 1473569592
+    }
+  },
+  "seconds": 0.6593311000033282,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "18",
+    "x-ratelimit-remaining-tokens": "4851",
+    "x-ratelimit-reset-requests": "19h40m48s",
+    "x-ratelimit-reset-tokens": "23.617s"
+  },
+  "usd": 0
+}

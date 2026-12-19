@@ -1,0 +1,10 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "key": "83ffe3dfdc8c7ad6e3c38b80144c0f14e54cf6aaa67caa4b68fda973d83f2c6f",
+  "stage": "pilot",
+  "start": "2026-12-19T02:48:08.772259+00:00",
+  "seconds": 11.642786699987482,
+  "usd": 0
+}

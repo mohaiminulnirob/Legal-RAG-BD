@@ -1,0 +1,554 @@
+[
+  {
+    "query": "q001",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q002",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q003",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q004",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q005",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q006",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q007",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q008",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q009",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q010",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q011",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q012",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q013",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q014",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q015",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q016",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q017",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q018",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q019",
+    "before": "uncertainty_acknowledged",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "document_gap"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q020",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q021",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q022",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q023",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q024",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q025",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q026",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q027",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q028",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q029",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q030",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q031",
+    "before": "completed",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "no_joint_rank"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q032",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q033",
+    "before": "completed",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "no_joint_rank"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q034",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q035",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q036",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q037",
+    "before": "uncertainty_acknowledged",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_gap"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q038",
+    "before": "uncertainty_acknowledged",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_gap"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q039",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q040",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q041",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q042",
+    "before": "uncertainty_acknowledged",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_gap"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q043",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q044",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q045",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q046",
+    "before": "completed",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "no_joint_rank"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q047",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q048",
+    "before": "completed",
+    "status": "uncertainty_acknowledged",
+    "review": {
+      "step_1": "no_joint_rank"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q049",
+    "before": "no_reasoning_steps",
+    "status": "no_reasoning_steps",
+    "review": {},
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q050",
+    "before": "no_reasoning_steps",
+    "status": "no_reasoning_steps",
+    "review": {},
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q051",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q052",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q053",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported",
+      "step_2": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q054",
+    "before": "completed",
+    "status": "completed",
+    "review": {
+      "step_1": "document_supported"
+    },
+    "missing": [],
+    "conditional_only": true
+  },
+  {
+    "query": "q055",
+    "before": "no_reasoning_steps",
+    "status": "no_reasoning_steps",
+    "review": {},
+    "missing": [],
+    "conditional_only": true
+  }
+]

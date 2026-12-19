@@ -1,0 +1,24 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "details": {
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/type: expected string, but got object",
+    "type": "invalid_request_error",
+    "code": "json_validate_failed",
+    "failed_generation": "{\n  \"response\": {\n    \"outcome\": \"answer\",\n    \"cautions\": [],\n    \"condition1\": {\n      \"text\": \"NONE\",\n      \"primary\": \"NONE\",\n      \"secondary\": \"NONE\"\n    },\n    \"condition2\": {\n      \"text\": \"NONE\",\n      \"primary\": \"NONE\",\n      \"secondary\": \"NONE\"\n    },\n    \"information\": {\n      \"text\": \"Culpable homicide is defined in the Penal Code, 1860, section 299.\",\n      \"primary\": \"P3\",\n      \"secondary\": \"NONE\"\n    },\n    \"explanation\": {\n      \"text\": \"Section 299 states that a person who causes death by an act with the intention of causing death, or with the intention of causing bodily injury likely to cause death, or with knowledge that death is likely, commits the offence of culpable homicide.\",\n      \"primary\": \"P4\",\n      \"secondary\": \"NONE\"\n    }\n  }\n}"
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "1",
+    "x-ratelimit-remaining-tokens": "3959",
+    "x-ratelimit-reset-requests": "23h45m36s",
+    "x-ratelimit-reset-tokens": "30.307s"
+  },
+  "key": "6d2445f50984cab9ebeef444a607c9e0d330b3d9f66436494cffaccb25ce71a8",
+  "stage": "pilot",
+  "start": "2026-12-19T03:02:10.188070+00:00",
+  "seconds": 0.9245040999958292,
+  "usd": 0
+}

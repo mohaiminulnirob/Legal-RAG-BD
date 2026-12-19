@@ -1,0 +1,8 @@
+query,requested,expected,proxy,script,answered,unresolved
+q026,"[""terms""]",[],[],"{""terms"": ""agreed to pay""}",information,uncertainty
+q039,"[""intent""]","[""what the person intended or knew when acting""]","[""intent""]","{""intent"": ""The person knew""}",information,uncertainty
+q041,"[""intent"", ""sequence""]","[""the sequence and nature of events"", ""whether the statutory exception conditions are met""]","[""sequence""]","{""intent"": ""The person knew"", ""sequence"": ""immediately""}",information,uncertainty
+q048,"[""loss"", ""terms""]","[""the contract terms"", ""the loss claimed and its causal connection to the breach""]","[""loss"", ""terms""]","{""loss"": ""loss of money"", ""terms"": ""agreed to pay""}",information,uncertainty
+q052,"[""intent""]","[""how death was caused"", ""the actor's intention or knowledge"", ""circumstances surrounding the event""]","[""intent""]","{""intent"": ""The person knew""}",information,uncertainty
+q053,"[""sequence"", ""threat""]","[""who initiated force"", ""the nature and immediacy of the threat"", ""the force used and circumstances""]","[""sequence"", ""threat""]","{""sequence"": ""immediately"", ""threat"": ""imminent""}",information,uncertainty
+q054,"[""terms"", ""consent""]","[""the agreement terms"", ""the parties' competence"", ""the consideration and object"", ""whether consent was free""]","[""terms"", ""consent""]","{""terms"": ""agreed to pay"", ""consent"": ""voluntarily""}",information,uncertainty

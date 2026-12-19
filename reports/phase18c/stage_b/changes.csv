@@ -1,0 +1,221 @@
+mode,planner,query_id,path_changed,before,after,raw,original_target,specific_target,before_path,after_path,delta_completed,delta_executed,delta_calls,delta_retries,delta_returned,delta_own_hits,delta_raw_correct,delta_correct,delta_recall,delta_precision,delta_seconds
+exact,control,q001,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.27684070001123473
+exact,control,q002,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.011503399990033358
+exact,control,q003,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07676629995694384
+exact,control,q004,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,1,0.0,-0.13333333333333336,1.274571499961894
+exact,control,q005,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.01975289999973029
+exact,control,q006,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.025728399981744587
+exact,control,q007,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.027919599902816117
+exact,control,q008,True,answer,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,-1,-1,0,0.0,-0.10416666666666666,0.4907202000031248
+exact,control,q009,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.00017439998919144273
+exact,control,q010,True,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,1,1,10,0,0,0,0.0,-0.1,0.6712907000328414
+exact,control,q011,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.03281270002480596
+exact,control,q012,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.2673102000262588
+exact,control,q013,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.037948900018818676
+exact,control,q014,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.12052390002645552
+exact,control,q015,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.0478929000091739
+exact,control,q016,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.0193598999758251
+exact,control,q017,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.0799121999880299
+exact,control,q018,True,answer,uncertainty,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,-1,0.0,-0.13333333333333336,0.9758076000143774
+exact,control,q019,False,uncertainty,uncertainty,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",0,0,0,0,0,0,0,0,0.0,0.0,0.03428690001601353
+exact,control,q020,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.060518099984619766
+exact,control,q021,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.005773300013970584
+exact,control,q022,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,1,0.0,0.0,1.17601790005574
+exact,control,q023,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.034458199981600046
+exact,control,q024,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.021836400032043457
+exact,control,q025,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.057758099981583655
+exact,control,q026,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.03142690006643534
+exact,control,q027,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.011674100009258837
+exact,control,q028,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.07712860003812239
+exact,control,q029,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.19418789993505925
+exact,control,q030,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.09052309999242425
+exact,control,q031,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,0,-1,1,1.0,0.058823529411764705,0.04786019999301061
+exact,control,q032,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.008473600028082728
+exact,control,q033,True,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 continue""]",0,0,-1,-1,-10,0,0,0,0.0,0.1,-0.5172896000440232
+exact,control,q034,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.008420600031968206
+exact,control,q035,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.10879560001194477
+exact,control,q036,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.013094799942336977
+exact,control,q037,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,-0.3333333333333333,0.009523809523809518,-1.050158299971372
+exact,control,q038,True,uncertainty,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,-1,-1,0,-5,-1,0,1,0.0,0.004166666666666666,0.06899040000280365
+exact,control,q039,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.015313600015360862
+exact,control,q040,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.023182200035080314
+exact,control,q041,False,answer,answer,clarify,clarify,clarify,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.04019460000563413
+exact,control,q042,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,0.0,0.02840909090909091,-1.3718362000072375
+exact,control,q043,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.016056999971624464
+exact,control,q044,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.09711769997375086
+exact,control,q045,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.08589970000321046
+exact,control,q046,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.00979779998306185
+exact,control,q047,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.16663329995935783
+exact,control,q048,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.007245499989949167
+exact,control,q049,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,-0.00022530002752318978
+exact,control,q050,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,-2.0199979189783335e-05
+exact,control,q051,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07675880001625046
+exact,control,q052,True,answer,uncertainty,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,0,0,0.33333333333333337,-0.2,1.4705069999909028
+exact,control,q053,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07396070001414046
+exact,control,q054,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.03853819996584207
+exact,control,q055,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,3.200001083314419e-05
+exact,experimental,q001,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.06630259996745735
+exact,experimental,q002,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.015178799978457391
+exact,experimental,q003,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.05721470003481954
+exact,experimental,q004,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,1,0.0,-0.13333333333333336,1.4886599999736063
+exact,experimental,q005,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.04141870001330972
+exact,experimental,q006,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.06985700002405792
+exact,experimental,q007,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.07897010003216565
+exact,experimental,q008,True,answer,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,-1,-1,0,0.0,-0.10416666666666666,0.34515930007910356
+exact,experimental,q009,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.011181199981365353
+exact,experimental,q010,True,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,1,1,10,0,0,0,0.0,-0.1,0.39375619997736067
+exact,experimental,q011,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.09405240003252402
+exact,experimental,q012,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.014886899967677891
+exact,experimental,q013,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.018330699997022748
+exact,experimental,q014,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.18388040002901107
+exact,experimental,q015,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.05864869995275512
+exact,experimental,q016,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.0144220000365749
+exact,experimental,q017,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.0014881000388413668
+exact,experimental,q018,True,answer,uncertainty,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,-1,0.0,-0.13333333333333336,0.9002633999334648
+exact,experimental,q019,False,uncertainty,uncertainty,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.055502999981399626
+exact,experimental,q020,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.1020097000291571
+exact,experimental,q021,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.01922079996438697
+exact,experimental,q022,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,1,0.0,0.0,1.0382155000115745
+exact,experimental,q023,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.025785999954678118
+exact,experimental,q024,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.04811530001461506
+exact,experimental,q025,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.01930410001659766
+exact,experimental,q026,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.042632600001525134
+exact,experimental,q027,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.00211569998646155
+exact,experimental,q028,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.07167730003129691
+exact,experimental,q029,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.1472415000316687
+exact,experimental,q030,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.11207590001868084
+exact,experimental,q031,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,0,-1,1,1.0,0.058823529411764705,0.3262185999774374
+exact,experimental,q032,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.006429300061427057
+exact,experimental,q033,True,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 continue""]",0,0,-1,-1,-10,0,0,0,0.0,0.1,-0.2753385999822058
+exact,experimental,q034,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07980960002169013
+exact,experimental,q035,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.0806385999894701
+exact,experimental,q036,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.03973469999618828
+exact,experimental,q037,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,-0.3333333333333333,0.009523809523809518,-1.2348809000104666
+exact,experimental,q038,True,uncertainty,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,-1,-1,0,-5,-1,0,1,0.0,0.004166666666666666,-0.6907953000045381
+exact,experimental,q039,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07209639996290207
+exact,experimental,q040,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.044829700025729835
+exact,experimental,q041,False,answer,answer,clarify,clarify,clarify,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.16828289994737133
+exact,experimental,q042,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,0.0,0.02840909090909091,-0.9979320999700576
+exact,experimental,q043,True,uncertainty,answer,answer,uncertainty,answer,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]","[""step_1 continue"", ""step_2 continue"", ""step_3 continue""]",3,2,0,-2,-15,2,1,0,0.20000000000000007,0.08571428571428569,0.0988437999621965
+exact,experimental,q044,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.1253738999948837
+exact,experimental,q045,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.022349200036842376
+exact,experimental,q046,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.00631170003907755
+exact,experimental,q047,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.16502610000316054
+exact,experimental,q048,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.04556050000246614
+exact,experimental,q049,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,0.00024149997625499964
+exact,experimental,q050,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,-6.729998858645558e-05
+exact,experimental,q051,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.20004490000428632
+exact,experimental,q052,True,answer,uncertainty,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,0,0,0.33333333333333337,-0.2,1.3098186000133865
+exact,experimental,q053,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.019692300003953278
+exact,experimental,q054,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.037454399978742
+exact,experimental,q055,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,3.6400044336915016e-05
+compatible,control,q001,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.27684070001123473
+compatible,control,q002,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.011503399990033358
+compatible,control,q003,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07676629995694384
+compatible,control,q004,True,answer,uncertainty,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,-1,0.0,-0.13333333333333336,1.274571499961894
+compatible,control,q005,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.01975289999973029
+compatible,control,q006,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.025728399981744587
+compatible,control,q007,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.027919599902816117
+compatible,control,q008,True,answer,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,-1,-1,0,0.0,-0.10416666666666666,0.4907202000031248
+compatible,control,q009,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.00017439998919144273
+compatible,control,q010,True,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,1,1,10,0,0,0,0.0,-0.1,0.6712907000328414
+compatible,control,q011,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.03281270002480596
+compatible,control,q012,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.2673102000262588
+compatible,control,q013,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.037948900018818676
+compatible,control,q014,False,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.12052390002645552
+compatible,control,q015,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.0478929000091739
+compatible,control,q016,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.0193598999758251
+compatible,control,q017,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.0799121999880299
+compatible,control,q018,True,answer,uncertainty,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,-1,0.0,-0.13333333333333336,0.9758076000143774
+compatible,control,q019,False,uncertainty,uncertainty,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",0,0,0,0,0,0,0,0,0.0,0.0,0.03428690001601353
+compatible,control,q020,False,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.060518099984619766
+compatible,control,q021,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.005773300013970584
+compatible,control,q022,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,1,0.0,0.0,1.17601790005574
+compatible,control,q023,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.034458199981600046
+compatible,control,q024,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.021836400032043457
+compatible,control,q025,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.057758099981583655
+compatible,control,q026,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.03142690006643534
+compatible,control,q027,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.011674100009258837
+compatible,control,q028,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.07712860003812239
+compatible,control,q029,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.19418789993505925
+compatible,control,q030,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.09052309999242425
+compatible,control,q031,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,0,-1,1,1.0,0.058823529411764705,0.04786019999301061
+compatible,control,q032,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.008473600028082728
+compatible,control,q033,True,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 continue""]",0,0,-1,-1,-10,0,0,0,0.0,0.1,-0.5172896000440232
+compatible,control,q034,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.008420600031968206
+compatible,control,q035,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.10879560001194477
+compatible,control,q036,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.013094799942336977
+compatible,control,q037,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,-0.3333333333333333,0.009523809523809518,-1.050158299971372
+compatible,control,q038,True,uncertainty,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,-1,-1,0,-5,-1,0,1,0.0,0.004166666666666666,0.06899040000280365
+compatible,control,q039,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.015313600015360862
+compatible,control,q040,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.023182200035080314
+compatible,control,q041,False,answer,answer,clarify,clarify,clarify,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.04019460000563413
+compatible,control,q042,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,0.0,0.02840909090909091,-1.3718362000072375
+compatible,control,q043,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.016056999971624464
+compatible,control,q044,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.09711769997375086
+compatible,control,q045,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.08589970000321046
+compatible,control,q046,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.00979779998306185
+compatible,control,q047,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.16663329995935783
+compatible,control,q048,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.007245499989949167
+compatible,control,q049,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,-0.00022530002752318978
+compatible,control,q050,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,-2.0199979189783335e-05
+compatible,control,q051,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07675880001625046
+compatible,control,q052,True,answer,uncertainty,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,0,0,0.33333333333333337,-0.2,1.4705069999909028
+compatible,control,q053,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07396070001414046
+compatible,control,q054,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.03853819996584207
+compatible,control,q055,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,3.200001083314419e-05
+compatible,experimental,q001,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.06630259996745735
+compatible,experimental,q002,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.015178799978457391
+compatible,experimental,q003,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.05721470003481954
+compatible,experimental,q004,True,answer,uncertainty,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,-1,0.0,-0.13333333333333336,1.4886599999736063
+compatible,experimental,q005,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.04141870001330972
+compatible,experimental,q006,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.06985700002405792
+compatible,experimental,q007,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.07897010003216565
+compatible,experimental,q008,True,answer,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,-1,-1,0,0.0,-0.10416666666666666,0.34515930007910356
+compatible,experimental,q009,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.011181199981365353
+compatible,experimental,q010,True,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,1,1,10,0,0,0,0.0,-0.1,0.39375619997736067
+compatible,experimental,q011,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.09405240003252402
+compatible,experimental,q012,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.014886899967677891
+compatible,experimental,q013,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.018330699997022748
+compatible,experimental,q014,False,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.18388040002901107
+compatible,experimental,q015,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.05864869995275512
+compatible,experimental,q016,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.0144220000365749
+compatible,experimental,q017,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.0014881000388413668
+compatible,experimental,q018,True,answer,uncertainty,answer,answer,answer,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,-1,0.0,-0.13333333333333336,0.9002633999334648
+compatible,experimental,q019,False,uncertainty,uncertainty,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.055502999981399626
+compatible,experimental,q020,False,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.1020097000291571
+compatible,experimental,q021,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.01922079996438697
+compatible,experimental,q022,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,-1,1,0.0,0.0,1.0382155000115745
+compatible,experimental,q023,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.025785999954678118
+compatible,experimental,q024,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.04811530001461506
+compatible,experimental,q025,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.01930410001659766
+compatible,experimental,q026,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.042632600001525134
+compatible,experimental,q027,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.00211569998646155
+compatible,experimental,q028,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.07167730003129691
+compatible,experimental,q029,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.1472415000316687
+compatible,experimental,q030,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.11207590001868084
+compatible,experimental,q031,True,answer,uncertainty,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-2,-1,1,2,20,0,-1,1,1.0,0.058823529411764705,0.3262185999774374
+compatible,experimental,q032,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.006429300061427057
+compatible,experimental,q033,True,answer,answer,answer,answer,answer,"[""step_1 retrieve_more"", ""step_1 continue""]","[""step_1 continue""]",0,0,-1,-1,-10,0,0,0,0.0,0.1,-0.2753385999822058
+compatible,experimental,q034,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07980960002169013
+compatible,experimental,q035,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.0806385999894701
+compatible,experimental,q036,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.03973469999618828
+compatible,experimental,q037,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,-0.3333333333333333,0.009523809523809518,-1.2348809000104666
+compatible,experimental,q038,True,uncertainty,uncertainty,answer,answer,uncertainty,"[""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,-1,-1,0,-5,-1,0,1,0.0,0.004166666666666666,-0.6907953000045381
+compatible,experimental,q039,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.07209639996290207
+compatible,experimental,q040,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.044829700025729835
+compatible,experimental,q041,False,answer,answer,clarify,clarify,clarify,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.16828289994737133
+compatible,experimental,q042,True,uncertainty,answer,answer,uncertainty,uncertainty,"[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 retrieve_more"", ""step_2 retrieve_more"", ""step_2 acknowledge_uncertainty""]","[""step_1 retrieve_more"", ""step_1 continue"", ""step_2 continue""]",1,0,-2,-2,-25,0,1,-1,0.0,0.02840909090909091,-0.9979320999700576
+compatible,experimental,q043,True,uncertainty,answer,answer,uncertainty,answer,"[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]","[""step_1 continue"", ""step_2 continue"", ""step_3 continue""]",3,2,0,-2,-15,2,1,0,0.20000000000000007,0.08571428571428569,0.0988437999621965
+compatible,experimental,q044,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.1253738999948837
+compatible,experimental,q045,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.022349200036842376
+compatible,experimental,q046,False,answer,answer,answer,answer,answer,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,-0.00631170003907755
+compatible,experimental,q047,False,answer,answer,answer,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.16502610000316054
+compatible,experimental,q048,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.04556050000246614
+compatible,experimental,q049,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,0.00024149997625499964
+compatible,experimental,q050,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,-6.729998858645558e-05
+compatible,experimental,q051,False,answer,answer,uncertainty,uncertainty,uncertainty,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.20004490000428632
+compatible,experimental,q052,True,answer,uncertainty,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 retrieve_more"", ""step_1 retrieve_more"", ""step_1 acknowledge_uncertainty""]",-1,0,2,2,25,0,0,0,0.33333333333333337,-0.2,1.3098186000133865
+compatible,experimental,q053,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue"", ""step_2 continue""]","[""step_1 continue"", ""step_2 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.019692300003953278
+compatible,experimental,q054,False,answer,answer,clarify,clarify,clarify,"[""step_1 continue""]","[""step_1 continue""]",0,0,0,0,0,0,0,0,0.0,0.0,0.037454399978742
+compatible,experimental,q055,False,out_of_scope,out_of_scope,out_of_scope,out_of_scope,out_of_scope,[],[],0,0,0,0,0,0,0,0,0,0.0,3.6400044336915016e-05

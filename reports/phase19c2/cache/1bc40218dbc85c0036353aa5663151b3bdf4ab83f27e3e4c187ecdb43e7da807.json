@@ -1,0 +1,24 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "details": {
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "type": "invalid_request_error",
+    "code": "json_validate_failed",
+    "failed_generation": "{\"response\":{\"cautions\":[],\"condition1\":\"NONE\",\"condition2\":\"NONE\",\"explanation\":{\"primary\":\"P1\",\"secondary\":\"NONE\",\"text\":\"The provision specifies the maximum penalties for the offence.\"},\"information\":{\"primary\":\"P1\",\"secondary\":\"NONE\",\"text\":\"Murder is punishable by death or life imprisonment, and also a fine.\"},\"outcome\":\"answer\"}}\n"
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "12",
+    "x-ratelimit-remaining-tokens": "7183",
+    "x-ratelimit-reset-requests": "21h7m12s",
+    "x-ratelimit-reset-tokens": "6.127s"
+  },
+  "key": "1bc40218dbc85c0036353aa5663151b3bdf4ab83f27e3e4c187ecdb43e7da807",
+  "stage": "pilot",
+  "start": "2026-12-19T02:50:40.106849+00:00",
+  "seconds": 1.1195340999984182,
+  "usd": 0
+}

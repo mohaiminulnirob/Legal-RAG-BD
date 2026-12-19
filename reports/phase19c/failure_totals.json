@@ -1,0 +1,90 @@
+{
+  "slots": 220,
+  "distinct": 169,
+  "statuses": {
+    "completed": 62,
+    "incomplete": 36,
+    "unattempted": 70,
+    "api_error": 1
+  },
+  "quotes": {
+    "exact": 13,
+    "nonliteral": 16,
+    "spacing": 2,
+    "missing_or_short": 1
+  },
+  "first": {
+    "free reference or directive": 37,
+    "pass": 17,
+    "invalid JSON or empty": 36,
+    "uncited": 3,
+    "terminal": 2,
+    "limits": 3
+  },
+  "completed": {
+    "flags": {
+      "prose_reference": 24,
+      "listed_number": 19,
+      "unlisted_number": 5,
+      "citation_defect": 14,
+      "field_type": 18,
+      "missing_citations": 6,
+      "terminal_information": 5,
+      "terminal_nonempty": 5,
+      "no_limits": 3
+    },
+    "terminations": {
+      "None": 62
+    },
+    "token_totals": {
+      "input": 54740,
+      "output": 40734,
+      "reasoning": 18812,
+      "nonreasoning": 21922
+    },
+    "medians": {
+      "input": 247.5,
+      "output": 614.0,
+      "reasoning": 260.5,
+      "nonreasoning": 366.5,
+      "seconds": 1.7771618000115268
+    },
+    "controls": {
+      "grounded": 15,
+      "ungrounded": 32,
+      "completed": 9,
+      "uncertainty_acknowledged": 3,
+      "no_reasoning_steps": 3
+    },
+    "wrapped": 0
+  },
+  "incomplete": {
+    "flags": {
+      "provider_incomplete": 36,
+      "malformed": 32,
+      "empty": 4
+    },
+    "terminations": {
+      "max_output_tokens": 36
+    },
+    "token_totals": {
+      "input": 68583,
+      "output": 36000,
+      "reasoning": 23338,
+      "nonreasoning": 12662
+    },
+    "medians": {
+      "input": 1949.0,
+      "output": 1000.0,
+      "reasoning": 653.5,
+      "nonreasoning": 346.5,
+      "seconds": 2.6680010999843944
+    },
+    "controls": {
+      "completed": 19,
+      "grounded": 16,
+      "uncertainty_acknowledged": 1
+    },
+    "wrapped": 0
+  }
+}

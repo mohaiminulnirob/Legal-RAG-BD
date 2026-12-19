@@ -1,0 +1,29 @@
+{
+  "pilot": {
+    "distinct": 13,
+    "states": {
+      "unattempted": 13
+    },
+    "requests": 0,
+    "metered": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": [],
+    "seconds": 0,
+    "usd": 0
+  },
+  "gate": "blocked",
+  "full": {
+    "distinct": 169,
+    "states": {
+      "unattempted": 169
+    },
+    "requests": 0,
+    "metered": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "reasoning_tokens": [],
+    "seconds": 0,
+    "usd": 0
+  }
+}

@@ -1,0 +1,267 @@
+2026-12-18T19:12:29.997147+00:00
+tests test_baseline_abstains_when_no_evidence_is_retrieved (test_baseline_rag.BaselineRAGTests.test_baseline_abstains_when_no_evidence_is_retrieved) ... 
+===== BASELINE HYBRID RESULTS =====
+===================================
+
+ok
+test_baseline_uses_hybrid_evidence_and_returns_citations (test_baseline_rag.BaselineRAGTests.test_baseline_uses_hybrid_evidence_and_returns_citations) ... 
+===== BASELINE HYBRID RESULTS =====
+1. The Penal Code, 1860 | section=302 | chunk=act_penal_section_0302 | RRF=0.03 | BM25 rank=None | Dense rank=None
+===================================
+
+ok
+test_context_contains_traceable_evidence_fields (test_baseline_rag.BaselineRAGTests.test_context_contains_traceable_evidence_fields) ... ok
+test_groq_client_requires_an_api_key (test_baseline_rag.BaselineRAGTests.test_groq_client_requires_an_api_key) ... ok
+test_groq_client_uses_openai_compatible_configuration (test_baseline_rag.BaselineRAGTests.test_groq_client_uses_openai_compatible_configuration) ... ok
+test_invalid_query_or_retrieval_sizes_are_rejected (test_baseline_rag.BaselineRAGTests.test_invalid_query_or_retrieval_sizes_are_rejected) ... ok
+test_build_and_search_returns_relevant_section (test_bm25.BM25RetrieverTests.test_build_and_search_returns_relevant_section) ... ok
+test_tokenize_preserves_legal_section_number (test_bm25.BM25RetrieverTests.test_tokenize_preserves_legal_section_number) ... ok
+test_missing_target_is_rejected (test_clarification.ClarificationTests.test_missing_target_is_rejected) ... ok
+test_multiple_questions_are_bounded (test_clarification.ClarificationTests.test_multiple_questions_are_bounded) ... ok
+test_non_clarify_action_is_rejected (test_clarification.ClarificationTests.test_non_clarify_action_is_rejected) ... ok
+test_target_becomes_neutral_question (test_clarification.ClarificationTests.test_target_becomes_neutral_question) ... ok
+test_index_and_search_returns_semantic_match (test_dense.DenseRetrieverTests.test_index_and_search_returns_semantic_match) ... ok
+test_ambiguous_candidates_do_not_override_a_direct_punishment_match (test_evidence_sufficiency.EvidenceSufficiencyTests.test_ambiguous_candidates_do_not_override_a_direct_punishment_match) ... ok
+test_ambiguous_punishment_relationship_is_uncertain (test_evidence_sufficiency.EvidenceSufficiencyTests.test_ambiguous_punishment_relationship_is_uncertain) ... ok
+test_conflicting_records_with_same_id_are_uncertain (test_evidence_sufficiency.EvidenceSufficiencyTests.test_conflicting_records_with_same_id_are_uncertain) ... ok
+test_direct_defamation_punishment_relation_is_recognized (test_evidence_sufficiency.EvidenceSufficiencyTests.test_direct_defamation_punishment_relation_is_recognized) ... ok
+test_empty_and_malformed_evidence_are_uncertain (test_evidence_sufficiency.EvidenceSufficiencyTests.test_empty_and_malformed_evidence_are_uncertain) ... ok
+test_offence_label_with_offence_of_phrase_matches_punishment (test_evidence_sufficiency.EvidenceSufficiencyTests.test_offence_label_with_offence_of_phrase_matches_punishment) ... ok
+test_partial_status_records_each_unmatched_requirement (test_evidence_sufficiency.EvidenceSufficiencyTests.test_partial_status_records_each_unmatched_requirement) ... ok
+test_plan_assesses_each_step_without_flattening_evidence (test_evidence_sufficiency.EvidenceSufficiencyTests.test_plan_assesses_each_step_without_flattening_evidence) ... ok
+test_supported_requires_direct_required_type_match (test_evidence_sufficiency.EvidenceSufficiencyTests.test_supported_requires_direct_required_type_match) ... ok
+test_unsupported_is_not_inferred_from_a_high_retrieval_score (test_evidence_sufficiency.EvidenceSufficiencyTests.test_unsupported_is_not_inferred_from_a_high_retrieval_score) ... ok
+test_assessment_action_and_advance_are_recorded (test_execution_state.ExecutionStateTests.test_assessment_action_and_advance_are_recorded) ... ok
+test_attempt_counts_and_pending_facts_feed_phase12_state (test_execution_state.ExecutionStateTests.test_attempt_counts_and_pending_facts_feed_phase12_state) ... ok
+test_attempt_limit_is_enforced (test_execution_state.ExecutionStateTests.test_attempt_limit_is_enforced) ... ok
+test_multiple_clarification_questions_count_as_one_attempt (test_execution_state.ExecutionStateTests.test_multiple_clarification_questions_count_as_one_attempt) ... ok
+test_state_is_json_serializable_and_versioned (test_execution_state.ExecutionStateTests.test_state_is_json_serializable_and_versioned) ... ok
+test_tracks_query_plan_and_active_step (test_execution_state.ExecutionStateTests.test_tracks_query_plan_and_active_step) ... ok
+test_user_fact_resolves_matching_pending_target (test_execution_state.ExecutionStateTests.test_user_fact_resolves_matching_pending_target) ... ok
+test_invalid_parameters_are_rejected (test_hybrid.HybridRetrieverTests.test_invalid_parameters_are_rejected) ... ok
+test_results_are_merged_and_source_specific_scores_are_preserved (test_hybrid.HybridRetrieverTests.test_results_are_merged_and_source_specific_scores_are_preserved) ... ok
+test_rrf_boosts_documents_present_in_both_retrievers (test_hybrid.HybridRetrieverTests.test_rrf_boosts_documents_present_in_both_retrievers) ... ok
+test_single_source_results_and_top_k_are_preserved (test_hybrid.HybridRetrieverTests.test_single_source_results_and_top_k_are_preserved) ... ok
+test_decision_serialization_is_versioned_and_auditable (test_next_action.NextActionTests.test_decision_serialization_is_versioned_and_auditable) ... ok
+test_empty_retrieval_is_retryable_within_budget (test_next_action.NextActionTests.test_empty_retrieval_is_retryable_within_budget) ... ok
+test_exhausted_clarification_budget_acknowledges_uncertainty (test_next_action.NextActionTests.test_exhausted_clarification_budget_acknowledges_uncertainty) ... ok
+test_exhausted_retrieval_budget_acknowledges_uncertainty (test_next_action.NextActionTests.test_exhausted_retrieval_budget_acknowledges_uncertainty) ... ok
+test_explicit_missing_user_fact_clarifies_before_retrieval (test_next_action.NextActionTests.test_explicit_missing_user_fact_clarifies_before_retrieval) ... ok
+test_explicit_missing_user_fact_clarifies_even_when_statute_evidence_is_supported (test_next_action.NextActionTests.test_explicit_missing_user_fact_clarifies_even_when_statute_evidence_is_supported) ... ok
+test_explicit_stop_takes_precedence (test_next_action.NextActionTests.test_explicit_stop_takes_precedence) ... ok
+test_partial_retrieves_more_with_attempt_number (test_next_action.NextActionTests.test_partial_retrieves_more_with_attempt_number) ... ok
+test_state_rejects_invalid_attempt_limits (test_next_action.NextActionTests.test_state_rejects_invalid_attempt_limits) ... ok
+test_supported_continues (test_next_action.NextActionTests.test_supported_continues) ... ok
+test_uncertain_is_acknowledged_without_retry (test_next_action.NextActionTests.test_uncertain_is_acknowledged_without_retry) ... ok
+test_uncertain_low_support_with_candidates_gets_bounded_retrieval_retry (test_next_action.NextActionTests.test_uncertain_low_support_with_candidates_gets_bounded_retrieval_retry) ... ok
+test_uncertain_with_explicit_critical_fact_missing_clarifies (test_next_action.NextActionTests.test_uncertain_with_explicit_critical_fact_missing_clarifies) ... ok
+test_unsupported_gets_bounded_retry (test_next_action.NextActionTests.test_unsupported_gets_bounded_retry) ... ok
+test_clarification_pause_then_user_fact_resumes_and_reassesses (test_orchestrator.OrchestratorTests.test_clarification_pause_then_user_fact_resumes_and_reassesses) ... ok
+test_explicit_missing_fact_is_asked_even_if_retrieved_statute_text_is_supported (test_orchestrator.OrchestratorTests.test_explicit_missing_fact_is_asked_even_if_retrieved_statute_text_is_supported) ... ok
+test_final_llm_is_not_called_while_waiting_for_clarification (test_orchestrator.OrchestratorTests.test_final_llm_is_not_called_while_waiting_for_clarification) ... ok
+test_fully_supported_multistep_query_generates_only_after_steps_complete (test_orchestrator.OrchestratorTests.test_fully_supported_multistep_query_generates_only_after_steps_complete) ... ok
+test_handler_can_collect_clarification_during_one_run (test_orchestrator.OrchestratorTests.test_handler_can_collect_clarification_during_one_run) ... ok
+test_missing_evidence_retries_within_budget_then_acknowledges (test_orchestrator.OrchestratorTests.test_missing_evidence_retries_within_budget_then_acknowledges) ... ok
+test_persistent_uncertainty_returns_structured_evidence_record (test_orchestrator.OrchestratorTests.test_persistent_uncertainty_returns_structured_evidence_record) ... ok
+test_retrieval_budget_is_zero_or_more_and_never_exceeded (test_orchestrator.OrchestratorTests.test_retrieval_budget_is_zero_or_more_and_never_exceeded) ... ok
+test_uncertainty_preserves_evidence_from_previously_supported_steps (test_orchestrator.OrchestratorTests.test_uncertainty_preserves_evidence_from_previously_supported_steps) ... ok
+test_unresolved_earlier_step_prevents_later_step_execution (test_orchestrator.OrchestratorTests.test_unresolved_earlier_step_prevents_later_step_execution) ... ok
+test_exception_continuation_uses_prior_explicit_section_label (test_preprocess.PreprocessSectionIdentifierTests.test_exception_continuation_uses_prior_explicit_section_label) ... ok
+test_leading_dot_before_section_number_is_accepted (test_preprocess.PreprocessSectionIdentifierTests.test_leading_dot_before_section_number_is_accepted) ... ok
+test_normalize_keeps_source_positions_and_parent_exception_label (test_preprocess.PreprocessSectionIdentifierTests.test_normalize_keeps_source_positions_and_parent_exception_label) ... ok
+test_direct_statute_questions_are_in_scope_without_fact_pattern_cues (test_query_analyzer.QueryAnalyzerTests.test_direct_statute_questions_are_in_scope_without_fact_pattern_cues) ... ok
+test_empty_query_is_rejected (test_query_analyzer.QueryAnalyzerTests.test_empty_query_is_rejected) ... ok
+test_llm_spans_must_be_exact_source_substrings (test_query_analyzer.QueryAnalyzerTests.test_llm_spans_must_be_exact_source_substrings) ... ok
+test_malformed_llm_output_falls_back_to_deterministic_result (test_query_analyzer.QueryAnalyzerTests.test_malformed_llm_output_falls_back_to_deterministic_result) ... ok
+test_representative_query_categories (test_query_analyzer.QueryAnalyzerTests.test_representative_query_categories) ... ok
+test_annotation_consistency_is_enforced (test_reasoning_benchmark.ReasoningBenchmarkTests.test_annotation_consistency_is_enforced) ... ok
+test_corpus_reference_metadata_is_checked (test_reasoning_benchmark.ReasoningBenchmarkTests.test_corpus_reference_metadata_is_checked) ... ok
+test_default_files_are_the_documented_artifacts (test_reasoning_benchmark.ReasoningBenchmarkTests.test_default_files_are_the_documented_artifacts) ... ok
+test_dependencies_must_point_to_prior_steps (test_reasoning_benchmark.ReasoningBenchmarkTests.test_dependencies_must_point_to_prior_steps) ... ok
+test_errors_name_query_id_and_field (test_reasoning_benchmark.ReasoningBenchmarkTests.test_errors_name_query_id_and_field) ... ok
+test_pilot_loads_and_has_expected_size_and_categories (test_reasoning_benchmark.ReasoningBenchmarkTests.test_pilot_loads_and_has_expected_size_and_categories) ... ok
+test_query_ids_are_unique (test_reasoning_benchmark.ReasoningBenchmarkTests.test_query_ids_are_unique) ... ok
+test_required_fields_are_enforced (test_reasoning_benchmark.ReasoningBenchmarkTests.test_required_fields_are_enforced) ... ok
+test_comparison_scores_matched_queries_and_discloses_limits (test_reasoning_comparison.ReasoningComparisonTests.test_comparison_scores_matched_queries_and_discloses_limits) ... ok
+test_evidence_metrics_use_unique_ranked_results (test_reasoning_comparison.ReasoningComparisonTests.test_evidence_metrics_use_unique_ranked_results) ... ok
+test_missing_gold_evidence_changes_action_target_to_uncertainty (test_reasoning_comparison.ReasoningComparisonTests.test_missing_gold_evidence_changes_action_target_to_uncertainty) ... ok
+test_direct_lookup_uses_one_narrow_provision_step (test_reasoning_planner.ReasoningPlannerTests.test_direct_lookup_uses_one_narrow_provision_step) ... ok
+test_explicit_case_application_keeps_multi_step_requirements (test_reasoning_planner.ReasoningPlannerTests.test_explicit_case_application_keeps_multi_step_requirements) ... ok
+test_explicit_defence_adds_a_dependent_exception_step (test_reasoning_planner.ReasoningPlannerTests.test_explicit_defence_adds_a_dependent_exception_step) ... ok
+test_offence_and_punishment_are_separate_ordered_steps (test_reasoning_planner.ReasoningPlannerTests.test_offence_and_punishment_are_separate_ordered_steps) ... ok
+test_out_of_scope_query_has_no_steps (test_reasoning_planner.ReasoningPlannerTests.test_out_of_scope_query_has_no_steps) ... ok
+test_plan_serialization_has_no_answer_or_sufficiency_decision (test_reasoning_planner.ReasoningPlannerTests.test_plan_serialization_has_no_answer_or_sufficiency_decision) ... ok
+test_procedural_and_contract_cases_do_not_get_criminal_offence_steps (test_reasoning_planner.ReasoningPlannerTests.test_procedural_and_contract_cases_do_not_get_criminal_offence_steps) ... ok
+test_procedural_question_creates_only_a_procedural_step (test_reasoning_planner.ReasoningPlannerTests.test_procedural_question_creates_only_a_procedural_step) ... ok
+test_section_lookup_and_incomplete_case_get_retrieval_plans (test_reasoning_planner.ReasoningPlannerTests.test_section_lookup_and_incomplete_case_get_retrieval_plans) ... ok
+test_preserves_metadata_and_is_deterministic_for_ties (test_reranker.RerankerTests.test_preserves_metadata_and_is_deterministic_for_ties) ... ok
+test_rejects_invalid_inputs (test_reranker.RerankerTests.test_rejects_invalid_inputs) ... ok
+test_scores_pairs_and_ranks_candidates (test_reranker.RerankerTests.test_scores_pairs_and_ranks_candidates) ... ok
+test_equal_weights_match_production (test_retrieval_ablation.AblationTests.test_equal_weights_match_production) ... ok
+test_recall_is_not_hit_rate_and_mrr_is_truncated (test_retrieval_ablation.AblationTests.test_recall_is_not_hit_rate_and_mrr_is_truncated) ... ok
+test_weight_and_duplicate_handling (test_retrieval_ablation.AblationTests.test_weight_and_duplicate_handling) ... ok
+test_aggregate_and_export_are_deterministic (test_retrieval_eval.RetrievalEvaluationTests.test_aggregate_and_export_are_deterministic) ... ok
+test_metrics_use_first_relevant_rank (test_retrieval_eval.RetrievalEvaluationTests.test_metrics_use_first_relevant_rank) ... ok
+test_candidate_settings_are_validated (test_step_retrieval.StepRetrievalTests.test_candidate_settings_are_validated) ... ok
+test_each_step_gets_an_independent_hybrid_request_and_its_evidence (test_step_retrieval.StepRetrievalTests.test_each_step_gets_an_independent_hybrid_request_and_its_evidence) ... ok
+test_empty_plan_does_not_load_retrieval_dependencies (test_step_retrieval.StepRetrievalTests.test_empty_plan_does_not_load_retrieval_dependencies) ... ok
+test_empty_retrieval_is_recorded_without_a_sufficiency_label (test_step_retrieval.StepRetrievalTests.test_empty_retrieval_is_recorded_without_a_sufficiency_label) ... ok
+test_acknowledgement_separates_support_missing_and_limit (test_uncertainty.UncertaintyTests.test_acknowledgement_separates_support_missing_and_limit) ... ok
+test_excerpt_and_record_counts_are_bounded (test_uncertainty.UncertaintyTests.test_excerpt_and_record_counts_are_bounded) ... ok
+test_no_relevant_record_is_reported_as_none (test_uncertainty.UncertaintyTests.test_no_relevant_record_is_reported_as_none) ... ok
+test_wrong_action_or_step_is_rejected (test_uncertainty.UncertaintyTests.test_wrong_action_or_step_is_rejected) ... ok
+test_zero_evidence_limit_produces_no_excerpts (test_uncertainty.UncertaintyTests.test_zero_evidence_limit_produces_no_excerpts) ... ok
+
+----------------------------------------------------------------------
+Ran 103 tests in 26.245s
+
+OK
+
+reports/phase17b test_cross_step (test_analysis.AnalysisTests.test_cross_step) ... ok
+test_duplicate_ids_and_ranks (test_analysis.AnalysisTests.test_duplicate_ids_and_ranks) ... ok
+test_empty_gold (test_analysis.AnalysisTests.test_empty_gold) ... ok
+test_frozen_reconciliation (test_analysis.AnalysisTests.test_frozen_reconciliation) ... ok
+test_inconsistent_link_rejected (test_analysis.AnalysisTests.test_inconsistent_link_rejected) ... ok
+test_partitions (test_analysis.AnalysisTests.test_partitions) ... ok
+test_retry_gain_and_loss (test_analysis.AnalysisTests.test_retry_gain_and_loss) ... ok
+test_unmatched_and_no_call (test_analysis.AnalysisTests.test_unmatched_and_no_call) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.049s
+
+OK
+
+reports/phase17c test_exact_priority (test_alignment.ReviewTests.test_exact_priority) ... ok
+test_frozen_comparison (test_alignment.ReviewTests.test_frozen_comparison) ... ok
+test_metrics (test_alignment.ReviewTests.test_metrics) ... ok
+test_no_evidence_leakage (test_alignment.ReviewTests.test_no_evidence_leakage) ... ok
+test_no_tie_break (test_alignment.ReviewTests.test_no_tie_break) ... ok
+test_occurrence_and_one_use (test_alignment.ReviewTests.test_occurrence_and_one_use) ... ok
+test_review_boundaries (test_alignment.ReviewTests.test_review_boundaries) ... ok
+test_text_requires_explicit_task (test_alignment.ReviewTests.test_text_requires_explicit_task) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.115s
+
+OK
+
+reports/phase17d test_blank_not_importable (test_review.Checks.test_blank_not_importable) ... ok
+test_duplicate_and_reused (test_review.Checks.test_duplicate_and_reused) ... ok
+test_empty_and_constant (test_review.Checks.test_empty_and_constant) ... ok
+test_forms (test_review.Checks.test_forms) ... ok
+test_html (test_review.Checks.test_html) ... ok
+test_identity_vs_link_presence (test_review.Checks.test_identity_vs_link_presence) ... ok
+test_kappa (test_review.Checks.test_kappa) ... ok
+test_local_link_constraints (test_review.Checks.test_local_link_constraints) ... ok
+test_no_replacement_or_bad_pin (test_review.Checks.test_no_replacement_or_bad_pin) ... ok
+test_original_machine_control (test_review.Checks.test_original_machine_control) ... ok
+test_protected (test_review.Checks.test_protected) ... ok
+test_release_schema (test_review.Checks.test_release_schema) ... ok
+test_wrong_header_and_incomplete (test_review.Checks.test_wrong_header_and_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 16.799s
+
+OK
+
+reports/phase18a test_all_fresh_plans (test_planner.PlannerTests.test_all_fresh_plans) ... ok
+test_control_path (test_planner.PlannerTests.test_control_path) ... ok
+test_dependencies_and_requirements (test_planner.PlannerTests.test_dependencies_and_requirements) ... ok
+test_distinct_same_type (test_planner.PlannerTests.test_distinct_same_type) ... ok
+test_duplicate_cues (test_planner.PlannerTests.test_duplicate_cues) ... ok
+test_exports (test_planner.PlannerTests.test_exports) ... ok
+test_fallback (test_planner.PlannerTests.test_fallback) ... ok
+test_procedure (test_planner.PlannerTests.test_procedure) ... ok
+test_proof (test_planner.PlannerTests.test_proof) ... ok
+test_score_denominators (test_planner.PlannerTests.test_score_denominators) ... ok
+test_unknown_or_multiple_topics (test_planner.PlannerTests.test_unknown_or_multiple_topics) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.274s
+
+OK
+
+reports/phase18b test_chronology_and_protected_ranks (test_attribution.Allocator.test_chronology_and_protected_ranks) ... ok
+test_dedup_preserves_all_occurrences (test_attribution.Allocator.test_dedup_preserves_all_occurrences) ... ok
+test_disabled_path (test_attribution.Allocator.test_disabled_path) ... ok
+test_margin_and_slots (test_attribution.Allocator.test_margin_and_slots) ... ok
+test_no_ambiguous_requirement (test_attribution.Allocator.test_no_ambiguous_requirement) ... ok
+test_no_future_or_cross_query (test_attribution.Allocator.test_no_future_or_cross_query) ... ok
+test_reject_low_rank_or_no_context (test_attribution.Allocator.test_reject_low_rank_or_no_context) ... ok
+test_retries_keep_native_history (test_attribution.Allocator.test_retries_keep_native_history) ... ok
+test_anchor_and_ceilings (test_attribution.FrozenReplay.test_anchor_and_ceilings) ... ok
+test_every_prefix_independent_of_future (test_attribution.FrozenReplay.test_every_prefix_independent_of_future) ... ok
+test_exports (test_attribution.FrozenReplay.test_exports) ... ok
+test_prior_misses (test_attribution.FrozenReplay.test_prior_misses) ... ok
+test_provenance_reconstructs_rankings (test_attribution.FrozenReplay.test_provenance_reconstructs_rankings) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 5.061s
+
+OK
+
+reports/phase18c test_all_snapshots (test_checker.CheckerTests.test_all_snapshots) ... ok
+test_conflict_by_id_and_source (test_checker.CheckerTests.test_conflict_by_id_and_source) ... ok
+test_document_not_facts (test_checker.CheckerTests.test_document_not_facts) ... ok
+test_fresh_control_and_native_allocation (test_checker.CheckerTests.test_fresh_control_and_native_allocation) ... ok
+test_irrelevant_generic (test_checker.CheckerTests.test_irrelevant_generic) ... ok
+test_missing_malformed_unknown (test_checker.CheckerTests.test_missing_malformed_unknown) ... ok
+test_objective_restriction_and_gaps (test_checker.CheckerTests.test_objective_restriction_and_gaps) ... ok
+test_partial_requirement (test_checker.CheckerTests.test_partial_requirement) ... ok
+test_positive_general_rule_and_original (test_checker.CheckerTests.test_positive_general_rule_and_original) ... ok
+test_reference (test_checker.CheckerTests.test_reference) ... ok
+test_repeal (test_checker.CheckerTests.test_repeal) ... ok
+test_reports (test_checker.CheckerTests.test_reports) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.345s
+
+OK
+
+reports/phase18c1 test_generic (test_target.Target.test_generic) ... ok
+test_pairs (test_target.Target.test_pairs) ... ok
+test_positive (test_target.Target.test_positive) ... ok
+test_preserved (test_target.Target.test_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.050s
+
+OK
+
+reports/phase18d test_match (test_budget.Budget.test_match) ... ok
+test_prefix (test_budget.Budget.test_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.186s
+
+OK
+
+reports/phase18e test_conflict (test_facts.Facts.test_conflict) ... ok
+test_negative (test_facts.Facts.test_negative) ... ok
+test_resume (test_facts.Facts.test_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+
+reports/phase18f test_bound (test_gate.Policy.test_bound) ... ok
+test_dependency (test_gate.Policy.test_dependency) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.059s
+
+OK
+
+reports/phase18g test_configurations (test_system.System.test_configurations) ... ok
+test_replay (test_system.System.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.634s
+
+OK
+
+verified reports\phase17a\baseline.sha256 140
+verified reports\phase18c\prior.sha256 72
+verified reports\phase18c1\prior.sha256 92
+total 181

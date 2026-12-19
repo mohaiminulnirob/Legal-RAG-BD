@@ -1,0 +1,59 @@
+test_blank_not_importable (test_review.Checks.test_blank_not_importable) ... ok
+test_duplicate_and_reused (test_review.Checks.test_duplicate_and_reused) ... ok
+test_empty_and_constant (test_review.Checks.test_empty_and_constant) ... ok
+test_forms (test_review.Checks.test_forms) ... ok
+test_html (test_review.Checks.test_html) ... ok
+test_identity_vs_link_presence (test_review.Checks.test_identity_vs_link_presence) ... ok
+test_kappa (test_review.Checks.test_kappa) ... ok
+test_local_link_constraints (test_review.Checks.test_local_link_constraints) ... ok
+test_no_replacement_or_bad_pin (test_review.Checks.test_no_replacement_or_bad_pin) ... ok
+test_original_machine_control (test_review.Checks.test_original_machine_control) ... ok
+test_protected (test_review.Checks.test_protected) ... ok
+test_release_schema (test_review.Checks.test_release_schema) ... ok
+test_wrong_header_and_incomplete (test_review.Checks.test_wrong_header_and_incomplete) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 8.597s
+
+OK
+Hashes verified 140
+adaptive_outcome_accuracy_vs_annotations 43 / 55
+adaptive_outcome_accuracy 26 / 55
+adaptive_outcome_accuracy_information_comparable 26 / 49
+Counter({'matched': 39, 'no_matching_system_step': 23}) Counter({(True, 'answer'): 15, (False, 'answer'): 5, (True, 'uncertainty'): 2, (False, 'uncertainty'): 1}) Counter({(5, 20, True): 60, (10, 40, True): 9, (15, 60, True): 5})
+Phase 16 audit passed
+Verified 55 queries, 62 expected steps, 74 calls, 60 planned steps
+Counter({'matched/own_final': 28, 'type_absent/other_call': 17, 'matched/absent': 10, 'type_absent/absent': 4, 'occurrence_shortfall/other_call': 2, 'matched/other_call': 1}) Counter({'both_correct': 23, 'raw_only': 20, 'external_facts': 6, 'conditioned_only': 3, 'neither': 3}) {'initial_recall': 0.6581196581196581, 'final_recall': 0.6837606837606838} Counter({'1/1': 41, '0/0': 6, '0/1': 4, '1/0': 1})
+mode,aligned,coverage,recall,precision,hits,hit_rate,correct,accuracy,comparable_correct,comparable_accuracy,changed_targets,gained,lost
+exact,39,0.6290322580645161,0.43010752688172044,0.08655913978494624,28,0.45161290322580644,26,0.4727272727272727,26,0.5306122448979592,0,0,0
+compatible,51,0.8225806451612904,0.5967741935483871,0.11827956989247312,39,0.6290322580645161,35,0.6363636363636364,35,0.7142857142857143,9,9,0
+text,45,0.7258064516129032,0.5268817204301075,0.10215053763440861,34,0.5483870967741935,32,0.5818181818181818,32,0.6530612244897959,6,6,0
+pool,,,0.75,0.1401209677419355,48,0.7741935483870968,40,0.7272727272727273,40,0.8163265306122449,14,14,0
+
+Review sections 274 with differing fields 2
+Verified 8 files
+usage: workflow.py [-h] --out OUT [--version VERSION] [--attest-reviewed]
+                   [--lock LOCK] [--pin PIN]
+                   {import,compare,freeze} {A,B} forms [forms ...]
+
+positional arguments:
+  {import,compare,freeze}
+  {A,B}
+  forms
+
+options:
+  -h, --help            show this help message and exit
+  --out OUT
+  --version VERSION
+  --attest-reviewed
+  --lock LOCK
+  --pin PIN
+usage: rescore.py [-h] --pin PIN --out OUT release
+
+positional arguments:
+  release
+
+options:
+  -h, --help  show this help message and exit
+  --pin PIN
+  --out OUT

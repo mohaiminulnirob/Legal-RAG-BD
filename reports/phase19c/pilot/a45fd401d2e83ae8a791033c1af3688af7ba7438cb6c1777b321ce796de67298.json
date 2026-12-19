@@ -1,0 +1,62 @@
+{
+  "key": "a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298",
+  "raw": {
+    "id": "chatcmpl-daa0820b-408b-4c33-bb41-2b86864758c9",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"out_of_scope\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [\n    \"What specific symptoms or diagnostic criteria are present?\"\n  ],\n  \"limitation\": \"clarify\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We must output legal_answer_v1. No evidence, so unverified? The question asks diagnosis, we lack info. So limitation unverified, empty spans, missing_facts ask what symptoms? Provide clarify? Probably need more info. So limitation clarify, missing_facts with question. outcome? outcome field required; not out_of_scope. Use outcome maybe placeholder? Actually outcome required constant \"out_of_scope\"? Schema says outcome const \"out_of_scope\". So always out_of_scope? Probably must set outcome out_of_scope. Then limitation clarify. Provide empty arrays for info, explanation, conditions. missing_facts with question."
+        }
+      }
+    ],
+    "created": 1797647592,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_fa8e5365bb",
+    "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 555,
+      "total_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.163506632,
+      "prompt_time": 0.013348827,
+      "completion_time": 0.333529144,
+      "total_time": 0.346877971
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma62atfcet6rc9smgr97w7gk",
+      "seed": 98938586
+    }
+  },
+  "seconds": 0.6222593000275083,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "14",
+    "x-ratelimit-remaining-tokens": "7194",
+    "x-ratelimit-reset-requests": "20h38m24s",
+    "x-ratelimit-reset-tokens": "6.045s"
+  },
+  "usd": 0
+}

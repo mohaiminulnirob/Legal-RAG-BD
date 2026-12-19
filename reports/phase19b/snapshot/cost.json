@@ -1,0 +1,30 @@
+{
+  "payloads": 169,
+  "attempts": 99,
+  "tokens_in": 123323,
+  "tokens_out": 76734,
+  "seconds": 222.92976650013588,
+  "usd": 0,
+  "outcomes": {
+    "rejected": 81,
+    "accepted": 17,
+    "unattempted": 70,
+    "api_error": 1
+  },
+  "provider": {
+    "completed": 62,
+    "incomplete": 36,
+    "": 71
+  },
+  "rejected": {
+    "free reference or directive": 37,
+    "invalid JSON or empty": 36,
+    "RateLimitError": 1,
+    "uncited": 3,
+    "terminal": 2,
+    "limits": 3
+  },
+  "paired_provider": 31,
+  "paired_text": 27,
+  "paired_valid": 0
+}

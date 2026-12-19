@@ -1,0 +1,65 @@
+version,id,arm,query,key,local,completed,parsed,schema,assembled,traceable,consistent,original_guard,passed,error,action,points,links,valid_links,weak_overlap,seconds,prompt,output,reasoning
+19B,q001_single,single,q001,dbb030dab610caf680e3c071c3028efc223242b2632500b32b103e1529d04d41,False,True,True,True,,True,,,False,free reference or directive,,,,,,7.701051200041547,1604,832,500
+19C.1,q001_single,single,q001,58da55433304a25fce2de4dd0c27f5de95a73cc413ef3e0b7c8062d0108ba48f,False,True,True,True,,True,True,,False,prose,,,,,,3.223618699994404,2669,183,56
+19C.2,q001_single,single,q001,83ffe3dfdc8c7ad6e3c38b80144c0f14e54cf6aaa67caa4b68fda973d83f2c6f,False,,,,,,,,False,BadRequestError,,0,0,0,0,11.642786699987482,,,
+19B,q001_memory,memory,q001,ef66a7a98f7ac2b2e0e306375c3455255287203756c9e861837f01dbe27fee0c,False,True,True,True,,,,,False,free reference or directive,,,,,,5.787618200003635,234,467,268
+19C.1,q001_memory,memory,q001,33bf2e0646c44495f399aca87c84c338d73d5b75b38ba5c1d80313fccbe3bb42,False,True,True,True,,,True,,False,limitations,,,,,,0.4786788999917917,549,110,51
+19C.2,q001_memory,memory,q001,e50c9b3b6cf70a47ce7917385d4394824a271050041d8ae81aa9a230ae6e8aca,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,17.53619690000778,544,71,13
+19B,q001_control_original,control_original,q001,ef8bfae6bfeae7aca57a83852a04b8465904214bec086d29676d43af3ff64354,False,True,True,True,,True,,,False,free reference or directive,,,,,,1.607469199982006,295,524,259
+19C.1,q001_control_original,control_original,q001,a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8,False,True,True,True,,True,True,,False,prose,,,,,,1.243837500049267,611,185,48
+19C.2,q001_control_original,control_original,q001,1bc40218dbc85c0036353aa5663151b3bdf4ab83f27e3e4c187ecdb43e7da807,False,,,,,,,,False,BadRequestError,,0,0,0,0,1.1195340999984182,,,
+19B,q001_experimental_original,experimental_original,q001,ef8bfae6bfeae7aca57a83852a04b8465904214bec086d29676d43af3ff64354,False,True,True,True,,True,,,False,free reference or directive,,,,,,1.607469199982006,295,524,259
+19C.1,q001_experimental_original,experimental_original,q001,a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8,False,True,True,True,,True,True,,False,prose,,,,,,1.243837500049267,611,185,48
+19C.2,q001_experimental_original,experimental_original,q001,1bc40218dbc85c0036353aa5663151b3bdf4ab83f27e3e4c187ecdb43e7da807,False,,,,,,,,False,BadRequestError,,0,0,0,0,1.1195340999984182,,,
+19B,q043_control_original,control_original,q043,bfddfea59b2db48bdcea45b0a1635bd37be2fd3ce9ab06834095f91338dc2af1,False,False,False,False,,,,,False,invalid JSON or empty,,,,,,2.6648393000359647,2070,1000,705
+19C.1,q043_control_original,control_original,q043,e7a95eb7e2a7f35dd5f900c72558abbd88bde86a19c363282d2270db189baf33,False,True,True,True,,True,True,,False,too_many_points,,,,,,0.9189484000089578,3422,392,87
+19C.2,q043_control_original,control_original,q043,94d64c1dccd89c94a62e7a4ca8dbf75c754210d46838b3ee388be3ce582c62fc,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,0.6550219000200741,3978,118,63
+19B,q043_experimental_original,experimental_original,q043,c73ec536efeb85ba47f4e613f91424a445a3b8b8386838a91688589264a9dce8,False,True,True,False,,False,,,False,free reference or directive,,,,,,1.7801254999940284,247,585,199
+19C.1,q043_experimental_original,experimental_original,q043,f6a602c239449a93678291cdef034c9ab8a97d0f71e4a4b2bb8d1ef3734f50ff,False,True,True,True,,,True,,True,,,,,,,0.7670011000009254,559,118,58
+19C.2,q043_experimental_original,experimental_original,q043,757783af695e3a765543bf4b7b7ca124b0d79112dfd1a8354f8dece10780f014,True,,,True,True,,True,True,True,,uncertainty,0,0,0,0,,,,
+19B,q043_single,single,q043,a2c39adbc8cddd58ead056890b6391b415e187325fa83fa84774615b2116fd95,False,False,False,False,,,,,False,invalid JSON or empty,,,,,,1.8626625000033528,1416,1000,505
+19C.1,q043_single,single,q043,473ed64c4370e2d68047cb3e8eec2ddf971a653c086fcab74e22d09920cd28ae,False,True,True,True,,,False,,False,terminal_claim,,,,,,0.9575488999835216,2299,214,139
+19C.2,q043_single,single,q043,5c3f04b08e4c861db7ecd11ded48adddf75b531198c13de4654e19eb146746d2,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,0.8617928000167012,2690,117,70
+19B,q043_memory,memory,q043,cdbe1684f51dff92772fb62660f01827217889955a781005534a80b74605bf69,False,True,True,True,,,,,True,,,,,,,1.9176581999636255,243,732,244
+19C.1,q043_memory,memory,q043,166e5d07d9779aae5a4cda889b54a913cd2e42963f344f7dde0589f6ff0584ce,False,True,True,True,,,True,,False,limitations,,,,,,0.5200158000225201,558,125,66
+19C.2,q043_memory,memory,q043,7c6f50121bafe4c18923c385b904b3686b360e952f1c6292604585f2c2b1e2a6,False,,,,,,,,False,BadRequestError,,0,0,0,0,1.1320955000119284,,,
+19B,q048_experimental_original,experimental_original,q048,c677b0f024c6abd6e7ad1c4f5d9b9924a5b8758b14117116d41e111bd2fa3e55,False,False,False,False,,,,,False,invalid JSON or empty,,,,,,2.6692713999655098,1613,1000,668
+19C.1,q048_experimental_original,experimental_original,q048,88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4,False,True,True,True,,True,True,,True,,,,,,,0.7271567000425421,2703,293,83
+19C.2,q048_experimental_original,experimental_original,q048,2434a3c24417c1a219435440db75d37d40a3c73d4c28a2c41cdc77a1d6544525,False,,,,,,,,False,BadRequestError,,0,0,0,0,0.775609300006181,,,
+19B,q048_single,single,q048,26ba9e0a7d94c23c6af3d629d0f9fb6c595c3d83fc1a079d5d4558500821e4d0,False,True,True,True,,False,,,False,free reference or directive,,,,,,2.8051983999903314,1587,995,480
+19C.1,q048_single,single,q048,00d0b723de6fb0da3d2b2b7d700c02b423bdffd98c99623fd3a7c07df7a7414f,False,True,True,True,,True,True,,False,prose,,,,,,0.6593311000033282,2629,251,64
+19C.2,q048_single,single,q048,47b76b3ca728f036868cd9ebcae9db1ffbcbbcc18dc3c1248ba8f345f433688f,False,,,,,,,,False,BadRequestError,,0,0,0,0,1.4192278000409715,,,
+19B,q048_memory,memory,q048,445425a17481d6a71ece0f50dd483ceb6216e26357165a4f6f7a535f7fef9997,False,True,True,True,,,,,True,,,,,,,2.411978400021326,243,735,222
+19C.1,q048_memory,memory,q048,b2b32f191aedb7572b7bb3701487713f96588a4be222307a51dfb73a805fea82,False,True,True,True,,,True,,False,limitations,,,,,,0.6565339000080712,558,134,75
+19C.2,q048_memory,memory,q048,1fc6a9d7e3b8755b5b8b2b30dabc75431d91b713c8f754eee570071bc65096f0,False,,,,,,,,False,BadRequestError,,0,0,0,0,0.512687599984929,,,
+19B,q048_control_original,control_original,q048,c677b0f024c6abd6e7ad1c4f5d9b9924a5b8758b14117116d41e111bd2fa3e55,False,False,False,False,,,,,False,invalid JSON or empty,,,,,,2.6692713999655098,1613,1000,668
+19C.1,q048_control_original,control_original,q048,88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4,False,True,True,True,,True,True,,True,,,,,,,0.7271567000425421,2703,293,83
+19C.2,q048_control_original,control_original,q048,2434a3c24417c1a219435440db75d37d40a3c73d4c28a2c41cdc77a1d6544525,False,,,,,,,,False,BadRequestError,,0,0,0,0,0.775609300006181,,,
+19B,q049_single,single,q049,735744a2e4471fc6d3b303458482e3018c42279ffae0f2ee4b5571c5342ee94c,False,True,True,True,,False,,,False,uncited,,,,,,1.4525412999792024,946,418,244
+19C.1,q049_single,single,q049,11ab9e6ce237223022965231ad6de1a9e77f85e0535fa44a933560411035ec2b,False,True,True,True,,,False,,False,limitations,,,,,,0.70446290000109,1499,139,65
+19C.2,q049_single,single,q049,3ba1581f5e6a7cc52bec8dd015f53c9df674d22d8476d8be3338a5b224c8aa8d,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,10.141609799989965,1770,75,20
+19B,q049_memory,memory,q049,cbeb561727e2acc7539ef6865d06d17f7069dd6191c16b4ffd17abf6343c47e8,False,True,True,False,,,,,False,free reference or directive,,,,,,1.6184863000526093,241,543,263
+19C.1,q049_memory,memory,q049,286fcc3fc5fa9cdea712c9be22844bd28bf4e9ab54f3953e4a8b9c1d26e28f64,False,True,True,True,,,True,,False,limitations,,,,,,0.3450128000113182,556,107,48
+19C.2,q049_memory,memory,q049,a4ab92db1d07eecde0d8d4a2477d6e2ce5ec87baccda271817473067c49e1c8f,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,0.7017747000209056,551,62,11
+19B,q049_control_original,control_original,q049,8148320a10c1d443dc6781ea7e8a3b836f5c80f9dbf7971c65b28661e1ec19fa,False,True,True,True,,False,False,,False,terminal,,,,,,1.6926068000029773,243,576,377
+19C.1,q049_control_original,control_original,q049,a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298,False,True,True,True,,,False,,False,limitations,,,,,,0.6222593000275083,555,198,126
+19C.2,q049_control_original,control_original,q049,55a3137e2d13140f908bb5f90e308b3793243e758bd9151ab446db883a9a83cd,True,,,True,True,,True,True,True,,out_of_scope,0,0,0,0,,,,
+19B,q049_experimental_original,experimental_original,q049,8148320a10c1d443dc6781ea7e8a3b836f5c80f9dbf7971c65b28661e1ec19fa,False,True,True,True,,False,False,,False,terminal,,,,,,1.6926068000029773,243,576,377
+19C.1,q049_experimental_original,experimental_original,q049,a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298,False,True,True,True,,,False,,False,limitations,,,,,,0.6222593000275083,555,198,126
+19C.2,q049_experimental_original,experimental_original,q049,55a3137e2d13140f908bb5f90e308b3793243e758bd9151ab446db883a9a83cd,True,,,True,True,,True,True,True,,out_of_scope,0,0,0,0,,,,
+19B,q002_memory,memory,q002,23cc87333cb11b68f3183a7eab47999212213e24609089aac74154a6e078f463,False,True,True,True,,,,,True,,,,,,,1.3525006999843754,234,560,292
+19C.2,q002_memory,memory,q002,09c3397b0903e0f53443970f0afeb7ae26999e02dce3a7baea0d1f899212b45d,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,0.43944559997180477,544,65,10
+19B,q002_control_original,control_original,q002,ca3010c063aed526120e08938e1fb869d823faeaf70549706470c6437c40ba4d,False,True,True,True,,False,,,False,free reference or directive,,,,,,1.8667236999608576,2066,672,325
+19C.2,q002_control_original,control_original,q002,d1d68391cb5a8c99a72eec369af810c82ba613b108f7ecccbe75ad96aea55302,False,,,,,,,,False,BadRequestError,,0,0,0,0,1.273378700017929,,,
+19B,q002_experimental_original,experimental_original,q002,ca3010c063aed526120e08938e1fb869d823faeaf70549706470c6437c40ba4d,False,True,True,True,,False,,,False,free reference or directive,,,,,,1.8667236999608576,2066,672,325
+19C.2,q002_experimental_original,experimental_original,q002,d1d68391cb5a8c99a72eec369af810c82ba613b108f7ecccbe75ad96aea55302,False,,,,,,,,False,BadRequestError,,0,0,0,0,1.273378700017929,,,
+19B,q002_single,single,q002,d8cf6fb379e51367b76d8b59b6739d3626bbe3c2f2b8c7513721b4e4bbbb94cd,False,True,True,False,,True,,,False,free reference or directive,,,,,,2.6071181999868713,2067,842,528
+19C.2,q002_single,single,q002,6d2445f50984cab9ebeef444a607c9e0d330b3d9f66436494cffaccb25ce71a8,False,,,,,,,,False,BadRequestError,,0,0,0,0,0.9245040999958292,,,
+19B,q050_memory,memory,q050,766620559fa8c54315f68123e03359a7fb5c35858788e140df49374318216837,False,True,True,True,,,,,True,,,,,,,1.4594102000119165,236,429,332
+19C.2,q050_memory,memory,q050,caf89bee8415fa400df43e913b27978621048db7664efa74fd6a025bb9a72610,False,True,True,True,True,,True,True,True,,uncertainty,0,0,0,0,0.4985581999644637,1058,58,7
+19B,q050_control_original,control_original,q050,50a74ed73481add2f3485704670f613264022861bfca175170acadfcce3a9d08,False,True,True,True,,False,False,,False,terminal,,,,,,1.3946798999677412,238,448,300
+19C.2,q050_control_original,control_original,q050,cc9aaf5c4015f40626091799f52ac29ad6a61b804cb0d11be31c0cd919d2aceb,True,,,True,True,,True,True,True,,out_of_scope,0,0,0,0,,,,
+19B,q050_experimental_original,experimental_original,q050,50a74ed73481add2f3485704670f613264022861bfca175170acadfcce3a9d08,False,True,True,True,,False,False,,False,terminal,,,,,,1.3946798999677412,238,448,300
+19C.2,q050_experimental_original,experimental_original,q050,cc9aaf5c4015f40626091799f52ac29ad6a61b804cb0d11be31c0cd919d2aceb,True,,,True,True,,True,True,True,,out_of_scope,0,0,0,0,,,,
+19B,q050_single,single,q050,2f3fa91e321505f9331091eb68f2e4c0e24a26ee590500c00091014bc29c6d71,False,True,True,True,,False,,,False,uncited,,,,,,1.6305470000370406,988,586,386
+19C.2,q050_single,single,q050,1b3c3da83cab5c27984f199876b74ce9d4ac954727c4667f1c051ccd760f35c8,False,,,,,,,,False,unattempted,,0,0,0,0,,,,

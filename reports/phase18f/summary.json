@@ -1,0 +1,376 @@
+{
+  "exact": {
+    "control_original": {
+      "planned": 60,
+      "executed": 60,
+      "aligned": 39,
+      "extra": 21,
+      "duplicate_objectives": 0,
+      "duplicate_queries": 0,
+      "complete": 31,
+      "reached_all": 31,
+      "own_hits": 28,
+      "all_hit": 24,
+      "correct": 26,
+      "raw_correct": 43,
+      "calls": 74,
+      "returned": 465,
+      "unique": 337,
+      "candidates": 1860,
+      "seconds": 43.76296870020451,
+      "planning_ms": 14.97840037336573,
+      "same_type_pairs": 0,
+      "executed_pairs": 0,
+      "identical_nonempty_sets": 0,
+      "coverage": 0.6290322580645161,
+      "objective_completion": 0.5961538461538461,
+      "steps": {
+        "recall": 0.43010752688172044,
+        "precision": 0.08655913978494624,
+        "hit": 0.45161290322580644
+      },
+      "initial_steps": {
+        "recall": 0.41397849462365593,
+        "precision": 0.0903225806451613,
+        "hit": 0.43548387096774194
+      },
+      "queries": {
+        "recall": 0.8012820512820513,
+        "precision": 0.16586538461538464,
+        "hit": 0.8653846153846154
+      },
+      "initial_queries": {
+        "recall": 0.7852564102564102,
+        "precision": 0.1807692307692308,
+        "hit": 0.8653846153846154
+      },
+      "accuracy": 0.4727272727272727,
+      "comparable_accuracy": 0.5306122448979592,
+      "confusion": {
+        "answer": {
+          "answer": 20,
+          "uncertainty": 1
+        },
+        "uncertainty": {
+          "answer": 22,
+          "uncertainty": 3
+        },
+        "clarify": {
+          "answer": 6
+        },
+        "out_of_scope": {
+          "out_of_scope": 3
+        }
+      },
+      "median_seconds": 0.645477399986703,
+      "p95_seconds": 2.3145616999827325,
+      "fixed_ok": 26,
+      "unsupported": 22,
+      "abstained": 1,
+      "justified": 20,
+      "early": 0,
+      "continued": 56,
+      "retries": 14,
+      "retrieval": 43.52304479997838,
+      "supported_miss": 8,
+      "withheld": 1,
+      "raw_matrix": {
+        "answer->answer": 40,
+        "answer->uncertainty": 4,
+        "clarify->answer": 6,
+        "uncertainty->answer": 2,
+        "out_of_scope->out_of_scope": 3
+      },
+      "fixed_matrix": {
+        "answer->answer": 20,
+        "uncertainty->answer": 22,
+        "uncertainty->uncertainty": 3,
+        "answer->uncertainty": 1,
+        "clarify->answer": 6,
+        "out_of_scope->out_of_scope": 3
+      },
+      "hits_per_call": 0.3783783783783784
+    },
+    "gate": {
+      "planned": 60,
+      "executed": 60,
+      "aligned": 39,
+      "extra": 21,
+      "duplicate_objectives": 0,
+      "duplicate_queries": 0,
+      "complete": 31,
+      "reached_all": 31,
+      "own_hits": 28,
+      "all_hit": 24,
+      "correct": 27,
+      "raw_correct": 40,
+      "calls": 74,
+      "returned": 465,
+      "unique": 337,
+      "candidates": 1860,
+      "seconds": 43.76296870020451,
+      "planning_ms": 14.97840037336573,
+      "same_type_pairs": 0,
+      "executed_pairs": 0,
+      "identical_nonempty_sets": 0,
+      "coverage": 0.6290322580645161,
+      "objective_completion": 0.5961538461538461,
+      "steps": {
+        "recall": 0.43010752688172044,
+        "precision": 0.08655913978494624,
+        "hit": 0.45161290322580644
+      },
+      "initial_steps": {
+        "recall": 0.41397849462365593,
+        "precision": 0.0903225806451613,
+        "hit": 0.43548387096774194
+      },
+      "queries": {
+        "recall": 0.8012820512820513,
+        "precision": 0.16586538461538464,
+        "hit": 0.8653846153846154
+      },
+      "initial_queries": {
+        "recall": 0.7852564102564102,
+        "precision": 0.1807692307692308,
+        "hit": 0.8653846153846154
+      },
+      "accuracy": 0.4909090909090909,
+      "comparable_accuracy": 0.5510204081632653,
+      "confusion": {
+        "answer": {
+          "answer": 19,
+          "uncertainty": 2
+        },
+        "uncertainty": {
+          "answer": 20,
+          "uncertainty": 5
+        },
+        "clarify": {
+          "answer": 5,
+          "uncertainty": 1
+        },
+        "out_of_scope": {
+          "out_of_scope": 3
+        }
+      },
+      "median_seconds": 0.645477399986703,
+      "p95_seconds": 2.3145616999827325,
+      "fixed_ok": 27,
+      "unsupported": 20,
+      "abstained": 2,
+      "justified": 19,
+      "early": 0,
+      "continued": 56,
+      "retries": 14,
+      "retrieval": 43.52304479997838,
+      "supported_miss": 8,
+      "withheld": 1,
+      "raw_matrix": {
+        "answer->answer": 37,
+        "answer->uncertainty": 7,
+        "clarify->answer": 5,
+        "uncertainty->answer": 2,
+        "clarify->uncertainty": 1,
+        "out_of_scope->out_of_scope": 3
+      },
+      "fixed_matrix": {
+        "answer->answer": 19,
+        "uncertainty->answer": 20,
+        "uncertainty->uncertainty": 5,
+        "answer->uncertainty": 2,
+        "clarify->answer": 5,
+        "clarify->uncertainty": 1,
+        "out_of_scope->out_of_scope": 3
+      },
+      "hits_per_call": 0.3783783783783784
+    }
+  },
+  "compatible": {
+    "control_original": {
+      "planned": 60,
+      "executed": 60,
+      "aligned": 51,
+      "extra": 9,
+      "duplicate_objectives": 0,
+      "duplicate_queries": 0,
+      "complete": 43,
+      "reached_all": 43,
+      "own_hits": 39,
+      "all_hit": 35,
+      "correct": 35,
+      "raw_correct": 43,
+      "calls": 74,
+      "returned": 465,
+      "unique": 337,
+      "candidates": 1860,
+      "seconds": 43.76296870020451,
+      "planning_ms": 14.97840037336573,
+      "same_type_pairs": 0,
+      "executed_pairs": 0,
+      "identical_nonempty_sets": 0,
+      "coverage": 0.8225806451612904,
+      "objective_completion": 0.8269230769230769,
+      "steps": {
+        "recall": 0.5967741935483871,
+        "precision": 0.11827956989247312,
+        "hit": 0.6290322580645161
+      },
+      "initial_steps": {
+        "recall": 0.5806451612903226,
+        "precision": 0.12580645161290324,
+        "hit": 0.6129032258064516
+      },
+      "queries": {
+        "recall": 0.8012820512820513,
+        "precision": 0.16586538461538464,
+        "hit": 0.8653846153846154
+      },
+      "initial_queries": {
+        "recall": 0.7852564102564102,
+        "precision": 0.1807692307692308,
+        "hit": 0.8653846153846154
+      },
+      "accuracy": 0.6363636363636364,
+      "comparable_accuracy": 0.7142857142857143,
+      "confusion": {
+        "answer": {
+          "answer": 29,
+          "uncertainty": 1
+        },
+        "uncertainty": {
+          "answer": 13,
+          "uncertainty": 3
+        },
+        "clarify": {
+          "answer": 6
+        },
+        "out_of_scope": {
+          "out_of_scope": 3
+        }
+      },
+      "median_seconds": 0.645477399986703,
+      "p95_seconds": 2.3145616999827325,
+      "fixed_ok": 35,
+      "unsupported": 13,
+      "abstained": 1,
+      "justified": 29,
+      "early": 0,
+      "continued": 56,
+      "retries": 14,
+      "retrieval": 43.52304479997838,
+      "supported_miss": 9,
+      "withheld": 1,
+      "raw_matrix": {
+        "answer->answer": 40,
+        "answer->uncertainty": 4,
+        "clarify->answer": 6,
+        "uncertainty->answer": 2,
+        "out_of_scope->out_of_scope": 3
+      },
+      "fixed_matrix": {
+        "answer->answer": 29,
+        "uncertainty->answer": 13,
+        "uncertainty->uncertainty": 3,
+        "answer->uncertainty": 1,
+        "clarify->answer": 6,
+        "out_of_scope->out_of_scope": 3
+      },
+      "hits_per_call": 0.527027027027027
+    },
+    "gate": {
+      "planned": 60,
+      "executed": 60,
+      "aligned": 51,
+      "extra": 9,
+      "duplicate_objectives": 0,
+      "duplicate_queries": 0,
+      "complete": 43,
+      "reached_all": 43,
+      "own_hits": 39,
+      "all_hit": 35,
+      "correct": 34,
+      "raw_correct": 40,
+      "calls": 74,
+      "returned": 465,
+      "unique": 337,
+      "candidates": 1860,
+      "seconds": 43.76296870020451,
+      "planning_ms": 14.97840037336573,
+      "same_type_pairs": 0,
+      "executed_pairs": 0,
+      "identical_nonempty_sets": 0,
+      "coverage": 0.8225806451612904,
+      "objective_completion": 0.8269230769230769,
+      "steps": {
+        "recall": 0.5967741935483871,
+        "precision": 0.11827956989247312,
+        "hit": 0.6290322580645161
+      },
+      "initial_steps": {
+        "recall": 0.5806451612903226,
+        "precision": 0.12580645161290324,
+        "hit": 0.6129032258064516
+      },
+      "queries": {
+        "recall": 0.8012820512820513,
+        "precision": 0.16586538461538464,
+        "hit": 0.8653846153846154
+      },
+      "initial_queries": {
+        "recall": 0.7852564102564102,
+        "precision": 0.1807692307692308,
+        "hit": 0.8653846153846154
+      },
+      "accuracy": 0.6181818181818182,
+      "comparable_accuracy": 0.6938775510204082,
+      "confusion": {
+        "answer": {
+          "answer": 27,
+          "uncertainty": 3
+        },
+        "uncertainty": {
+          "answer": 12,
+          "uncertainty": 4
+        },
+        "clarify": {
+          "answer": 5,
+          "uncertainty": 1
+        },
+        "out_of_scope": {
+          "out_of_scope": 3
+        }
+      },
+      "median_seconds": 0.645477399986703,
+      "p95_seconds": 2.3145616999827325,
+      "fixed_ok": 34,
+      "unsupported": 12,
+      "abstained": 3,
+      "justified": 27,
+      "early": 0,
+      "continued": 56,
+      "retries": 14,
+      "retrieval": 43.52304479997838,
+      "supported_miss": 9,
+      "withheld": 1,
+      "raw_matrix": {
+        "answer->answer": 37,
+        "answer->uncertainty": 7,
+        "clarify->answer": 5,
+        "uncertainty->answer": 2,
+        "clarify->uncertainty": 1,
+        "out_of_scope->out_of_scope": 3
+      },
+      "fixed_matrix": {
+        "answer->answer": 27,
+        "uncertainty->answer": 12,
+        "uncertainty->uncertainty": 4,
+        "answer->uncertainty": 3,
+        "clarify->answer": 5,
+        "clarify->uncertainty": 1,
+        "out_of_scope->out_of_scope": 3
+      },
+      "hits_per_call": 0.527027027027027
+    }
+  }
+}

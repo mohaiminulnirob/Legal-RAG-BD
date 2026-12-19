@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "id": "chatcmpl-67ef9c76-9f56-490d-9360-ec014711ffc6",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"response\": {\n    \"outcome\": \"uncertainty\",\n    \"cautions\": [\n      \"facts\",\n      \"insufficient\"\n    ]\n  }\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We lack data, uncertainty."
+        }
+      }
+    ],
+    "created": 1797649392,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_ea5c5e4872",
+    "usage": {
+      "completion_tokens": 58,
+      "prompt_tokens": 1058,
+      "total_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 7,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.162205074,
+      "prompt_time": 0.000910153,
+      "completion_time": 0.089055542,
+      "total_time": 0.089965695
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma641r7zekxvhjxdwr8tt44c",
+      "seed": 210000303
+    }
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "0",
+    "x-ratelimit-remaining-tokens": "7389",
+    "x-ratelimit-reset-requests": "24h0m0s",
+    "x-ratelimit-reset-tokens": "4.582s"
+  },
+  "key": "caf89bee8415fa400df43e913b27978621048db7664efa74fd6a025bb9a72610",
+  "stage": "pilot",
+  "start": "2026-12-19T03:03:12.114569+00:00",
+  "seconds": 0.4985581999644637,
+  "usd": 0
+}

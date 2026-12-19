@@ -1,0 +1,68 @@
+{
+  "key": "286fcc3fc5fa9cdea712c9be22844bd28bf4e9ab54f3953e4a8b9c1d26e28f64",
+  "raw": {
+    "id": "chatcmpl-4ffce057-4c63-48e8-b4f5-1d372f9ffa71",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"unverified\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need to output legal_answer_v1. Since control \"ungrounded\" means unverified? Probably limitation unverified, empty spans, no info. outcome uncertainty? Probably outcome uncertainty. Provide empty arrays. missing_facts maybe none."
+        }
+      }
+    ],
+    "created": 1797647530,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_4a17ee388c",
+    "usage": {
+      "completion_tokens": 107,
+      "prompt_tokens": 556,
+      "total_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.057004674,
+      "prompt_time": 0.007647643,
+      "completion_time": 0.161030683,
+      "total_time": 0.168678326
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma628yhqe9avwm7sksv9jmn8",
+      "seed": 1262361842
+    }
+  },
+  "seconds": 0.3450128000113182,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "15",
+    "x-ratelimit-remaining-tokens": "7052",
+    "x-ratelimit-reset-requests": "20h24m0s",
+    "x-ratelimit-reset-tokens": "7.109s"
+  },
+  "usd": 0
+}

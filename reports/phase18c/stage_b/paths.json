@@ -1,0 +1,254 @@
+{
+  "compatible_control": {
+    "conditioned_gains": [
+      "q022",
+      "q031",
+      "q038"
+    ],
+    "conditioned_losses": [
+      "q004",
+      "q018",
+      "q037",
+      "q042"
+    ],
+    "decision_changes": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031",
+      "q037",
+      "q042",
+      "q052"
+    ],
+    "new_vs_new_target": 34,
+    "new_vs_original_target": 32,
+    "original_matches": 35,
+    "path_changes": [
+      "q004",
+      "q008",
+      "q010",
+      "q018",
+      "q022",
+      "q031",
+      "q033",
+      "q037",
+      "q038",
+      "q042",
+      "q052"
+    ],
+    "raw_gains": [
+      "q037",
+      "q042"
+    ],
+    "raw_losses": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031"
+    ],
+    "retry_changes": {
+      "-1": 1,
+      "-2": 2,
+      "0": 45,
+      "1": 1,
+      "2": 6
+    },
+    "target_changes": [
+      "q008",
+      "q038"
+    ]
+  },
+  "compatible_experimental": {
+    "conditioned_gains": [
+      "q022",
+      "q031",
+      "q038"
+    ],
+    "conditioned_losses": [
+      "q004",
+      "q018",
+      "q037",
+      "q042"
+    ],
+    "decision_changes": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031",
+      "q037",
+      "q042",
+      "q043",
+      "q052"
+    ],
+    "new_vs_new_target": 35,
+    "new_vs_original_target": 32,
+    "original_matches": 36,
+    "path_changes": [
+      "q004",
+      "q008",
+      "q010",
+      "q018",
+      "q022",
+      "q031",
+      "q033",
+      "q037",
+      "q038",
+      "q042",
+      "q043",
+      "q052"
+    ],
+    "raw_gains": [
+      "q037",
+      "q042",
+      "q043"
+    ],
+    "raw_losses": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031"
+    ],
+    "retry_changes": {
+      "-1": 1,
+      "-2": 3,
+      "0": 44,
+      "1": 1,
+      "2": 6
+    },
+    "target_changes": [
+      "q008",
+      "q038",
+      "q043"
+    ]
+  },
+  "exact_control": {
+    "conditioned_gains": [
+      "q004",
+      "q022",
+      "q031",
+      "q038"
+    ],
+    "conditioned_losses": [
+      "q018",
+      "q037",
+      "q042"
+    ],
+    "decision_changes": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031",
+      "q037",
+      "q042",
+      "q052"
+    ],
+    "new_vs_new_target": 27,
+    "new_vs_original_target": 25,
+    "original_matches": 26,
+    "path_changes": [
+      "q004",
+      "q008",
+      "q010",
+      "q018",
+      "q022",
+      "q031",
+      "q033",
+      "q037",
+      "q038",
+      "q042",
+      "q052"
+    ],
+    "raw_gains": [
+      "q037",
+      "q042"
+    ],
+    "raw_losses": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031"
+    ],
+    "retry_changes": {
+      "-1": 1,
+      "-2": 2,
+      "0": 45,
+      "1": 1,
+      "2": 6
+    },
+    "target_changes": [
+      "q008",
+      "q038"
+    ]
+  },
+  "exact_experimental": {
+    "conditioned_gains": [
+      "q004",
+      "q022",
+      "q031",
+      "q038"
+    ],
+    "conditioned_losses": [
+      "q018",
+      "q037",
+      "q042"
+    ],
+    "decision_changes": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031",
+      "q037",
+      "q042",
+      "q043",
+      "q052"
+    ],
+    "new_vs_new_target": 28,
+    "new_vs_original_target": 25,
+    "original_matches": 27,
+    "path_changes": [
+      "q004",
+      "q008",
+      "q010",
+      "q018",
+      "q022",
+      "q031",
+      "q033",
+      "q037",
+      "q038",
+      "q042",
+      "q043",
+      "q052"
+    ],
+    "raw_gains": [
+      "q037",
+      "q042",
+      "q043"
+    ],
+    "raw_losses": [
+      "q004",
+      "q008",
+      "q018",
+      "q022",
+      "q031"
+    ],
+    "retry_changes": {
+      "-1": 1,
+      "-2": 3,
+      "0": 44,
+      "1": 1,
+      "2": 6
+    },
+    "target_changes": [
+      "q008",
+      "q038",
+      "q043"
+    ]
+  }
+}

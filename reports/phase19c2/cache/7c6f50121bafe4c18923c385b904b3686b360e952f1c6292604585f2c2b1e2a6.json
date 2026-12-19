@@ -1,0 +1,24 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "details": {
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/type: expected string, but got object",
+    "type": "invalid_request_error",
+    "code": "json_validate_failed",
+    "failed_generation": "{\n  \"response\": {\n    \"outcome\": \"answer\",\n    \"information\": {\n      \"text\": \"Key contract law issues for a minor’s pressured agreement.\"\n    },\n    \"explanation\": {\n      \"text\": \"The agreement may be voidable because the minor lacks full capacity and because the signing may constitute duress; enforceability depends on whether the minor has ratified the contract or if the contract is for necessities.\"\n    },\n    \"condition1\": {\n      \"text\": \"Check the minor’s age and whether the contract is for necessities (food, shelter, medical care) which may be enforceable despite minority.\"\n    },\n    \"condition2\": {\n      \"text\": \"Assess whether the minor was subjected to duress or undue influence, and whether the minor has subsequently ratified or disaffirmed the contract.\"\n    },\n    \"cautions\": [\n      \"facts\",\n      \"scope\",\n      \"exceptions\"\n    ]\n  }\n}"
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "9",
+    "x-ratelimit-remaining-tokens": "6955",
+    "x-ratelimit-reset-requests": "21h50m24s",
+    "x-ratelimit-reset-tokens": "7.837s"
+  },
+  "key": "7c6f50121bafe4c18923c385b904b3686b360e952f1c6292604585f2c2b1e2a6",
+  "stage": "pilot",
+  "start": "2026-12-19T02:53:45.759849+00:00",
+  "seconds": 1.1320955000119284,
+  "usd": 0
+}

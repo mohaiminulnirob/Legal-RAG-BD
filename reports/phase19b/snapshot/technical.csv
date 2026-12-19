@@ -1,0 +1,5 @@
+arm,scheduled,returned,completed,text,json_object,valid,citations,unknown,exact_quotes,information,prose_reference
+control_original,55,31,14,30,14,0,13,0,3,12,9
+experimental_original,55,31,15,30,15,0,13,0,3,13,9
+memory,55,32,32,32,32,16,0,0,0,30,4
+single,55,31,15,28,15,1,19,0,10,14,11

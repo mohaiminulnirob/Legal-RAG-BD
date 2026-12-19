@@ -1,0 +1,27 @@
+{
+  "time": "2026-12-19T08:20:34.548588+06:00",
+  "model": "openai/gpt-oss-120b",
+  "purpose": "quota only",
+  "usd": 0,
+  "usage": {
+    "completion_tokens": 1,
+    "prompt_tokens": 72,
+    "total_tokens": 73,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "queue_time": 0.288316896,
+    "prompt_time": 0.001367355,
+    "completion_time": 0.002772168,
+    "total_time": 0.004139523
+  },
+  "status": 200,
+  "seconds": 3.5625762999989092,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "27",
+    "x-ratelimit-remaining-tokens": "7927",
+    "x-ratelimit-reset-requests": "17h31m12s",
+    "x-ratelimit-reset-tokens": "547ms"
+  }
+}

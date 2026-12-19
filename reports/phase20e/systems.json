@@ -1,0 +1,34 @@
+{
+  "version": "development-1.0",
+  "default_unchanged": true,
+  "systems": {
+    "conventional": "Phase 8 top five",
+    "original": "Phase 14 native",
+    "candidate": "Phase 18A planner with native attribution, sufficiency, actions and retrieval"
+  },
+  "retrieval": {
+    "corpus": "legal_sections.json",
+    "index": "chroma_db",
+    "lexical": "bm25_index.pkl",
+    "model": "BAAI/bge-small-en-v1.5",
+    "top_k": [
+      5,
+      10,
+      15
+    ],
+    "candidate_k": [
+      20,
+      40,
+      60
+    ],
+    "max_retries": 2
+  },
+  "clarification_limit": 1,
+  "generation": {
+    "provider": "Groq Responses",
+    "model": "openai/gpt-oss-120b",
+    "max_output_tokens": 1000,
+    "store": false
+  },
+  "seed": 1912
+}

@@ -1,0 +1,1340 @@
+{
+  "fixed": {
+    "control": {
+      "compatible": {
+        "attempts": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 5,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 11,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 12,
+              "statutory_text/supported": 20
+            },
+            "credited_hit": 37,
+            "hits": 46,
+            "matched": 65,
+            "misses": 19,
+            "n": 74,
+            "status": {
+              "partially_supported": 5,
+              "supported": 56,
+              "uncertain": 12,
+              "unsupported": 1
+            },
+            "supported_hit": 38,
+            "supported_miss": 9,
+            "withheld_hit": 8
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 8,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 11,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 12,
+              "punishment_provision/unsupported": 5,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 16,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 32,
+            "hits": 46,
+            "matched": 65,
+            "misses": 19,
+            "n": 74,
+            "status": {
+              "partially_supported": 12,
+              "supported": 54,
+              "unsupported": 8
+            },
+            "supported_hit": 34,
+            "supported_miss": 13,
+            "withheld_hit": 12
+          },
+          "transitions": {
+            "partially_supported -> partially_supported": 5,
+            "supported -> partially_supported": 6,
+            "supported -> supported": 47,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 6,
+            "uncertain -> unsupported": 5,
+            "unsupported -> supported": 1
+          }
+        },
+        "final": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 11,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 4,
+              "statutory_text/supported": 20
+            },
+            "credited_hit": 37,
+            "hits": 39,
+            "matched": 51,
+            "misses": 12,
+            "n": 60,
+            "status": {
+              "supported": 56,
+              "uncertain": 4
+            },
+            "supported_hit": 38,
+            "supported_miss": 9,
+            "withheld_hit": 1
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 3,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 10,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 8,
+              "punishment_provision/unsupported": 1,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 16,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 32,
+            "hits": 39,
+            "matched": 51,
+            "misses": 12,
+            "n": 60,
+            "status": {
+              "partially_supported": 7,
+              "supported": 49,
+              "unsupported": 4
+            },
+            "supported_hit": 33,
+            "supported_miss": 9,
+            "withheld_hit": 6
+          },
+          "transitions": {
+            "supported -> partially_supported": 6,
+            "supported -> supported": 47,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 2,
+            "uncertain -> unsupported": 1
+          }
+        }
+      },
+      "exact": {
+        "attempts": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 5,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 11,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 12,
+              "statutory_text/supported": 20
+            },
+            "credited_hit": 26,
+            "hits": 32,
+            "matched": 50,
+            "misses": 18,
+            "n": 74,
+            "status": {
+              "partially_supported": 5,
+              "supported": 56,
+              "uncertain": 12,
+              "unsupported": 1
+            },
+            "supported_hit": 27,
+            "supported_miss": 8,
+            "withheld_hit": 5
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 8,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 11,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 12,
+              "punishment_provision/unsupported": 5,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 16,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 22,
+            "hits": 32,
+            "matched": 50,
+            "misses": 18,
+            "n": 74,
+            "status": {
+              "partially_supported": 12,
+              "supported": 54,
+              "unsupported": 8
+            },
+            "supported_hit": 24,
+            "supported_miss": 12,
+            "withheld_hit": 8
+          },
+          "transitions": {
+            "partially_supported -> partially_supported": 5,
+            "supported -> partially_supported": 6,
+            "supported -> supported": 47,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 6,
+            "uncertain -> unsupported": 5,
+            "unsupported -> supported": 1
+          }
+        },
+        "final": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 11,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 4,
+              "statutory_text/supported": 20
+            },
+            "credited_hit": 26,
+            "hits": 28,
+            "matched": 39,
+            "misses": 11,
+            "n": 60,
+            "status": {
+              "supported": 56,
+              "uncertain": 4
+            },
+            "supported_hit": 27,
+            "supported_miss": 8,
+            "withheld_hit": 1
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 3,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 10,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 8,
+              "punishment_provision/unsupported": 1,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 16,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 22,
+            "hits": 28,
+            "matched": 39,
+            "misses": 11,
+            "n": 60,
+            "status": {
+              "partially_supported": 7,
+              "supported": 49,
+              "unsupported": 4
+            },
+            "supported_hit": 23,
+            "supported_miss": 8,
+            "withheld_hit": 5
+          },
+          "transitions": {
+            "supported -> partially_supported": 6,
+            "supported -> supported": 47,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 2,
+            "uncertain -> unsupported": 1
+          }
+        }
+      }
+    },
+    "experimental": {
+      "compatible": {
+        "attempts": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 5,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 10,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 12,
+              "relevant_legal_rule/uncertain": 2,
+              "relevant_legal_rule/unsupported": 1,
+              "statutory_text/supported": 22
+            },
+            "credited_hit": 42,
+            "hits": 54,
+            "matched": 71,
+            "misses": 17,
+            "n": 78,
+            "status": {
+              "partially_supported": 5,
+              "supported": 57,
+              "uncertain": 14,
+              "unsupported": 2
+            },
+            "supported_hit": 43,
+            "supported_miss": 7,
+            "withheld_hit": 11
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 8,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 10,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 12,
+              "punishment_provision/unsupported": 5,
+              "relevant_legal_rule/supported": 3,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 18,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 40,
+            "hits": 54,
+            "matched": 71,
+            "misses": 17,
+            "n": 78,
+            "status": {
+              "partially_supported": 12,
+              "supported": 58,
+              "unsupported": 8
+            },
+            "supported_hit": 42,
+            "supported_miss": 11,
+            "withheld_hit": 12
+          },
+          "transitions": {
+            "partially_supported -> partially_supported": 5,
+            "supported -> partially_supported": 6,
+            "supported -> supported": 48,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 8,
+            "uncertain -> unsupported": 5,
+            "unsupported -> supported": 2
+          }
+        },
+        "final": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 10,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 4,
+              "relevant_legal_rule/uncertain": 1,
+              "statutory_text/supported": 22
+            },
+            "credited_hit": 42,
+            "hits": 45,
+            "matched": 55,
+            "misses": 10,
+            "n": 62,
+            "status": {
+              "supported": 57,
+              "uncertain": 5
+            },
+            "supported_hit": 43,
+            "supported_miss": 7,
+            "withheld_hit": 2
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 3,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 9,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 8,
+              "punishment_provision/unsupported": 1,
+              "relevant_legal_rule/supported": 1,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 18,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 38,
+            "hits": 45,
+            "matched": 55,
+            "misses": 10,
+            "n": 62,
+            "status": {
+              "partially_supported": 7,
+              "supported": 51,
+              "unsupported": 4
+            },
+            "supported_hit": 39,
+            "supported_miss": 7,
+            "withheld_hit": 6
+          },
+          "transitions": {
+            "supported -> partially_supported": 6,
+            "supported -> supported": 48,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 3,
+            "uncertain -> unsupported": 1
+          }
+        }
+      },
+      "exact": {
+        "attempts": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 5,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 10,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 12,
+              "relevant_legal_rule/uncertain": 2,
+              "relevant_legal_rule/unsupported": 1,
+              "statutory_text/supported": 22
+            },
+            "credited_hit": 31,
+            "hits": 40,
+            "matched": 56,
+            "misses": 16,
+            "n": 78,
+            "status": {
+              "partially_supported": 5,
+              "supported": 57,
+              "uncertain": 14,
+              "unsupported": 2
+            },
+            "supported_hit": 32,
+            "supported_miss": 6,
+            "withheld_hit": 8
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 8,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 10,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 12,
+              "punishment_provision/unsupported": 5,
+              "relevant_legal_rule/supported": 3,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 18,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 30,
+            "hits": 40,
+            "matched": 56,
+            "misses": 16,
+            "n": 78,
+            "status": {
+              "partially_supported": 12,
+              "supported": 58,
+              "unsupported": 8
+            },
+            "supported_hit": 32,
+            "supported_miss": 10,
+            "withheld_hit": 8
+          },
+          "transitions": {
+            "partially_supported -> partially_supported": 5,
+            "supported -> partially_supported": 6,
+            "supported -> supported": 48,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 8,
+            "uncertain -> unsupported": 5,
+            "unsupported -> supported": 2
+          }
+        },
+        "final": {
+          "original": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/supported": 17,
+              "procedural_rule/supported": 10,
+              "punishment_provision/supported": 6,
+              "punishment_provision/uncertain": 4,
+              "relevant_legal_rule/uncertain": 1,
+              "statutory_text/supported": 22
+            },
+            "credited_hit": 31,
+            "hits": 34,
+            "matched": 43,
+            "misses": 9,
+            "n": 62,
+            "status": {
+              "supported": 57,
+              "uncertain": 5
+            },
+            "supported_hit": 32,
+            "supported_miss": 6,
+            "withheld_hit": 2
+          },
+          "specific": {
+            "by_requirement": {
+              "exception_or_defence_provision/supported": 2,
+              "offence_definition+offence_elements/partially_supported": 3,
+              "offence_definition+offence_elements/supported": 13,
+              "offence_definition+offence_elements/unsupported": 1,
+              "procedural_rule/supported": 9,
+              "procedural_rule/unsupported": 1,
+              "punishment_provision/partially_supported": 1,
+              "punishment_provision/supported": 8,
+              "punishment_provision/unsupported": 1,
+              "relevant_legal_rule/supported": 1,
+              "statutory_text/partially_supported": 3,
+              "statutory_text/supported": 18,
+              "statutory_text/unsupported": 1
+            },
+            "credited_hit": 28,
+            "hits": 34,
+            "matched": 43,
+            "misses": 9,
+            "n": 62,
+            "status": {
+              "partially_supported": 7,
+              "supported": 51,
+              "unsupported": 4
+            },
+            "supported_hit": 29,
+            "supported_miss": 6,
+            "withheld_hit": 5
+          },
+          "transitions": {
+            "supported -> partially_supported": 6,
+            "supported -> supported": 48,
+            "supported -> unsupported": 3,
+            "uncertain -> partially_supported": 1,
+            "uncertain -> supported": 3,
+            "uncertain -> unsupported": 1
+          }
+        }
+      }
+    }
+  },
+  "fresh": {
+    "compatible": {
+      "control_original": {
+        "accuracy": 0.6363636363636364,
+        "aligned": 51,
+        "all_hit": 35,
+        "assessment_ms": 191.7470000917092,
+        "calls": 74,
+        "candidates": 1860,
+        "comparable_accuracy": 0.7142857142857143,
+        "complete": 43,
+        "completed": 56,
+        "confusion": {
+          "answer": {
+            "answer": 29,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 13,
+            "uncertainty": 3
+          }
+        },
+        "control_drift": [],
+        "correct": 35,
+        "coverage": 0.8225806451612904,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 60,
+        "executed_pairs": 0,
+        "extra": 9,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.6129032258064516,
+          "precision": 0.12580645161290324,
+          "recall": 0.5806451612903226
+        },
+        "median_seconds": 0.645477399986703,
+        "objective_completion": 0.8269230769230769,
+        "own_hits": 39,
+        "p95_seconds": 2.3145616999827325,
+        "planned": 60,
+        "planning_ms": 14.97840037336573,
+        "queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.16586538461538464,
+          "recall": 0.8012820512820513
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/supported": 17,
+            "procedural_rule/supported": 11,
+            "punishment_provision/supported": 6,
+            "punishment_provision/uncertain": 4,
+            "statutory_text/supported": 20
+          },
+          "credited_hit": 37,
+          "hits": 39,
+          "matched": 51,
+          "misses": 12,
+          "n": 60,
+          "status": {
+            "supported": 56,
+            "uncertain": 4
+          },
+          "supported_hit": 38,
+          "supported_miss": 9,
+          "withheld_hit": 1
+        },
+        "raw_correct": 43,
+        "reached_all": 43,
+        "retries": 14,
+        "returned": 465,
+        "same_type_pairs": 0,
+        "seconds": 43.76296870020451,
+        "steps": {
+          "hit": 0.6290322580645161,
+          "precision": 0.11827956989247312,
+          "recall": 0.5967741935483871
+        },
+        "terminal": {
+          "completed": 48,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 4
+        },
+        "unique": 337
+      },
+      "control_specific": {
+        "accuracy": 0.6181818181818182,
+        "aligned": 51,
+        "all_hit": 33,
+        "assessment_ms": 155.80630011390895,
+        "calls": 79,
+        "candidates": 2200,
+        "comparable_accuracy": 0.6938775510204082,
+        "complete": 43,
+        "completed": 49,
+        "confusion": {
+          "answer": {
+            "answer": 26,
+            "uncertainty": 2
+          },
+          "clarify": {
+            "answer": 5,
+            "uncertainty": 1
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 13,
+            "uncertainty": 5
+          }
+        },
+        "control_drift": [],
+        "correct": 34,
+        "coverage": 0.8225806451612904,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 57,
+        "executed_pairs": 0,
+        "extra": 9,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.5806451612903226,
+          "precision": 0.11935483870967743,
+          "recall": 0.5483870967741935
+        },
+        "median_seconds": 0.6582113000331447,
+        "objective_completion": 0.8269230769230769,
+        "own_hits": 37,
+        "p95_seconds": 2.1705687000066973,
+        "planned": 60,
+        "planning_ms": 14.102700399234891,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.1568286492918846,
+          "recall": 0.8205128205128205
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/partially_supported": 3,
+            "offence_definition+offence_elements/supported": 13,
+            "offence_definition+offence_elements/unsupported": 1,
+            "procedural_rule/supported": 10,
+            "procedural_rule/unsupported": 1,
+            "punishment_provision/partially_supported": 1,
+            "punishment_provision/supported": 8,
+            "statutory_text/partially_supported": 2,
+            "statutory_text/supported": 16
+          },
+          "credited_hit": 31,
+          "hits": 37,
+          "matched": 48,
+          "misses": 11,
+          "n": 57,
+          "status": {
+            "partially_supported": 6,
+            "supported": 49,
+            "unsupported": 2
+          },
+          "supported_hit": 33,
+          "supported_miss": 9,
+          "withheld_hit": 4
+        },
+        "raw_correct": 40,
+        "reached_all": 40,
+        "retries": 22,
+        "returned": 550,
+        "same_type_pairs": 0,
+        "seconds": 47.142593300144654,
+        "steps": {
+          "hit": 0.5967741935483871,
+          "precision": 0.10430107526881721,
+          "recall": 0.5698924731182796
+        },
+        "terminal": {
+          "completed": 44,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 8
+        },
+        "unique": 381
+      },
+      "experimental_original": {
+        "accuracy": 0.6545454545454545,
+        "aligned": 57,
+        "all_hit": 37,
+        "assessment_ms": 204.4878999586217,
+        "calls": 78,
+        "candidates": 2000,
+        "comparable_accuracy": 0.7346938775510204,
+        "complete": 47,
+        "completed": 57,
+        "confusion": {
+          "answer": {
+            "answer": 29,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 12,
+            "uncertainty": 4
+          }
+        },
+        "control_drift": [],
+        "correct": 36,
+        "coverage": 0.9193548387096774,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 62,
+        "executed_pairs": 3,
+        "extra": 7,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.7096774193548387,
+          "precision": 0.14516129032258066,
+          "recall": 0.6774193548387096
+        },
+        "median_seconds": 0.6117658000439405,
+        "objective_completion": 0.9038461538461539,
+        "own_hits": 45,
+        "p95_seconds": 2.482053400017321,
+        "planned": 64,
+        "planning_ms": 20.055900269653648,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.1686965811965812,
+          "recall": 0.8224358974358974
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/supported": 17,
+            "procedural_rule/supported": 10,
+            "punishment_provision/supported": 6,
+            "punishment_provision/uncertain": 4,
+            "relevant_legal_rule/uncertain": 1,
+            "statutory_text/supported": 22
+          },
+          "credited_hit": 42,
+          "hits": 45,
+          "matched": 55,
+          "misses": 10,
+          "n": 62,
+          "status": {
+            "supported": 57,
+            "uncertain": 5
+          },
+          "supported_hit": 43,
+          "supported_miss": 7,
+          "withheld_hit": 2
+        },
+        "raw_correct": 42,
+        "reached_all": 46,
+        "retries": 16,
+        "returned": 500,
+        "same_type_pairs": 4,
+        "seconds": 46.58021759992698,
+        "steps": {
+          "hit": 0.7258064516129032,
+          "precision": 0.13548387096774195,
+          "recall": 0.6935483870967742
+        },
+        "terminal": {
+          "completed": 47,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 5
+        },
+        "unique": 354
+      },
+      "experimental_specific": {
+        "accuracy": 0.6363636363636364,
+        "aligned": 57,
+        "all_hit": 36,
+        "assessment_ms": 164.9676002562046,
+        "calls": 83,
+        "candidates": 2280,
+        "comparable_accuracy": 0.7142857142857143,
+        "complete": 47,
+        "completed": 53,
+        "confusion": {
+          "answer": {
+            "answer": 27,
+            "uncertainty": 2
+          },
+          "clarify": {
+            "answer": 5,
+            "uncertainty": 1
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 12,
+            "uncertainty": 5
+          }
+        },
+        "control_drift": [],
+        "correct": 35,
+        "coverage": 0.9193548387096774,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 61,
+        "executed_pairs": 4,
+        "extra": 7,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.7096774193548387,
+          "precision": 0.14838709677419357,
+          "recall": 0.6720430107526881
+        },
+        "median_seconds": 0.6683373000123538,
+        "objective_completion": 0.9038461538461539,
+        "own_hits": 45,
+        "p95_seconds": 2.139507699990645,
+        "planned": 64,
+        "planning_ms": 14.25760006532073,
+        "queries": {
+          "hit": 0.9038461538461539,
+          "precision": 0.16130819752143283,
+          "recall": 0.8455128205128205
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/partially_supported": 3,
+            "offence_definition+offence_elements/supported": 13,
+            "offence_definition+offence_elements/unsupported": 1,
+            "procedural_rule/supported": 9,
+            "procedural_rule/unsupported": 1,
+            "punishment_provision/partially_supported": 1,
+            "punishment_provision/supported": 8,
+            "relevant_legal_rule/supported": 2,
+            "statutory_text/partially_supported": 2,
+            "statutory_text/supported": 19
+          },
+          "credited_hit": 39,
+          "hits": 45,
+          "matched": 54,
+          "misses": 9,
+          "n": 61,
+          "status": {
+            "partially_supported": 6,
+            "supported": 53,
+            "unsupported": 2
+          },
+          "supported_hit": 41,
+          "supported_miss": 7,
+          "withheld_hit": 4
+        },
+        "raw_correct": 40,
+        "reached_all": 44,
+        "retries": 22,
+        "returned": 570,
+        "same_type_pairs": 4,
+        "seconds": 49.548895100015216,
+        "steps": {
+          "hit": 0.7258064516129032,
+          "precision": 0.13333333333333333,
+          "recall": 0.6935483870967742
+        },
+        "terminal": {
+          "completed": 44,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 8
+        },
+        "unique": 397
+      }
+    },
+    "exact": {
+      "control_original": {
+        "accuracy": 0.4727272727272727,
+        "aligned": 39,
+        "all_hit": 24,
+        "assessment_ms": 191.7470000917092,
+        "calls": 74,
+        "candidates": 1860,
+        "comparable_accuracy": 0.5306122448979592,
+        "complete": 31,
+        "completed": 56,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 22,
+            "uncertainty": 3
+          }
+        },
+        "control_drift": [],
+        "correct": 26,
+        "coverage": 0.6290322580645161,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 60,
+        "executed_pairs": 0,
+        "extra": 21,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.43548387096774194,
+          "precision": 0.0903225806451613,
+          "recall": 0.41397849462365593
+        },
+        "median_seconds": 0.645477399986703,
+        "objective_completion": 0.5961538461538461,
+        "own_hits": 28,
+        "p95_seconds": 2.3145616999827325,
+        "planned": 60,
+        "planning_ms": 14.97840037336573,
+        "queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.16586538461538464,
+          "recall": 0.8012820512820513
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/supported": 17,
+            "procedural_rule/supported": 11,
+            "punishment_provision/supported": 6,
+            "punishment_provision/uncertain": 4,
+            "statutory_text/supported": 20
+          },
+          "credited_hit": 26,
+          "hits": 28,
+          "matched": 39,
+          "misses": 11,
+          "n": 60,
+          "status": {
+            "supported": 56,
+            "uncertain": 4
+          },
+          "supported_hit": 27,
+          "supported_miss": 8,
+          "withheld_hit": 1
+        },
+        "raw_correct": 43,
+        "reached_all": 31,
+        "retries": 14,
+        "returned": 465,
+        "same_type_pairs": 0,
+        "seconds": 43.76296870020451,
+        "steps": {
+          "hit": 0.45161290322580644,
+          "precision": 0.08655913978494624,
+          "recall": 0.43010752688172044
+        },
+        "terminal": {
+          "completed": 48,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 4
+        },
+        "unique": 337
+      },
+      "control_specific": {
+        "accuracy": 0.4909090909090909,
+        "aligned": 39,
+        "all_hit": 22,
+        "assessment_ms": 155.80630011390895,
+        "calls": 79,
+        "candidates": 2200,
+        "comparable_accuracy": 0.5510204081632653,
+        "complete": 31,
+        "completed": 49,
+        "confusion": {
+          "answer": {
+            "answer": 18,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 5,
+            "uncertainty": 1
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 21,
+            "uncertainty": 6
+          }
+        },
+        "control_drift": [],
+        "correct": 27,
+        "coverage": 0.6290322580645161,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 57,
+        "executed_pairs": 0,
+        "extra": 21,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.4032258064516129,
+          "precision": 0.08387096774193549,
+          "recall": 0.3817204301075269
+        },
+        "median_seconds": 0.6582113000331447,
+        "objective_completion": 0.5961538461538461,
+        "own_hits": 26,
+        "p95_seconds": 2.1705687000066973,
+        "planned": 60,
+        "planning_ms": 14.102700399234891,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.1568286492918846,
+          "recall": 0.8205128205128205
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/partially_supported": 3,
+            "offence_definition+offence_elements/supported": 13,
+            "offence_definition+offence_elements/unsupported": 1,
+            "procedural_rule/supported": 10,
+            "procedural_rule/unsupported": 1,
+            "punishment_provision/partially_supported": 1,
+            "punishment_provision/supported": 8,
+            "statutory_text/partially_supported": 2,
+            "statutory_text/supported": 16
+          },
+          "credited_hit": 21,
+          "hits": 26,
+          "matched": 36,
+          "misses": 10,
+          "n": 57,
+          "status": {
+            "partially_supported": 6,
+            "supported": 49,
+            "unsupported": 2
+          },
+          "supported_hit": 23,
+          "supported_miss": 8,
+          "withheld_hit": 3
+        },
+        "raw_correct": 40,
+        "reached_all": 28,
+        "retries": 22,
+        "returned": 550,
+        "same_type_pairs": 0,
+        "seconds": 47.142593300144654,
+        "steps": {
+          "hit": 0.41935483870967744,
+          "precision": 0.07473118279569893,
+          "recall": 0.4032258064516129
+        },
+        "terminal": {
+          "completed": 44,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 8
+        },
+        "unique": 381
+      },
+      "experimental_original": {
+        "accuracy": 0.4909090909090909,
+        "aligned": 45,
+        "all_hit": 26,
+        "assessment_ms": 204.4878999586217,
+        "calls": 78,
+        "candidates": 2000,
+        "comparable_accuracy": 0.5510204081632653,
+        "complete": 35,
+        "completed": 57,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 21,
+            "uncertainty": 4
+          }
+        },
+        "control_drift": [],
+        "correct": 27,
+        "coverage": 0.7258064516129032,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 62,
+        "executed_pairs": 3,
+        "extra": 19,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.532258064516129,
+          "precision": 0.10967741935483871,
+          "recall": 0.510752688172043
+        },
+        "median_seconds": 0.6117658000439405,
+        "objective_completion": 0.6730769230769231,
+        "own_hits": 34,
+        "p95_seconds": 2.482053400017321,
+        "planned": 64,
+        "planning_ms": 20.055900269653648,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.1686965811965812,
+          "recall": 0.8224358974358974
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/supported": 17,
+            "procedural_rule/supported": 10,
+            "punishment_provision/supported": 6,
+            "punishment_provision/uncertain": 4,
+            "relevant_legal_rule/uncertain": 1,
+            "statutory_text/supported": 22
+          },
+          "credited_hit": 31,
+          "hits": 34,
+          "matched": 43,
+          "misses": 9,
+          "n": 62,
+          "status": {
+            "supported": 57,
+            "uncertain": 5
+          },
+          "supported_hit": 32,
+          "supported_miss": 6,
+          "withheld_hit": 2
+        },
+        "raw_correct": 42,
+        "reached_all": 34,
+        "retries": 16,
+        "returned": 500,
+        "same_type_pairs": 4,
+        "seconds": 46.58021759992698,
+        "steps": {
+          "hit": 0.5483870967741935,
+          "precision": 0.10376344086021506,
+          "recall": 0.5268817204301075
+        },
+        "terminal": {
+          "completed": 47,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 5
+        },
+        "unique": 354
+      },
+      "experimental_specific": {
+        "accuracy": 0.509090909090909,
+        "aligned": 45,
+        "all_hit": 25,
+        "assessment_ms": 164.9676002562046,
+        "calls": 83,
+        "candidates": 2280,
+        "comparable_accuracy": 0.5714285714285714,
+        "complete": 35,
+        "completed": 53,
+        "confusion": {
+          "answer": {
+            "answer": 19,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 5,
+            "uncertainty": 1
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 20,
+            "uncertainty": 6
+          }
+        },
+        "control_drift": [],
+        "correct": 28,
+        "coverage": 0.7258064516129032,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "executed": 61,
+        "executed_pairs": 4,
+        "extra": 19,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.532258064516129,
+          "precision": 0.11290322580645162,
+          "recall": 0.5053763440860215
+        },
+        "median_seconds": 0.6683373000123538,
+        "objective_completion": 0.6730769230769231,
+        "own_hits": 34,
+        "p95_seconds": 2.139507699990645,
+        "planned": 64,
+        "planning_ms": 14.25760006532073,
+        "queries": {
+          "hit": 0.9038461538461539,
+          "precision": 0.16130819752143283,
+          "recall": 0.8455128205128205
+        },
+        "ratings": {
+          "by_requirement": {
+            "exception_or_defence_provision/supported": 2,
+            "offence_definition+offence_elements/partially_supported": 3,
+            "offence_definition+offence_elements/supported": 13,
+            "offence_definition+offence_elements/unsupported": 1,
+            "procedural_rule/supported": 9,
+            "procedural_rule/unsupported": 1,
+            "punishment_provision/partially_supported": 1,
+            "punishment_provision/supported": 8,
+            "relevant_legal_rule/supported": 2,
+            "statutory_text/partially_supported": 2,
+            "statutory_text/supported": 19
+          },
+          "credited_hit": 29,
+          "hits": 34,
+          "matched": 42,
+          "misses": 8,
+          "n": 61,
+          "status": {
+            "partially_supported": 6,
+            "supported": 53,
+            "unsupported": 2
+          },
+          "supported_hit": 31,
+          "supported_miss": 6,
+          "withheld_hit": 3
+        },
+        "raw_correct": 40,
+        "reached_all": 32,
+        "retries": 22,
+        "returned": 570,
+        "same_type_pairs": 4,
+        "seconds": 49.548895100015216,
+        "steps": {
+          "hit": 0.5483870967741935,
+          "precision": 0.10376344086021506,
+          "recall": 0.5268817204301075
+        },
+        "terminal": {
+          "completed": 44,
+          "no_reasoning_steps": 3,
+          "uncertainty_acknowledged": 8
+        },
+        "unique": 397
+      }
+    }
+  }
+}

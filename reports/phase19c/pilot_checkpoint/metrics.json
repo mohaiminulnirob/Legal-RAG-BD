@@ -1,0 +1,151 @@
+{
+  "control_original": {
+    "slots": 4,
+    "status": {
+      "unattempted": 4
+    },
+    "checks": {
+      "completed": {
+        "None": 4
+      },
+      "parsed": {
+        "None": 4
+      },
+      "repaired": {
+        "None": 4
+      },
+      "fields": {
+        "None": 4
+      },
+      "schema": {
+        "None": 4
+      },
+      "citations": {
+        "None": 4
+      },
+      "policy": {
+        "None": 4
+      },
+      "passed": {
+        "None": 4
+      },
+      "error": {
+        "None": 4
+      }
+    }
+  },
+  "experimental_original": {
+    "slots": 4,
+    "status": {
+      "unattempted": 4
+    },
+    "checks": {
+      "completed": {
+        "None": 4
+      },
+      "parsed": {
+        "None": 4
+      },
+      "repaired": {
+        "None": 4
+      },
+      "fields": {
+        "None": 4
+      },
+      "schema": {
+        "None": 4
+      },
+      "citations": {
+        "None": 4
+      },
+      "policy": {
+        "None": 4
+      },
+      "passed": {
+        "None": 4
+      },
+      "error": {
+        "None": 4
+      }
+    }
+  },
+  "memory": {
+    "slots": 4,
+    "status": {
+      "unattempted": 4
+    },
+    "checks": {
+      "completed": {
+        "None": 4
+      },
+      "parsed": {
+        "None": 4
+      },
+      "repaired": {
+        "None": 4
+      },
+      "fields": {
+        "None": 4
+      },
+      "schema": {
+        "None": 4
+      },
+      "citations": {
+        "None": 4
+      },
+      "policy": {
+        "None": 4
+      },
+      "passed": {
+        "None": 4
+      },
+      "error": {
+        "None": 4
+      }
+    }
+  },
+  "single": {
+    "slots": 4,
+    "status": {
+      "unattempted": 4
+    },
+    "checks": {
+      "completed": {
+        "None": 4
+      },
+      "parsed": {
+        "None": 4
+      },
+      "repaired": {
+        "None": 4
+      },
+      "fields": {
+        "None": 4
+      },
+      "schema": {
+        "None": 4
+      },
+      "citations": {
+        "None": 4
+      },
+      "policy": {
+        "None": 4
+      },
+      "passed": {
+        "None": 4
+      },
+      "error": {
+        "None": 4
+      }
+    }
+  },
+  "cost": {
+    "attempts": 0,
+    "metered": 0,
+    "input": 0,
+    "output": 0,
+    "reasoning": [],
+    "seconds": 0,
+    "usd": 0
+  }
+}

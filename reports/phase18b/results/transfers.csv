@@ -1,0 +1,15 @@
+planner,mode,query_id,target,call,final,expected,incoming,displaced,incoming_gold,displaced_gold,score,weak_score,matches,focus,context,source_step,source_call,source_rank
+control,exact,q008,step_2,2,True,step_1,act_act-print-11_section_0105,act_act-print-11_section_0430,False,False,5,3,"[""statutory_text""]",[],"[""definition"", ""section"", ""theft""]",step_1,1,4
+control,exact,q041,step_2,3,True,step_2,act_act-print-11_section_0352,act_act-print-11_section_0341,False,False,7,3,"[""exception_or_defence_provision""]",[],"[""caused"", ""death"", ""murder"", ""provocation"", ""sudden""]",step_1,1,3
+control,exact,q051,step_2,2,True,step_1,act_act-print-24_section_0033,act_act-print-24_section_0197,True,False,4,2,"[""statutory_text""]",[],"[""confession"", ""police""]",step_1,1,5
+control,exact,q053,step_2,2,True,step_2,act_act-print-11_section_0085,act_act-print-11_section_0340,False,False,5,3,"[""exception_or_defence_provision""]",[],"[""defence"", ""offence"", ""self""]",step_1,1,2
+control,compatible,q008,step_2,2,True,step_1,act_act-print-11_section_0105,act_act-print-11_section_0430,False,False,5,3,"[""statutory_text""]",[],"[""definition"", ""section"", ""theft""]",step_1,1,4
+control,compatible,q041,step_2,3,True,step_2,act_act-print-11_section_0352,act_act-print-11_section_0341,False,False,7,3,"[""exception_or_defence_provision""]",[],"[""caused"", ""death"", ""murder"", ""provocation"", ""sudden""]",step_1,1,3
+control,compatible,q051,step_2,2,True,step_1,act_act-print-24_section_0033,act_act-print-24_section_0197,True,False,4,2,"[""statutory_text""]",[],"[""confession"", ""police""]",step_1,1,5
+control,compatible,q053,step_2,2,True,step_2,act_act-print-11_section_0085,act_act-print-11_section_0340,False,False,5,3,"[""exception_or_defence_provision""]",[],"[""defence"", ""offence"", ""self""]",step_1,1,2
+experimental,exact,q008,step_2,2,True,step_1,act_act-print-11_section_0105,act_act-print-11_section_0430,False,False,5,3,"[""statutory_text""]",[],"[""definition"", ""section"", ""theft""]",step_1,1,4
+experimental,exact,q041,step_2,3,True,step_2,act_act-print-11_section_0352,act_act-print-11_section_0341,False,False,7,3,"[""exception_or_defence_provision""]",[],"[""caused"", ""death"", ""murder"", ""provocation"", ""sudden""]",step_1,1,3
+experimental,exact,q053,step_2,2,True,step_2,act_act-print-11_section_0085,act_act-print-11_section_0340,False,False,5,3,"[""exception_or_defence_provision""]",[],"[""defence"", ""offence"", ""self""]",step_1,1,2
+experimental,compatible,q008,step_2,2,True,step_1,act_act-print-11_section_0105,act_act-print-11_section_0430,False,False,5,3,"[""statutory_text""]",[],"[""definition"", ""section"", ""theft""]",step_1,1,4
+experimental,compatible,q041,step_2,3,True,step_2,act_act-print-11_section_0352,act_act-print-11_section_0341,False,False,7,3,"[""exception_or_defence_provision""]",[],"[""caused"", ""death"", ""murder"", ""provocation"", ""sudden""]",step_1,1,3
+experimental,compatible,q053,step_2,2,True,step_2,act_act-print-11_section_0085,act_act-print-11_section_0340,False,False,5,3,"[""exception_or_defence_provision""]",[],"[""defence"", ""offence"", ""self""]",step_1,1,2

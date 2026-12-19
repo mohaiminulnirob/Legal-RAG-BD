@@ -1,0 +1,180 @@
+{
+  "control_original": {
+    "slots": 4,
+    "status": {
+      "returned": 4
+    },
+    "checks": {
+      "completed": {
+        "True": 4
+      },
+      "parsed": {
+        "True": 4
+      },
+      "repaired": {
+        "False": 4
+      },
+      "fields": {
+        "True": 4
+      },
+      "schema": {
+        "True": 4
+      },
+      "citations": {
+        "True": 3,
+        "None": 1
+      },
+      "policy": {
+        "True": 3,
+        "False": 1
+      },
+      "passed": {
+        "False": 3,
+        "True": 1
+      },
+      "error": {
+        "prose": 1,
+        "too_many_points": 1,
+        "None": 1,
+        "limitations": 1
+      }
+    }
+  },
+  "experimental_original": {
+    "slots": 4,
+    "status": {
+      "returned": 4
+    },
+    "checks": {
+      "completed": {
+        "True": 4
+      },
+      "parsed": {
+        "True": 4
+      },
+      "repaired": {
+        "False": 4
+      },
+      "fields": {
+        "True": 4
+      },
+      "schema": {
+        "True": 4
+      },
+      "citations": {
+        "True": 2,
+        "None": 2
+      },
+      "policy": {
+        "True": 3,
+        "False": 1
+      },
+      "passed": {
+        "False": 2,
+        "True": 2
+      },
+      "error": {
+        "prose": 1,
+        "None": 2,
+        "limitations": 1
+      }
+    }
+  },
+  "memory": {
+    "slots": 4,
+    "status": {
+      "returned": 4
+    },
+    "checks": {
+      "completed": {
+        "True": 4
+      },
+      "parsed": {
+        "True": 4
+      },
+      "repaired": {
+        "False": 4
+      },
+      "fields": {
+        "True": 4
+      },
+      "schema": {
+        "True": 4
+      },
+      "citations": {
+        "None": 4
+      },
+      "policy": {
+        "True": 4
+      },
+      "passed": {
+        "False": 4
+      },
+      "error": {
+        "limitations": 4
+      }
+    }
+  },
+  "single": {
+    "slots": 4,
+    "status": {
+      "returned": 4
+    },
+    "checks": {
+      "completed": {
+        "True": 4
+      },
+      "parsed": {
+        "True": 4
+      },
+      "repaired": {
+        "False": 4
+      },
+      "fields": {
+        "True": 4
+      },
+      "schema": {
+        "True": 4
+      },
+      "citations": {
+        "True": 2,
+        "None": 2
+      },
+      "policy": {
+        "True": 2,
+        "False": 2
+      },
+      "passed": {
+        "False": 4
+      },
+      "error": {
+        "prose": 2,
+        "terminal_claim": 1,
+        "limitations": 1
+      }
+    }
+  },
+  "cost": {
+    "attempts": 13,
+    "metered": 13,
+    "input": 19167,
+    "output": 2449,
+    "reasoning": [
+      56,
+      51,
+      48,
+      87,
+      58,
+      139,
+      66,
+      83,
+      64,
+      75,
+      65,
+      48,
+      126
+    ],
+    "seconds": 11.824406000145245,
+    "usd": 0
+  }
+}

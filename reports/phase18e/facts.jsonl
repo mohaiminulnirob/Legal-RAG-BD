@@ -1,0 +1,55 @@
+{"query": "q001", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q002", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q003", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q004", "expected": [], "action": "information", "facts": {"intent": {"state": "present", "sources": ["act_act-print-11_section_0340", "act_act-print-11_section_0100", "act_act-print-11_section_0077", "act_act-print-11_section_0351"]}}, "questions": []}
+{"query": "q005", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q006", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q007", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q008", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q009", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q010", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q011", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q012", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q013", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q014", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q015", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q016", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q017", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q018", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q019", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q020", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q021", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q022", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q023", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q024", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q025", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q026", "expected": [], "action": "clarify", "facts": {"terms": {"state": "absent", "sources": ["act_act-print-26_section_0018", "act_act-print-26_section_0026", "act_act-print-36_section_0033", "act_act-print-24_section_0122"]}}, "questions": [{"key": "terms", "question": "What obligations did each party agree to?"}]}
+{"query": "q027", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q028", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q029", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q030", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q031", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q032", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q033", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q034", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q035", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q036", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q037", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q038", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q039", "expected": ["what the person intended or knew when acting"], "action": "clarify", "facts": {"intent": {"state": "absent", "sources": ["act_act-print-11_section_0340", "act_act-print-11_section_0040", "act_act-print-11_section_0351"]}}, "questions": [{"key": "intent", "question": "What did the actor intend or know about likely harm?"}]}
+{"query": "q040", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q041", "expected": ["the sequence and nature of events", "whether the statutory exception conditions are met"], "action": "clarify", "facts": {"intent": {"state": "absent", "sources": ["act_act-print-11_section_0342", "act_act-print-11_section_0352", "act_act-print-11_section_0351", "act_act-print-11_section_0380", "act_act-print-11_section_0341", "act_act-print-11_section_0381", "act_act-print-11_section_0340"]}, "sequence": {"state": "absent", "sources": ["act_act-print-11_section_0342", "act_act-print-11_section_0399", "act_act-print-11_section_0352", "act_act-print-11_section_0041", "act_act-print-11_section_0380", "act_act-print-11_section_0381"]}}, "questions": [{"key": "intent", "question": "What did the actor intend or know about likely harm?"}, {"key": "sequence", "question": "Who initiated force and in what sequence did events occur?"}]}
+{"query": "q042", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q043", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q044", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q045", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q046", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q047", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q048", "expected": ["the contract terms", "the loss claimed and its causal connection to the breach"], "action": "clarify", "facts": {"loss": {"state": "absent", "sources": ["act_act-print-26_section_0090", "act_act-print-26_section_0084"]}, "terms": {"state": "absent", "sources": ["act_act-print-26_section_0090", "act_act-print-36_section_0033", "act_act-print-26_section_0084", "act_act-print-270_section_0004"]}}, "questions": [{"key": "loss", "question": "What loss resulted from the breach and how?"}, {"key": "terms", "question": "What obligations did each party agree to?"}]}
+{"query": "q049", "expected": [], "action": "out_of_scope", "facts": {}, "questions": []}
+{"query": "q050", "expected": [], "action": "out_of_scope", "facts": {}, "questions": []}
+{"query": "q051", "expected": [], "action": "information", "facts": {}, "questions": []}
+{"query": "q052", "expected": ["how death was caused", "the actor's intention or knowledge", "circumstances surrounding the event"], "action": "clarify", "facts": {"intent": {"state": "absent", "sources": ["act_act-print-11_section_0340", "act_act-print-11_section_0341", "act_act-print-11_section_0118"]}}, "questions": [{"key": "intent", "question": "What did the actor intend or know about likely harm?"}]}
+{"query": "q053", "expected": ["who initiated force", "the nature and immediacy of the threat", "the force used and circumstances"], "action": "clarify", "facts": {"sequence": {"state": "absent", "sources": ["act_act-print-11_section_0109", "act_act-print-24_section_0135", "act_act-print-11_section_0106", "act_act-print-11_section_0115"]}, "threat": {"state": "absent", "sources": ["act_act-print-11_section_0085", "act_act-print-11_section_0109", "act_act-print-11_section_0106", "act_act-print-11_section_0115", "act_act-print-192_section_0004"]}}, "questions": [{"key": "sequence", "question": "Who initiated force and in what sequence did events occur?"}, {"key": "threat", "question": "What threat was present when force was used?"}]}
+{"query": "q054", "expected": ["the agreement terms", "the parties' competence", "the consideration and object", "whether consent was free"], "action": "clarify", "facts": {"terms": {"state": "absent", "sources": ["act_act-print-26_section_0028", "act_act-print-26_section_0004", "act_act-print-26_section_0012", "act_act-print-26_section_0019", "act_act-print-26_section_0022"]}, "consent": {"state": "absent", "sources": ["act_act-print-26_section_0028", "act_act-print-26_section_0012", "act_act-print-26_section_0022"]}}, "questions": [{"key": "terms", "question": "What obligations did each party agree to?"}, {"key": "consent", "question": "Was consent freely given and under what circumstances?"}]}
+{"query": "q055", "expected": [], "action": "out_of_scope", "facts": {}, "questions": []}

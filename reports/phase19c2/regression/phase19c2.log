@@ -1,0 +1,16 @@
+test_context (test_control2.Checks.test_context) ... ok
+test_gate (test_control2.Checks.test_gate) ... ok
+test_ids (test_control2.Checks.test_ids) ... ok
+test_length (test_control2.Checks.test_length) ... ok
+test_limit (test_control2.Checks.test_limit) ... ok
+test_notes (test_control2.Checks.test_notes) ... ok
+test_prose (test_control2.Checks.test_prose) ... ok
+test_quote (test_control2.Checks.test_quote) ... ok
+test_replay (test_control2.Checks.test_replay) ... ok
+test_terminal (test_control2.Checks.test_terminal) ... ok
+test_unsupported (test_control2.Checks.test_unsupported) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.430s
+
+OK

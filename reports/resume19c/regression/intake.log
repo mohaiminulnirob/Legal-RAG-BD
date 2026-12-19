@@ -1,0 +1,14 @@
+﻿.\.venv\Scripts\python.exe : test_blank (test_coordinate.Coordinator.test_blank) ... ok
+At line:77 char:229
++ ... napshot.py; .\.venv\Scripts\python.exe -B -X utf8 -m unittest discove ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_blank (tes...t_blank) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+test_closed (test_coordinate.Coordinator.test_closed) ... ok
+test_masks (test_coordinate.Coordinator.test_masks) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+OK

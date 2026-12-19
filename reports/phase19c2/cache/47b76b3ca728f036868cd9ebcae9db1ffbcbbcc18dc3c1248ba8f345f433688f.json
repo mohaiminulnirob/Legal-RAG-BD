@@ -1,0 +1,24 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "details": {
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/type: expected string, but got object",
+    "type": "invalid_request_error",
+    "code": "json_validate_failed",
+    "failed_generation": "{\n  \"response\": {\n    \"outcome\": \"answer\",\n    \"cautions\": [],\n    \"condition1\": {\n      \"primary\": \"P4\",\n      \"secondary\": \"P5\",\n      \"text\": \"Compensation for loss or damage that naturally arose in the usual course of things from the breach, or which the parties knew when they made the contract to be likely to result, but not for remote or indirect loss.\"\n    },\n    \"condition2\": {\n      \"primary\": \"NONE\",\n      \"secondary\": \"NONE\",\n      \"text\": \"NONE\"\n    },\n    \"explanation\": {\n      \"primary\": \"P3\",\n      \"secondary\": \"NONE\",\n      \"text\": \"If the party elects to rescind the contract, it may recover from the breaching party compensation for any loss incurred due to non‑performance.\"\n    },\n    \"information\": {\n      \"primary\": \"P4\",\n      \"secondary\": \"NONE\",\n      \"text\": \"When a contract has been broken, the injured party is entitled to compensation for loss or damage caused by the breach.\"\n    }\n  }\n}"
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "7",
+    "x-ratelimit-remaining-tokens": "4817",
+    "x-ratelimit-reset-requests": "22h19m12s",
+    "x-ratelimit-reset-tokens": "23.872s"
+  },
+  "key": "47b76b3ca728f036868cd9ebcae9db1ffbcbbcc18dc3c1248ba8f345f433688f",
+  "stage": "pilot",
+  "start": "2026-12-19T02:55:49.674919+00:00",
+  "seconds": 1.4192278000409715,
+  "usd": 0
+}

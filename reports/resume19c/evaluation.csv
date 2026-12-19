@@ -1,0 +1,9 @@
+phase,stage,arm,scheduled,unattempted,interrupted,api_error,returned,completed,schema,fields,citations,policy,repaired,passed
+19C.1,pilot,control_original,4,4,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,pilot,experimental_original,4,4,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,pilot,memory,4,4,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,pilot,single,4,4,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,full,control_original,55,55,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,full,experimental_original,55,55,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,full,memory,55,55,0,0,0,NA,NA,NA,NA,NA,NA,NA
+19C.1,full,single,55,55,0,0,0,NA,NA,NA,NA,NA,NA,NA

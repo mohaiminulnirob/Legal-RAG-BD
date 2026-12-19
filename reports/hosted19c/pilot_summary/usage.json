@@ -1,0 +1,24 @@
+{
+  "states": {
+    "returned": 13
+  },
+  "unique": 13,
+  "slots": 16,
+  "gate": "fail",
+  "failures": {
+    "prose": 3,
+    "limitations": 6,
+    "too_many_points": 1,
+    "terminal_claim": 1
+  },
+  "seconds": 11.824406000145245,
+  "mean_seconds": 0.909569692318865,
+  "median_seconds": 0.70446290000109,
+  "usd": 0,
+  "prompt": 19167,
+  "prompt_metered": 13,
+  "completion": 2449,
+  "completion_metered": 13,
+  "reasoning": 966,
+  "reasoning_metered": 13
+}

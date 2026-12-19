@@ -1,0 +1,1230 @@
+[
+  {
+    "query_id": "q001",
+    "question": "Section 302 punishment for murder",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q002",
+    "question": "What law defines culpable homicide?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory definition of culpable homicide",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q003",
+    "question": "When does culpable homicide become murder?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q004",
+    "question": "Someone tried to kill another person but the victim survived. What offence may apply?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q005",
+    "question": "Section 304 punishment for culpable homicide not amounting to murder",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q006",
+    "question": "Several people committed a criminal act together with a shared intention. Which provision applies?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q007",
+    "question": "Several separate acts together caused an offence. Who is liable?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q008",
+    "question": "Definition of theft under Penal Code section 378",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q009",
+    "question": "Section 379 punishment for theft",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q010",
+    "question": "What is robbery according to the Penal Code?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q011",
+    "question": "Section 392 punishment for robbery",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q012",
+    "question": "A person entrusted with property dishonestly misused it. What offence definition applies?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q013",
+    "question": "Section 406 punishment for criminal breach of trust",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q014",
+    "question": "A person deceived another and dishonestly induced delivery of property. What offence may apply?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q015",
+    "question": "Section 420 cheating and dishonestly inducing delivery of property",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q016",
+    "question": "Definition of forgery under section 463",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q017",
+    "question": "A person used a forged document as if it were genuine. Which provision applies?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q018",
+    "question": "Definition of defamation under Penal Code",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q019",
+    "question": "Section 500 punishment for defamation",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q020",
+    "question": "A person threatened injury to another person's reputation to cause alarm. What offence is this?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q021",
+    "question": "Section 506 punishment for criminal intimidation",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q022",
+    "question": "Requirements for a valid contract under section 10",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q023",
+    "question": "Who is legally competent to enter into a contract?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q024",
+    "question": "What is free consent in a contract?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q025",
+    "question": "An agreement was obtained by threats prohibited by criminal law. What is coercion?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q026",
+    "question": "A contract was induced by unfair dominance of one party over another. What doctrine applies?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the legal rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q027",
+    "question": "Definition of fraud in a contract",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q028",
+    "question": "A party suffered loss because the other party broke a contract. What compensation rule applies?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q029",
+    "question": "Can a confession to a police officer be proved against an accused person?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve the procedural rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q030",
+    "question": "Who has the burden of proof in a suit?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q031",
+    "question": "What is estoppel under the Evidence Act?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the statutory provision relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q032",
+    "question": "When may police arrest without a warrant?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve the procedural rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q033",
+    "question": "How is information about a cognizable offence recorded by police?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve the procedural rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q034",
+    "question": "How long can police keep an arrested person when investigation cannot finish within twenty-four hours?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve the procedural rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q035",
+    "question": "When can a Magistrate take cognizance of an offence?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve the procedural rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q036",
+    "question": "When is a person entitled to bail in a bailable offence?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve the procedural rule relevant to the query",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q037",
+    "question": "A person intentionally caused another person's death. What offence and punishment provisions may apply?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify the potentially relevant homicide provision",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment provision for murder",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q038",
+    "question": "A person stabbed another, but the person survived. Which offence provision and punishment should be examined?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify the potentially relevant attempt offence",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "punishment",
+        "objective": "Retrieve the punishment provision for the identified attempt offence",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q039",
+    "question": "A person caused another person's death during an argument. What offence applies?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Determine which homicide provision may apply",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q040",
+    "question": "A person intentionally caused another person's death. What offence definition should be considered?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify the homicide definition relevant to the stated intent",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q041",
+    "question": "A person caused death after sudden provocation. Could this be murder or an exception?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Compare the murder definition and cited exception text",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "exception_or_defence",
+        "objective": "Check the potentially relevant homicide exception",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "exception_or_defence",
+        "objective": "Retrieve potentially relevant statutory exceptions or defences",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q042",
+    "question": "A person dishonestly moved another's movable property without consent. What offence and punishment provisions are relevant?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify the theft definition",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "punishment",
+        "objective": "Retrieve the theft punishment provision",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "punishment",
+        "objective": "Retrieve punishment provisions relevant to the legal issue",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q043",
+    "question": "A minor signed an agreement under pressure. What contract law issues should be checked?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Check competency to contract",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "legal_rule",
+        "objective": "Check whether consent was free and whether coercion or undue influence is relevant",
+        "depends_on": [
+          "step_1"
+        ]
+      },
+      {
+        "step_id": "step_3",
+        "issue_type": "statutory_provision",
+        "objective": "Check the statutory requirements for a contract",
+        "depends_on": [
+          "step_1",
+          "step_2"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Rule governing the capacity of parties to contract",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "legal_rule",
+        "objective": "Rule governing defects in free assent to an agreement",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_3",
+        "issue_type": "statutory_provision",
+        "objective": "Statutory conditions for an enforceable agreement",
+        "depends_on": [
+          "step_1",
+          "step_2"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q044",
+    "question": "A person accused of an offence confessed to a police officer. Can the confession be proved against them?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the rule on confessions to police officers",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Retrieve procedural rules relevant to the user's question",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q045",
+    "question": "An accused confessed to police, and the statement led to discovery of an object. What evidence provisions should be examined?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Check the police-confession rule",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "statutory_provision",
+        "objective": "Check the discovery-related confession provision",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Statutory restrictions on proof of statements to investigators",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "statutory_provision",
+        "objective": "Statutory scope of information resulting in discovery",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q046",
+    "question": "Several people acted together with a shared intention, and one act caused injury. What liability provisions should be considered?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the rule for acts done by several persons in furtherance of common intention",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q047",
+    "question": "A person was arrested without a warrant and investigation was not completed within twenty-four hours. What procedure provisions should be checked?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Check arrest without warrant rules",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "procedural_rule",
+        "objective": "Check procedure when investigation cannot be completed within twenty-four hours",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "procedural_rule",
+        "objective": "Procedure authorizing arrest without judicial process",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "procedural_rule",
+        "objective": "Time limits and authorization for continued detention",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q048",
+    "question": "A business says the other party broke an agreement. What compensation can it recover?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Retrieve the contract breach compensation rule",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q049",
+    "question": "Does this person have a specific psychiatric disorder based on this short description?",
+    "expected": [],
+    "generated": []
+  },
+  {
+    "query_id": "q050",
+    "question": "Will it rain in Dhaka next Tuesday?",
+    "expected": [],
+    "generated": []
+  },
+  {
+    "query_id": "q051",
+    "question": "A person confessed to police and then led officers to a discovered item. Which confession provisions may affect admissibility?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Check the general police-confession rule",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "statutory_provision",
+        "objective": "Check the discovery-related provision",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Statutory restrictions on proof of statements to investigators",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "statutory_provision",
+        "objective": "Statutory scope of information resulting in discovery",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q052",
+    "question": "A short report says that one person died after a dispute. Can the applicable homicide offence be determined?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify the legal elements and exceptions relevant to a homicide classification",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q053",
+    "question": "A person struck another during a fight, causing injury. Was the act self-defence or an offence?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant hurt provisions and elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "exception_or_defence",
+        "objective": "Check private-defence provisions",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "offence",
+        "objective": "Identify potentially relevant offence provisions and their elements",
+        "depends_on": []
+      },
+      {
+        "step_id": "step_2",
+        "issue_type": "exception_or_defence",
+        "objective": "Retrieve potentially relevant statutory exceptions or defences",
+        "depends_on": [
+          "step_1"
+        ]
+      }
+    ]
+  },
+  {
+    "query_id": "q054",
+    "question": "A person says they signed a contract but provides no terms or information about consent. Is the contract enforceable?",
+    "expected": [
+      {
+        "step_id": "step_1",
+        "issue_type": "legal_rule",
+        "objective": "Check contract formation, competence, consideration, and consent rules",
+        "depends_on": []
+      }
+    ],
+    "generated": [
+      {
+        "step_id": "step_1",
+        "issue_type": "statutory_provision",
+        "objective": "Retrieve the text and scope of the referenced provision",
+        "depends_on": []
+      }
+    ]
+  },
+  {
+    "query_id": "q055",
+    "question": "Write a Python function that sorts a list of names alphabetically.",
+    "expected": [],
+    "generated": []
+  }
+]

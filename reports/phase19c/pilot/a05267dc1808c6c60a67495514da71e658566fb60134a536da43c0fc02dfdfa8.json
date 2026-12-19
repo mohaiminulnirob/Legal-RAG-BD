@@ -1,0 +1,62 @@
+{
+  "key": "a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8",
+  "raw": {
+    "id": "chatcmpl-03d87e4d-9e25-4c84-9253-023c4797b7f0",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"Punishment for murder is death or life imprisonment, plus possible fine.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Section 302 of the Penal Code, 1860 specifies death or life imprisonment as the penalty, with a fine also applicable.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need to output legal_answer_v1. Since control completed, we provide information. Use spans P1. Provide info: punishment. Conditions maybe none. Explanation maybe same. outcome answer. limitation information_only. missing_facts empty."
+        }
+      }
+    ],
+    "created": 1797646975,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_998410db10",
+    "usage": {
+      "completion_tokens": 185,
+      "prompt_tokens": 611,
+      "total_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.055117833,
+      "prompt_time": 0.026467271,
+      "completion_time": 0.392080931,
+      "total_time": 0.418548202
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma61qzz6e9ctk7q9mer5cs4z",
+      "seed": 1773668324
+    }
+  },
+  "seconds": 1.243837500049267,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "24",
+    "x-ratelimit-remaining-tokens": "7279",
+    "x-ratelimit-reset-requests": "18h14m24s",
+    "x-ratelimit-reset-tokens": "5.407s"
+  },
+  "usd": 0
+}

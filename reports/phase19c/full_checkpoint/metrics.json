@@ -1,0 +1,151 @@
+{
+  "control_original": {
+    "slots": 55,
+    "status": {
+      "unattempted": 55
+    },
+    "checks": {
+      "completed": {
+        "None": 55
+      },
+      "parsed": {
+        "None": 55
+      },
+      "repaired": {
+        "None": 55
+      },
+      "fields": {
+        "None": 55
+      },
+      "schema": {
+        "None": 55
+      },
+      "citations": {
+        "None": 55
+      },
+      "policy": {
+        "None": 55
+      },
+      "passed": {
+        "None": 55
+      },
+      "error": {
+        "None": 55
+      }
+    }
+  },
+  "experimental_original": {
+    "slots": 55,
+    "status": {
+      "unattempted": 55
+    },
+    "checks": {
+      "completed": {
+        "None": 55
+      },
+      "parsed": {
+        "None": 55
+      },
+      "repaired": {
+        "None": 55
+      },
+      "fields": {
+        "None": 55
+      },
+      "schema": {
+        "None": 55
+      },
+      "citations": {
+        "None": 55
+      },
+      "policy": {
+        "None": 55
+      },
+      "passed": {
+        "None": 55
+      },
+      "error": {
+        "None": 55
+      }
+    }
+  },
+  "memory": {
+    "slots": 55,
+    "status": {
+      "unattempted": 55
+    },
+    "checks": {
+      "completed": {
+        "None": 55
+      },
+      "parsed": {
+        "None": 55
+      },
+      "repaired": {
+        "None": 55
+      },
+      "fields": {
+        "None": 55
+      },
+      "schema": {
+        "None": 55
+      },
+      "citations": {
+        "None": 55
+      },
+      "policy": {
+        "None": 55
+      },
+      "passed": {
+        "None": 55
+      },
+      "error": {
+        "None": 55
+      }
+    }
+  },
+  "single": {
+    "slots": 55,
+    "status": {
+      "unattempted": 55
+    },
+    "checks": {
+      "completed": {
+        "None": 55
+      },
+      "parsed": {
+        "None": 55
+      },
+      "repaired": {
+        "None": 55
+      },
+      "fields": {
+        "None": 55
+      },
+      "schema": {
+        "None": 55
+      },
+      "citations": {
+        "None": 55
+      },
+      "policy": {
+        "None": 55
+      },
+      "passed": {
+        "None": 55
+      },
+      "error": {
+        "None": 55
+      }
+    }
+  },
+  "cost": {
+    "attempts": 0,
+    "metered": 0,
+    "input": 0,
+    "output": 0,
+    "reasoning": [],
+    "seconds": 0,
+    "usd": 0
+  }
+}

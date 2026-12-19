@@ -1,0 +1,64 @@
+{
+  "raw": {
+    "id": "chatcmpl-a4e238ab-e8f0-4ca4-bffa-169a82a2adec",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"response\": {\n    \"outcome\": \"uncertainty\",\n    \"cautions\": [\n      \"facts\",\n      \"insufficient\"\n    ]\n  }\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We must answer uncertainty due to lack of facts."
+        }
+      }
+    ],
+    "created": 1797649145,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_420c059a6a",
+    "usage": {
+      "completion_tokens": 62,
+      "prompt_tokens": 551,
+      "total_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 11,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.054192167,
+      "prompt_time": 0.021504092,
+      "completion_time": 0.130639996,
+      "total_time": 0.152144088
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma63t70be1nsk6qxz1qny72w",
+      "seed": 1088847426
+    }
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "4",
+    "x-ratelimit-remaining-tokens": "7374",
+    "x-ratelimit-reset-requests": "23h2m24s",
+    "x-ratelimit-reset-tokens": "4.695s"
+  },
+  "key": "a4ab92db1d07eecde0d8d4a2477d6e2ce5ec87baccda271817473067c49e1c8f",
+  "stage": "pilot",
+  "start": "2026-12-19T02:59:04.766015+00:00",
+  "seconds": 0.7017747000209056,
+  "usd": 0
+}

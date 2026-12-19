@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Legal-RAG-BD review release 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version","stage","version","source","benchmark","prior_manifest","parent_A","sheets","attestation"],
+  "properties": {
+    "schema_version": {"const":"1.0"},
+    "stage": {"enum":["A","B"]},
+    "version": {"type":"string","pattern":"^[1-9][0-9]*\\.[0-9]+\\.[0-9]+$"},
+    "source": {"$ref":"#/$defs/digest"},
+    "benchmark": {"$ref":"#/$defs/digest"},
+    "prior_manifest": {"$ref":"#/$defs/digest"},
+    "attestation": {"const":"independent_review_and_adjudication_recorded"},
+    "parent_A": {"anyOf":[{"type":"null"},{"$ref":"#/$defs/digest"}]},
+    "sheets": {"type":"array","minItems":3,"maxItems":3,"items":{
+      "type":"object","additionalProperties":false,"required":["source_sha256","rows"],
+      "properties":{"source_sha256":{"$ref":"#/$defs/digest"},"rows":{"type":"array","items":{
+        "type":"object","required":["query_id","reviewer","date"],"additionalProperties":{"type":"string"}}}}
+    }},
+    "mapping": {"type":"array","minItems":65,"maxItems":65,"uniqueItems":true,"items":{
+      "type":"object","additionalProperties":false,"required":["query_id","expected_id","system_id","relation"],
+      "properties":{
+        "query_id":{"type":"string","pattern":"^q[0-9]{3}$"},
+        "expected_id":{"type":"string","pattern":"^(scope|step_[1-9][0-9]*)$"},
+        "system_id":{"type":"string","pattern":"^(step_[1-9][0-9]*)?$"},
+        "relation":{"enum":["equivalent","partial","missing","different","ambiguous","scope_in","scope_out","scope_uncertain"]}
+      },
+      "if":{"properties":{"relation":{"const":"equivalent"}}},
+      "then":{"properties":{"system_id":{"minLength":1}}},
+      "else":{"properties":{"system_id":{"const":""}}}
+    }}
+  },
+  "if":{"properties":{"stage":{"const":"A"}}},
+  "then":{"required":["mapping"],"properties":{"parent_A":{"type":"null"},"sheets":{"items":{"properties":{"rows":{"minItems":65,"maxItems":65}}}}}},
+  "else":{"not":{"required":["mapping"]},"properties":{"parent_A":{"$ref":"#/$defs/digest"},"sheets":{"items":{"properties":{"rows":{"minItems":55,"maxItems":55}}}}}}
+}

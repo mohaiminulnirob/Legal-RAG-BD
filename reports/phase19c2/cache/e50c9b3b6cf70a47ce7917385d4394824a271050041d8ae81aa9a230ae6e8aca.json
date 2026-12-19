@@ -1,0 +1,64 @@
+{
+  "raw": {
+    "id": "chatcmpl-6bf9ebf8-d009-4133-bdce-ad35b0751254",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"response\": {\n    \"outcome\": \"uncertainty\",\n    \"cautions\": [\n      \"facts\",\n      \"scope\",\n      \"exceptions\",\n      \"currency\"\n    ]\n  }\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We lack sufficient info, need specifics. Likely uncertainty."
+        }
+      }
+    ],
+    "created": 1797648578,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_fd94a72f1e",
+    "usage": {
+      "completion_tokens": 71,
+      "prompt_tokens": 544,
+      "total_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 13,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.295897488,
+      "prompt_time": 0.01227128,
+      "completion_time": 0.105106484,
+      "total_time": 0.117377764
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma638xgge7ebx4aekcwkzhkd",
+      "seed": 1475001216
+    }
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "13",
+    "x-ratelimit-remaining-tokens": "6998",
+    "x-ratelimit-reset-requests": "20h52m48s",
+    "x-ratelimit-reset-tokens": "7.515s"
+  },
+  "key": "e50c9b3b6cf70a47ce7917385d4394824a271050041d8ae81aa9a230ae6e8aca",
+  "stage": "pilot",
+  "start": "2026-12-19T02:49:21.419146+00:00",
+  "seconds": 17.53619690000778,
+  "usd": 0
+}

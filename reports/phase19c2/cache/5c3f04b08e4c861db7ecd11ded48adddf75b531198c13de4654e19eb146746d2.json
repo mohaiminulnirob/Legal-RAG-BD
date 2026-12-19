@@ -1,0 +1,64 @@
+{
+  "raw": {
+    "id": "chatcmpl-28fb4687-d52c-4d8a-bbb9-680d2e5c17fc",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"response\": {\n    \"outcome\": \"uncertainty\",\n    \"cautions\": [\n      \"insufficient\"\n    ]\n  }\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need answer with outcome answer, include condition1, condition2, explanation, information, cautions. Use spans. Issue: minor contract voidable, consent under pressure, consideration. Use P1? Actually section 25 about consideration not relevant. Might lack. Might be insufficient support. Probably uncertainty. Use outcome uncertainty with cautions insufficient."
+        }
+      }
+    ],
+    "created": 1797648764,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_4e60736618",
+    "usage": {
+      "completion_tokens": 117,
+      "prompt_tokens": 2690,
+      "total_tokens": 2807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 70,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.325316571,
+      "prompt_time": 0.061691949,
+      "completion_time": 0.214924656,
+      "total_time": 0.276616605
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma63ejt8e5dadbqc69hmkvs3",
+      "seed": 468637095
+    }
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "10",
+    "x-ratelimit-remaining-tokens": "4827",
+    "x-ratelimit-reset-requests": "21h36m0s",
+    "x-ratelimit-reset-tokens": "23.797s"
+  },
+  "key": "5c3f04b08e4c861db7ecd11ded48adddf75b531198c13de4654e19eb146746d2",
+  "stage": "pilot",
+  "start": "2026-12-19T02:52:43.895820+00:00",
+  "seconds": 0.8617928000167012,
+  "usd": 0
+}

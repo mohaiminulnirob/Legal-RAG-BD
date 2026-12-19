@@ -1,0 +1,6 @@
+arm,scheduled,returned,completed,fields,schema,policy,citations,repaired,passed,answers,points,linked,verified_spans,old_returned,old_completed,old_valid,paired,gained,lost
+single,55,0,NA,NA,NA,NA,NA,NA,NA,0,0,0,0,31,15,1,0,0,0
+control_original,55,0,NA,NA,NA,NA,NA,NA,NA,0,0,0,0,31,14,0,0,0,0
+experimental_original,55,0,NA,NA,NA,NA,NA,NA,NA,0,0,0,0,31,15,0,0,0,0
+memory,55,0,NA,NA,NA,NA,NA,NA,NA,0,0,0,0,32,32,16,0,0,0
+all,220,0,NA,NA,NA,NA,NA,NA,NA,0,0,0,0,125,76,17,0,0,0

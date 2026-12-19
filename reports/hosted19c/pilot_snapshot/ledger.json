@@ -1,0 +1,675 @@
+[
+  {
+    "id": "q001_single",
+    "arm": "single",
+    "key": "58da55433304a25fce2de4dd0c27f5de95a73cc413ef3e0b7c8062d0108ba48f",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 3.223618699994404,
+    "usage": {
+      "completion_tokens": 183,
+      "prompt_tokens": 2669,
+      "total_tokens": 2852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 56,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.056693183,
+      "prompt_time": 0.063135956,
+      "completion_time": 0.280857485,
+      "total_time": 0.343993441
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"Section 302 prescribes death or life imprisonment and a fine for murder.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"The punishment reflects the severity of the offence as defined in the Penal Code.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": false,
+    "error": "prose"
+  },
+  {
+    "id": "q001_memory",
+    "arm": "memory",
+    "key": "33bf2e0646c44495f399aca87c84c338d73d5b75b38ba5c1d80313fccbe3bb42",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.4786788999917917,
+    "usage": {
+      "completion_tokens": 110,
+      "prompt_tokens": 549,
+      "total_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 51,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.056469501,
+      "prompt_time": 0.007097445,
+      "completion_time": 0.143884069,
+      "total_time": 0.150981514
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"unverified\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": true,
+    "passed": false,
+    "error": "limitations"
+  },
+  {
+    "id": "q001_control_original",
+    "arm": "control_original",
+    "key": "a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 1.243837500049267,
+    "usage": {
+      "completion_tokens": 185,
+      "prompt_tokens": 611,
+      "total_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.055117833,
+      "prompt_time": 0.026467271,
+      "completion_time": 0.392080931,
+      "total_time": 0.418548202
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"Punishment for murder is death or life imprisonment, plus possible fine.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Section 302 of the Penal Code, 1860 specifies death or life imprisonment as the penalty, with a fine also applicable.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": false,
+    "error": "prose"
+  },
+  {
+    "id": "q001_experimental_original",
+    "arm": "experimental_original",
+    "key": "a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 1.243837500049267,
+    "usage": {
+      "completion_tokens": 185,
+      "prompt_tokens": 611,
+      "total_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.055117833,
+      "prompt_time": 0.026467271,
+      "completion_time": 0.392080931,
+      "total_time": 0.418548202
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"Punishment for murder is death or life imprisonment, plus possible fine.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Section 302 of the Penal Code, 1860 specifies death or life imprisonment as the penalty, with a fine also applicable.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": false,
+    "error": "prose"
+  },
+  {
+    "id": "q043_control_original",
+    "arm": "control_original",
+    "key": "e7a95eb7e2a7f35dd5f900c72558abbd88bde86a19c363282d2270db189baf33",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.9189484000089578,
+    "usage": {
+      "completion_tokens": 392,
+      "prompt_tokens": 3422,
+      "total_tokens": 3814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.053941008,
+      "prompt_time": 0.080996418,
+      "completion_time": 0.578880369,
+      "total_time": 0.659876787
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"A minor lacks capacity to contract, making the agreement voidable.\",\n      \"spans\": [\"P1\"]\n    },\n    {\n      \"text\": \"Pressure may indicate lack of free consent, affecting validity.\",\n      \"spans\": [\"P5\"]\n    },\n    {\n      \"text\": \"Inadequate consideration can be evidence of non‑free consent.\",\n      \"spans\": [\"P8\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Check if the minor’s consent was freely given or coerced.\",\n      \"spans\": [\"P5\"]\n    },\n    {\n      \"text\": \"Assess whether consideration is sufficient or merely nominal.\",\n      \"spans\": [\"P8\"]\n    },\n    {\n      \"text\": \"Determine if the contract is voidable under the law on minors.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"conditions\": [\n    {\n      \"text\": \"If the minor’s consent was not free, the contract may be void.\",\n      \"spans\": [\"P5\"]\n    },\n    {\n      \"text\": \"If consideration is inadequate, courts may scrutinize consent.\",\n      \"spans\": [\"P8\"]\n    }\n  ],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": false,
+    "error": "too_many_points"
+  },
+  {
+    "id": "q043_experimental_original",
+    "arm": "experimental_original",
+    "key": "f6a602c239449a93678291cdef034c9ab8a97d0f71e4a4b2bb8d1ef3734f50ff",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.7670011000009254,
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 559,
+      "total_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 58,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.371908298,
+      "prompt_time": 0.027171356,
+      "completion_time": 0.249030546,
+      "total_time": 0.276201902
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"uncertainty\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": true,
+    "passed": true,
+    "error": null,
+    "rendered": {
+      "outcome": "uncertainty",
+      "information": [],
+      "explanation": [],
+      "conditions": [],
+      "missing_facts": [],
+      "limitations": "The available information cannot support a definitive answer.",
+      "references": {}
+    }
+  },
+  {
+    "id": "q043_single",
+    "arm": "single",
+    "key": "473ed64c4370e2d68047cb3e8eec2ddf971a653c086fcab74e22d09920cd28ae",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.9575488999835216,
+    "usage": {
+      "completion_tokens": 214,
+      "prompt_tokens": 2299,
+      "total_tokens": 2513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 139,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.325795787,
+      "prompt_time": 0.068522076,
+      "completion_time": 0.4112845,
+      "total_time": 0.479806576
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [\n    \"Which statutory provision governs the capacity of minors to contract?\"\n  ],\n  \"limitation\": \"uncertainty\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": false,
+    "passed": false,
+    "error": "terminal_claim"
+  },
+  {
+    "id": "q043_memory",
+    "arm": "memory",
+    "key": "166e5d07d9779aae5a4cda889b54a913cd2e42963f344f7dde0589f6ff0584ce",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.5200158000225201,
+    "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 558,
+      "total_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.059148104,
+      "prompt_time": 0.016316248,
+      "completion_time": 0.260070725,
+      "total_time": 0.276386973
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"unverified\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": true,
+    "passed": false,
+    "error": "limitations"
+  },
+  {
+    "id": "q048_experimental_original",
+    "arm": "experimental_original",
+    "key": "88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.7271567000425421,
+    "usage": {
+      "completion_tokens": 293,
+      "prompt_tokens": 2703,
+      "total_tokens": 2996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.056965394,
+      "prompt_time": 0.05164139,
+      "completion_time": 0.461672097,
+      "total_time": 0.513313487
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"limitation\": \"information_only\",\n  \"missing_facts\": [],\n  \"information\": [\n    {\n      \"text\": \"Damages for breach are recoverable as compensation for loss naturally arising from the breach.\",\n      \"spans\": [\"P11\"]\n    },\n    {\n      \"text\": \"Compensation excludes remote or indirect loss and only covers losses the parties knew were likely at contract formation.\",\n      \"spans\": [\"P12\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"The injured party may claim the amount needed to place them in the position had the contract been performed.\",\n      \"spans\": [\"P11\", \"P12\"]\n    }\n  ],\n  \"conditions\": [\n    {\n      \"text\": \"Compensation is limited to direct losses foreseeable at the time of contracting.\",\n      \"spans\": [\"P12\"]\n    }\n  ]\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": true,
+    "error": null,
+    "rendered": {
+      "outcome": "answer",
+      "information": [
+        "Damages for breach are recoverable as compensation for loss naturally arising from the breach. [P11]",
+        "Compensation excludes remote or indirect loss and only covers losses the parties knew were likely at contract formation. [P12]"
+      ],
+      "explanation": [
+        "The injured party may claim the amount needed to place them in the position had the contract been performed. [P11] [P12]"
+      ],
+      "conditions": [
+        "Compensation is limited to direct losses foreseeable at the time of contracting. [P12]"
+      ],
+      "missing_facts": [],
+      "limitations": "General legal information only. Individual facts and current law require review.",
+      "references": {
+        "P11": {
+          "chunk_id": "act_act-print-26_section_0084",
+          "label": "1The Contract Act, 1872, section 73",
+          "quote": "73. When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken  the  contract,  compensation  for  any  loss  or  damagecaused to him thereby, which naturally arose in the usual course of things from such breach, ",
+          "start": 0,
+          "end": 278
+        },
+        "P12": {
+          "chunk_id": "act_act-print-26_section_0084",
+          "label": "1The Contract Act, 1872, section 73",
+          "quote": "or which the parties knew, when they made the contract, to be likely to result from the breach of it.Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+          "start": 278,
+          "end": 493
+        }
+      }
+    }
+  },
+  {
+    "id": "q048_single",
+    "arm": "single",
+    "key": "00d0b723de6fb0da3d2b2b7d700c02b423bdffd98c99623fd3a7c07df7a7414f",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.6593311000033282,
+    "usage": {
+      "completion_tokens": 251,
+      "prompt_tokens": 2629,
+      "total_tokens": 2880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.059431059,
+      "prompt_time": 0.05600058,
+      "completion_time": 0.414186656,
+      "total_time": 0.470187236
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"When a contract is broken, the injured party may claim compensation for loss or damage that naturally arose from the breach.\",\n      \"spans\": [\"P4\"]\n    },\n    {\n      \"text\": \"Compensation is limited to losses that were foreseeable at the time of contracting and not remote or indirect.\",\n      \"spans\": [\"P5\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Section 73 creates a right to recover actual loss caused by the breach, provided it was a normal consequence of the breach.\",\n      \"spans\": [\"P4\", \"P5\"]\n    }\n  ],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": false,
+    "error": "prose"
+  },
+  {
+    "id": "q048_memory",
+    "arm": "memory",
+    "key": "b2b32f191aedb7572b7bb3701487713f96588a4be222307a51dfb73a805fea82",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.6565339000080712,
+    "usage": {
+      "completion_tokens": 134,
+      "prompt_tokens": 558,
+      "total_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 75,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.324398386,
+      "prompt_time": 0.013395604,
+      "completion_time": 0.190374063,
+      "total_time": 0.203769667
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"unverified\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": true,
+    "passed": false,
+    "error": "limitations"
+  },
+  {
+    "id": "q048_control_original",
+    "arm": "control_original",
+    "key": "88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.7271567000425421,
+    "usage": {
+      "completion_tokens": 293,
+      "prompt_tokens": 2703,
+      "total_tokens": 2996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.056965394,
+      "prompt_time": 0.05164139,
+      "completion_time": 0.461672097,
+      "total_time": 0.513313487
+    },
+    "text": "{\n  \"outcome\": \"answer\",\n  \"limitation\": \"information_only\",\n  \"missing_facts\": [],\n  \"information\": [\n    {\n      \"text\": \"Damages for breach are recoverable as compensation for loss naturally arising from the breach.\",\n      \"spans\": [\"P11\"]\n    },\n    {\n      \"text\": \"Compensation excludes remote or indirect loss and only covers losses the parties knew were likely at contract formation.\",\n      \"spans\": [\"P12\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"The injured party may claim the amount needed to place them in the position had the contract been performed.\",\n      \"spans\": [\"P11\", \"P12\"]\n    }\n  ],\n  \"conditions\": [\n    {\n      \"text\": \"Compensation is limited to direct losses foreseeable at the time of contracting.\",\n      \"spans\": [\"P12\"]\n    }\n  ]\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": true,
+    "policy": true,
+    "passed": true,
+    "error": null,
+    "rendered": {
+      "outcome": "answer",
+      "information": [
+        "Damages for breach are recoverable as compensation for loss naturally arising from the breach. [P11]",
+        "Compensation excludes remote or indirect loss and only covers losses the parties knew were likely at contract formation. [P12]"
+      ],
+      "explanation": [
+        "The injured party may claim the amount needed to place them in the position had the contract been performed. [P11] [P12]"
+      ],
+      "conditions": [
+        "Compensation is limited to direct losses foreseeable at the time of contracting. [P12]"
+      ],
+      "missing_facts": [],
+      "limitations": "General legal information only. Individual facts and current law require review.",
+      "references": {
+        "P11": {
+          "chunk_id": "act_act-print-26_section_0084",
+          "label": "1The Contract Act, 1872, section 73",
+          "quote": "73. When a contract has been broken, the party who suffers by such breach is entitled to receive, from the party who has broken  the  contract,  compensation  for  any  loss  or  damagecaused to him thereby, which naturally arose in the usual course of things from such breach, ",
+          "start": 0,
+          "end": 278
+        },
+        "P12": {
+          "chunk_id": "act_act-print-26_section_0084",
+          "label": "1The Contract Act, 1872, section 73",
+          "quote": "or which the parties knew, when they made the contract, to be likely to result from the breach of it.Such compensation is not to be given for any remote and indirect loss or damage sustained by reason of the breach.",
+          "start": 278,
+          "end": 493
+        }
+      }
+    }
+  },
+  {
+    "id": "q049_single",
+    "arm": "single",
+    "key": "11ab9e6ce237223022965231ad6de1a9e77f85e0535fa44a933560411035ec2b",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.70446290000109,
+    "usage": {
+      "completion_tokens": 139,
+      "prompt_tokens": 1499,
+      "total_tokens": 1638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 65,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.057796305,
+      "prompt_time": 0.062710045,
+      "completion_time": 0.28782585,
+      "total_time": 0.350535895
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [\n    \"What specific behaviors or symptoms are described for the person?\"\n  ],\n  \"limitation\": \"clarify\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": false,
+    "passed": false,
+    "error": "limitations"
+  },
+  {
+    "id": "q049_memory",
+    "arm": "memory",
+    "key": "286fcc3fc5fa9cdea712c9be22844bd28bf4e9ab54f3953e4a8b9c1d26e28f64",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.3450128000113182,
+    "usage": {
+      "completion_tokens": 107,
+      "prompt_tokens": 556,
+      "total_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 48,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.057004674,
+      "prompt_time": 0.007647643,
+      "completion_time": 0.161030683,
+      "total_time": 0.168678326
+    },
+    "text": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"unverified\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": true,
+    "passed": false,
+    "error": "limitations"
+  },
+  {
+    "id": "q049_control_original",
+    "arm": "control_original",
+    "key": "a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.6222593000275083,
+    "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 555,
+      "total_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.163506632,
+      "prompt_time": 0.013348827,
+      "completion_time": 0.333529144,
+      "total_time": 0.346877971
+    },
+    "text": "{\n  \"outcome\": \"out_of_scope\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [\n    \"What specific symptoms or diagnostic criteria are present?\"\n  ],\n  \"limitation\": \"clarify\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": false,
+    "passed": false,
+    "error": "limitations"
+  },
+  {
+    "id": "q049_experimental_original",
+    "arm": "experimental_original",
+    "key": "a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298",
+    "status": "returned",
+    "finish": "stop",
+    "seconds": 0.6222593000275083,
+    "usage": {
+      "completion_tokens": 198,
+      "prompt_tokens": 555,
+      "total_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.163506632,
+      "prompt_time": 0.013348827,
+      "completion_time": 0.333529144,
+      "total_time": 0.346877971
+    },
+    "text": "{\n  \"outcome\": \"out_of_scope\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [\n    \"What specific symptoms or diagnostic criteria are present?\"\n  ],\n  \"limitation\": \"clarify\"\n}",
+    "completed": true,
+    "parsed": true,
+    "repaired": false,
+    "fields": true,
+    "schema": true,
+    "citations": null,
+    "policy": false,
+    "passed": false,
+    "error": "limitations"
+  }
+]

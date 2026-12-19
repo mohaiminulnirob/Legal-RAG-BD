@@ -1,0 +1,24 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "details": {
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "type": "invalid_request_error",
+    "code": "json_validate_failed",
+    "failed_generation": "{\"response\":{\"cautions\":[],\"condition1\":\"NONE\",\"condition2\":\"NONE\",\"explanation\":{\"primary\":\"P2\",\"secondary\":\"NONE\",\"text\":\"Section 299 states that a person who causes death by an act with the intention of causing death, or with the intention of causing bodily injury likely to cause death, or with knowledge that death is likely, commits the offence of culpable homicide.\"},\"information\":{\"primary\":\"P1\",\"secondary\":\"NONE\",\"text\":\"Culpable homicide is defined in the Penal Code, 1860, section 299.\"},\"outcome\":\"answer\"}}\n"
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "2",
+    "x-ratelimit-remaining-tokens": "3960",
+    "x-ratelimit-reset-requests": "23h31m12s",
+    "x-ratelimit-reset-tokens": "30.3s"
+  },
+  "key": "d1d68391cb5a8c99a72eec369af810c82ba613b108f7ecccbe75ad96aea55302",
+  "stage": "pilot",
+  "start": "2026-12-19T03:01:07.913160+00:00",
+  "seconds": 1.273378700017929,
+  "usd": 0
+}

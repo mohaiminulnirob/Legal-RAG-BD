@@ -1,0 +1,742 @@
+{
+  "control": {
+    "compatible": {
+      "changes": {
+        "additional_hits": 1,
+        "assessable": 4,
+        "changed_targets": 0,
+        "displaced_matches": 0,
+        "final_transfers": 4,
+        "incoming_matches": 1,
+        "lost_hits": 0,
+        "possible_incorrect": 3
+      },
+      "native": {
+        "accuracy": 0.6363636363636364,
+        "aligned": 51,
+        "all_hit": 35,
+        "all_ids": 32,
+        "attached_unique": 337,
+        "calls": 74,
+        "candidates": 1860,
+        "comparable_accuracy": 0.7142857142857143,
+        "complete": 43,
+        "confusion": {
+          "answer": {
+            "answer": 29,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 13,
+            "uncertainty": 3
+          }
+        },
+        "correct": 35,
+        "coverage": 0.8225806451612904,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 48,
+            "recall": 0.75
+          },
+          "prefix": {
+            "hits": 40,
+            "recall": 0.6129032258064516
+          },
+          "retrospective": {
+            "hits": 40,
+            "recall": 0.6209677419354839
+          }
+        },
+        "duplicate_excess": 33,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 0,
+        "executed": 60,
+        "executed_multi": 8,
+        "executed_pairs": 0,
+        "extra": 9,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.6129032258064516,
+          "precision": 0.12580645161290324,
+          "recall": 0.5806451612903226
+        },
+        "matched_gold_slots": 40,
+        "matched_slots": 325,
+        "objective_completion": 0.8269230769230769,
+        "own_hits": 39,
+        "planned": 60,
+        "queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.16586538461538464,
+          "recall": 0.8012820512820513
+        },
+        "raw_correct": 43,
+        "reached_all": 43,
+        "returned": 465,
+        "reused": 0,
+        "same_type_pairs": 0,
+        "slot_precision": 0.12307692307692308,
+        "slots": 370,
+        "step_all_ids": 35,
+        "steps": {
+          "hit": 0.6290322580645161,
+          "precision": 0.11827956989247312,
+          "recall": 0.5967741935483871
+        },
+        "unique": 337
+      },
+      "reuse": {
+        "accuracy": 0.6363636363636364,
+        "aligned": 51,
+        "all_hit": 35,
+        "all_ids": 32,
+        "attached_unique": 335,
+        "calls": 74,
+        "candidates": 1860,
+        "comparable_accuracy": 0.7142857142857143,
+        "complete": 43,
+        "confusion": {
+          "answer": {
+            "answer": 29,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 13,
+            "uncertainty": 3
+          }
+        },
+        "correct": 35,
+        "coverage": 0.8225806451612904,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 48,
+            "recall": 0.75
+          },
+          "prefix": {
+            "hits": 40,
+            "recall": 0.6129032258064516
+          },
+          "retrospective": {
+            "hits": 40,
+            "recall": 0.6209677419354839
+          }
+        },
+        "duplicate_excess": 35,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 4,
+        "executed": 60,
+        "executed_multi": 8,
+        "executed_pairs": 0,
+        "extra": 9,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.6129032258064516,
+          "precision": 0.12580645161290324,
+          "recall": 0.5806451612903226
+        },
+        "matched_gold_slots": 41,
+        "matched_slots": 325,
+        "objective_completion": 0.8269230769230769,
+        "own_hits": 40,
+        "planned": 60,
+        "queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.16778846153846155,
+          "recall": 0.8012820512820513
+        },
+        "raw_correct": 43,
+        "reached_all": 43,
+        "returned": 465,
+        "reused": 4,
+        "same_type_pairs": 0,
+        "slot_precision": 0.12615384615384614,
+        "slots": 370,
+        "step_all_ids": 36,
+        "steps": {
+          "hit": 0.6451612903225806,
+          "precision": 0.12150537634408602,
+          "recall": 0.6129032258064516
+        },
+        "unique": 337
+      }
+    },
+    "exact": {
+      "changes": {
+        "additional_hits": 1,
+        "assessable": 4,
+        "changed_targets": 0,
+        "displaced_matches": 0,
+        "final_transfers": 4,
+        "incoming_matches": 1,
+        "lost_hits": 0,
+        "possible_incorrect": 3
+      },
+      "native": {
+        "accuracy": 0.4727272727272727,
+        "aligned": 39,
+        "all_hit": 24,
+        "all_ids": 22,
+        "attached_unique": 337,
+        "calls": 74,
+        "candidates": 1860,
+        "comparable_accuracy": 0.5306122448979592,
+        "complete": 31,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 22,
+            "uncertainty": 3
+          }
+        },
+        "correct": 26,
+        "coverage": 0.6290322580645161,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 48,
+            "recall": 0.75
+          },
+          "prefix": {
+            "hits": 29,
+            "recall": 0.44623655913978494
+          },
+          "retrospective": {
+            "hits": 29,
+            "recall": 0.4543010752688172
+          }
+        },
+        "duplicate_excess": 33,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 0,
+        "executed": 60,
+        "executed_multi": 8,
+        "executed_pairs": 0,
+        "extra": 21,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.43548387096774194,
+          "precision": 0.0903225806451613,
+          "recall": 0.41397849462365593
+        },
+        "matched_gold_slots": 29,
+        "matched_slots": 250,
+        "objective_completion": 0.5961538461538461,
+        "own_hits": 28,
+        "planned": 60,
+        "queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.16586538461538464,
+          "recall": 0.8012820512820513
+        },
+        "raw_correct": 43,
+        "reached_all": 31,
+        "returned": 465,
+        "reused": 0,
+        "same_type_pairs": 0,
+        "slot_precision": 0.116,
+        "slots": 370,
+        "step_all_ids": 25,
+        "steps": {
+          "hit": 0.45161290322580644,
+          "precision": 0.08655913978494624,
+          "recall": 0.43010752688172044
+        },
+        "unique": 337
+      },
+      "reuse": {
+        "accuracy": 0.4727272727272727,
+        "aligned": 39,
+        "all_hit": 24,
+        "all_ids": 22,
+        "attached_unique": 335,
+        "calls": 74,
+        "candidates": 1860,
+        "comparable_accuracy": 0.5306122448979592,
+        "complete": 31,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 22,
+            "uncertainty": 3
+          }
+        },
+        "correct": 26,
+        "coverage": 0.6290322580645161,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 48,
+            "recall": 0.75
+          },
+          "prefix": {
+            "hits": 29,
+            "recall": 0.44623655913978494
+          },
+          "retrospective": {
+            "hits": 29,
+            "recall": 0.4543010752688172
+          }
+        },
+        "duplicate_excess": 35,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 4,
+        "executed": 60,
+        "executed_multi": 8,
+        "executed_pairs": 0,
+        "extra": 21,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.1807692307692308,
+          "recall": 0.7852564102564102
+        },
+        "initial_steps": {
+          "hit": 0.43548387096774194,
+          "precision": 0.0903225806451613,
+          "recall": 0.41397849462365593
+        },
+        "matched_gold_slots": 30,
+        "matched_slots": 250,
+        "objective_completion": 0.5961538461538461,
+        "own_hits": 29,
+        "planned": 60,
+        "queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.16778846153846155,
+          "recall": 0.8012820512820513
+        },
+        "raw_correct": 43,
+        "reached_all": 31,
+        "returned": 465,
+        "reused": 4,
+        "same_type_pairs": 0,
+        "slot_precision": 0.12,
+        "slots": 370,
+        "step_all_ids": 26,
+        "steps": {
+          "hit": 0.46774193548387094,
+          "precision": 0.08978494623655914,
+          "recall": 0.44623655913978494
+        },
+        "unique": 337
+      }
+    }
+  },
+  "experimental": {
+    "compatible": {
+      "changes": {
+        "additional_hits": 0,
+        "assessable": 3,
+        "changed_targets": 0,
+        "displaced_matches": 0,
+        "final_transfers": 3,
+        "incoming_matches": 0,
+        "lost_hits": 0,
+        "possible_incorrect": 3
+      },
+      "native": {
+        "accuracy": 0.6545454545454545,
+        "aligned": 57,
+        "all_hit": 37,
+        "all_ids": 34,
+        "attached_unique": 354,
+        "calls": 78,
+        "candidates": 2000,
+        "comparable_accuracy": 0.7346938775510204,
+        "complete": 47,
+        "confusion": {
+          "answer": {
+            "answer": 29,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 12,
+            "uncertainty": 4
+          }
+        },
+        "correct": 36,
+        "coverage": 0.9193548387096774,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 52,
+            "recall": 0.803763440860215
+          },
+          "prefix": {
+            "hits": 45,
+            "recall": 0.6935483870967742
+          },
+          "retrospective": {
+            "hits": 45,
+            "recall": 0.7016129032258065
+          }
+        },
+        "duplicate_excess": 36,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 0,
+        "executed": 62,
+        "executed_multi": 10,
+        "executed_pairs": 3,
+        "extra": 7,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.7096774193548387,
+          "precision": 0.14516129032258066,
+          "recall": 0.6774193548387096
+        },
+        "matched_gold_slots": 46,
+        "matched_slots": 355,
+        "objective_completion": 0.9038461538461539,
+        "own_hits": 45,
+        "planned": 64,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.1686965811965812,
+          "recall": 0.8224358974358974
+        },
+        "raw_correct": 42,
+        "reached_all": 46,
+        "returned": 500,
+        "reused": 0,
+        "same_type_pairs": 4,
+        "slot_precision": 0.1295774647887324,
+        "slots": 390,
+        "step_all_ids": 41,
+        "steps": {
+          "hit": 0.7258064516129032,
+          "precision": 0.13548387096774195,
+          "recall": 0.6935483870967742
+        },
+        "unique": 354
+      },
+      "reuse": {
+        "accuracy": 0.6545454545454545,
+        "aligned": 57,
+        "all_hit": 37,
+        "all_ids": 34,
+        "attached_unique": 353,
+        "calls": 78,
+        "candidates": 2000,
+        "comparable_accuracy": 0.7346938775510204,
+        "complete": 47,
+        "confusion": {
+          "answer": {
+            "answer": 29,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 12,
+            "uncertainty": 4
+          }
+        },
+        "correct": 36,
+        "coverage": 0.9193548387096774,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 52,
+            "recall": 0.803763440860215
+          },
+          "prefix": {
+            "hits": 45,
+            "recall": 0.6935483870967742
+          },
+          "retrospective": {
+            "hits": 45,
+            "recall": 0.7016129032258065
+          }
+        },
+        "duplicate_excess": 37,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 3,
+        "executed": 62,
+        "executed_multi": 10,
+        "executed_pairs": 3,
+        "extra": 7,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.7096774193548387,
+          "precision": 0.14516129032258066,
+          "recall": 0.6774193548387096
+        },
+        "matched_gold_slots": 46,
+        "matched_slots": 355,
+        "objective_completion": 0.9038461538461539,
+        "own_hits": 45,
+        "planned": 64,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.16933760683760685,
+          "recall": 0.8224358974358974
+        },
+        "raw_correct": 42,
+        "reached_all": 46,
+        "returned": 500,
+        "reused": 3,
+        "same_type_pairs": 4,
+        "slot_precision": 0.1295774647887324,
+        "slots": 390,
+        "step_all_ids": 41,
+        "steps": {
+          "hit": 0.7258064516129032,
+          "precision": 0.13548387096774195,
+          "recall": 0.6935483870967742
+        },
+        "unique": 354
+      }
+    },
+    "exact": {
+      "changes": {
+        "additional_hits": 0,
+        "assessable": 3,
+        "changed_targets": 0,
+        "displaced_matches": 0,
+        "final_transfers": 3,
+        "incoming_matches": 0,
+        "lost_hits": 0,
+        "possible_incorrect": 3
+      },
+      "native": {
+        "accuracy": 0.4909090909090909,
+        "aligned": 45,
+        "all_hit": 26,
+        "all_ids": 24,
+        "attached_unique": 354,
+        "calls": 78,
+        "candidates": 2000,
+        "comparable_accuracy": 0.5510204081632653,
+        "complete": 35,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 21,
+            "uncertainty": 4
+          }
+        },
+        "correct": 27,
+        "coverage": 0.7258064516129032,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 52,
+            "recall": 0.803763440860215
+          },
+          "prefix": {
+            "hits": 34,
+            "recall": 0.5268817204301075
+          },
+          "retrospective": {
+            "hits": 34,
+            "recall": 0.5349462365591398
+          }
+        },
+        "duplicate_excess": 36,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 0,
+        "executed": 62,
+        "executed_multi": 10,
+        "executed_pairs": 3,
+        "extra": 19,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.532258064516129,
+          "precision": 0.10967741935483871,
+          "recall": 0.510752688172043
+        },
+        "matched_gold_slots": 35,
+        "matched_slots": 280,
+        "objective_completion": 0.6730769230769231,
+        "own_hits": 34,
+        "planned": 64,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.1686965811965812,
+          "recall": 0.8224358974358974
+        },
+        "raw_correct": 42,
+        "reached_all": 34,
+        "returned": 500,
+        "reused": 0,
+        "same_type_pairs": 4,
+        "slot_precision": 0.125,
+        "slots": 390,
+        "step_all_ids": 31,
+        "steps": {
+          "hit": 0.5483870967741935,
+          "precision": 0.10376344086021506,
+          "recall": 0.5268817204301075
+        },
+        "unique": 354
+      },
+      "reuse": {
+        "accuracy": 0.4909090909090909,
+        "aligned": 45,
+        "all_hit": 26,
+        "all_ids": 24,
+        "attached_unique": 353,
+        "calls": 78,
+        "candidates": 2000,
+        "comparable_accuracy": 0.5510204081632653,
+        "complete": 35,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "uncertainty": 1
+          },
+          "clarify": {
+            "answer": 6
+          },
+          "out_of_scope": {
+            "out_of_scope": 3
+          },
+          "uncertainty": {
+            "answer": 21,
+            "uncertainty": 4
+          }
+        },
+        "correct": 27,
+        "coverage": 0.7258064516129032,
+        "diagnostics": {
+          "free_pool": {
+            "hits": 52,
+            "recall": 0.803763440860215
+          },
+          "prefix": {
+            "hits": 34,
+            "recall": 0.5268817204301075
+          },
+          "retrospective": {
+            "hits": 34,
+            "recall": 0.5349462365591398
+          }
+        },
+        "duplicate_excess": 37,
+        "duplicate_objectives": 0,
+        "duplicate_queries": 0,
+        "eligible_queries_with_reuse": 3,
+        "executed": 62,
+        "executed_multi": 10,
+        "executed_pairs": 3,
+        "extra": 19,
+        "identical_nonempty_sets": 0,
+        "initial_queries": {
+          "hit": 0.8653846153846154,
+          "precision": 0.18461538461538463,
+          "recall": 0.7891025641025641
+        },
+        "initial_steps": {
+          "hit": 0.532258064516129,
+          "precision": 0.10967741935483871,
+          "recall": 0.510752688172043
+        },
+        "matched_gold_slots": 35,
+        "matched_slots": 280,
+        "objective_completion": 0.6730769230769231,
+        "own_hits": 34,
+        "planned": 64,
+        "queries": {
+          "hit": 0.8846153846153846,
+          "precision": 0.16933760683760685,
+          "recall": 0.8224358974358974
+        },
+        "raw_correct": 42,
+        "reached_all": 34,
+        "returned": 500,
+        "reused": 3,
+        "same_type_pairs": 4,
+        "slot_precision": 0.125,
+        "slots": 390,
+        "step_all_ids": 31,
+        "steps": {
+          "hit": 0.5483870967741935,
+          "precision": 0.10376344086021506,
+          "recall": 0.5268817204301075
+        },
+        "unique": 354
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+test_archived_responses (test_generation.Generation.test_archived_responses) ... ERROR
+test_cost (test_generation.Generation.test_cost) ... ok
+test_fence (test_generation.Generation.test_fence) ... ok
+test_gates (test_generation.Generation.test_gates) ... ok
+test_ids (test_generation.Generation.test_ids) ... ok
+test_invalid_json (test_generation.Generation.test_invalid_json) ... ok
+test_limit (test_generation.Generation.test_limit) ... ok
+test_lock (test_generation.Generation.test_lock) ... ok
+test_memory (test_generation.Generation.test_memory) ... ok
+test_no_missing (test_generation.Generation.test_no_missing) ... ok
+test_no_partial (test_generation.Generation.test_no_partial) ... ok
+test_no_prose_refs (test_generation.Generation.test_no_prose_refs) ... ok
+test_quotation_injection (test_generation.Generation.test_quotation_injection) ... ok
+test_quote (test_generation.Generation.test_quote) ... ok
+test_terminal (test_generation.Generation.test_terminal) ... ok
+test_unattempted (test_generation.Generation.test_unattempted) ... ok
+
+======================================================================
+ERROR: test_archived_responses (test_generation.Generation.test_archived_responses)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\AppData\Local\Temp\tmpzj_2ghoe\phase19c\test_generation.py", line 75, in test_archived_responses
+    report_data=report()
+  File "C:\Users\LENOVO\AppData\Local\Temp\tmpzj_2ghoe\phase19c\audit.py", line 100, in report
+    if attempts!={p.stem for p in (B/'live').glob('*.json')} or not attempts<=expected.keys():raise ValueError('orphan')
+                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: orphan
+
+----------------------------------------------------------------------
+Ran 16 tests in 4.583s
+
+FAILED (errors=1)

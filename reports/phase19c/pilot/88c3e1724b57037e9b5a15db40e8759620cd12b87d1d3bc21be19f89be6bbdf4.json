@@ -1,0 +1,68 @@
+{
+  "key": "88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4",
+  "raw": {
+    "id": "chatcmpl-64c43741-7dff-4570-b6e7-5ffc9fc60b37",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"answer\",\n  \"limitation\": \"information_only\",\n  \"missing_facts\": [],\n  \"information\": [\n    {\n      \"text\": \"Damages for breach are recoverable as compensation for loss naturally arising from the breach.\",\n      \"spans\": [\"P11\"]\n    },\n    {\n      \"text\": \"Compensation excludes remote or indirect loss and only covers losses the parties knew were likely at contract formation.\",\n      \"spans\": [\"P12\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"The injured party may claim the amount needed to place them in the position had the contract been performed.\",\n      \"spans\": [\"P11\", \"P12\"]\n    }\n  ],\n  \"conditions\": [\n    {\n      \"text\": \"Compensation is limited to direct losses foreseeable at the time of contracting.\",\n      \"spans\": [\"P12\"]\n    }\n  ]\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need produce legal_answer_v1 with completed control => outcome answer, limitation information_only. Provide information, explanation, conditions. Use spans. Compensation for breach: section 73 gives damages. Also maybe indemnity? Use P11,P12. Provide info. Explanation maybe also mention specific relief not enforceable? But question about compensation. Use P11,P12. Conditions maybe none. missing_facts empty."
+        }
+      }
+    ],
+    "created": 1797647284,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_c16ad5510a",
+    "usage": {
+      "completion_tokens": 293,
+      "prompt_tokens": 2703,
+      "total_tokens": 2996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 512,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.056965394,
+      "prompt_time": 0.05164139,
+      "completion_time": 0.461672097,
+      "total_time": 0.513313487
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma621djae20skgkz4q8530zy",
+      "seed": 992787863
+    }
+  },
+  "seconds": 0.7271567000425421,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "19",
+    "x-ratelimit-remaining-tokens": "5083",
+    "x-ratelimit-reset-requests": "19h26m24s",
+    "x-ratelimit-reset-tokens": "21.877s"
+  },
+  "usd": 0
+}

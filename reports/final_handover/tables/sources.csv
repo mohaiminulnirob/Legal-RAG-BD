@@ -1,0 +1,107 @@
+path,bytes,sha256,heading
+data/benchmark/.gitkeep,1,01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b,
+data/benchmark/ablations/2026-09-20/aggregate_results.json,15818,dbd7012e4e1afa3a62a467979b958f8f200512bf96c391f52ce76a4bedffb52b,
+data/benchmark/ablations/2026-09-20/manifest.json,6643,1747679c0c33c532d076fee1c7329fb612bb0c0bccc8b51c6a6f9035eb7b6e1a,
+data/benchmark/ablations/2026-09-20/per_query_results.json,5227849,098a14036724fa29840f7fec242482a55e6c3d1d1cf8bd06a82e25bd8b564bdf,
+data/benchmark/ablations/2026-09-20/REPORT.md,3811,f0113924a4fef2d568bf824ae4d550bb17822c4f38a6f14f7a0c233622a336dd,# Retrieval ablation — 2026-09-20
+data/benchmark/reasoning/annotation_guidelines.md,3573,aa8223d7da2b310a8d7f8541febb2ebb6e955c0be268b1955da006ced2124fef,# Adaptive Reasoning Benchmark Annotation Guidelines
+data/benchmark/reasoning/dataset_card.md,3140,35aa7e6b3c19687ec01eb2252600edcc42f96ed6a865c4ea10085886e2615461,# Adaptive Reasoning Benchmark Dataset Card
+data/benchmark/reasoning/results/phase16_comparison.json,79201,cabeeeb151d0fc927223bdcc516e9288d82741edb147775e9646ca7a7ad90ffc,
+data/benchmark/reasoning/results/phase16_comparison_corrected.json,380657,9961389e6e60aec070c9e966a52e2e404b6a60e2b34f45beca5526ef07e2e244,
+data/benchmark/reasoning/validation_report.json,1451,065b2481c5992c4ac09bcbe82e7057ff6d3eb11a88092be1884cc69de2824e57,
+data/benchmark/reasoning_queries.json,115300,c33ae9162f58ad9aa7c176dc49d902751e06ae5a0420d9ff19b26c0a3745825f,
+data/benchmark/results/aggregate_results.json,502,0bbdc99ee5b3764b0ca9fb6c562867a926627ba44278a425a992f6aa211ecb04,
+data/benchmark/results/per_query_results.json,100957,47c3b059e90b7a4e03e1580c0b1583bd8e91071a5cb0d173773b81f2ddee27cb,
+data/benchmark/retrieval_queries.json,8869,5b5468ebf5edc20634207ec1c41c7afa9fdf64e281e528b27f26bae4ba689cb5,
+reports/hosted19c/integrity.sha256,9220,1ed0bef85691842d20fa7649d64f8bb4541e9b6d5f44227f6840d79ab9df8d82,
+reports/hosted19c/REPORT.md,7806,53388300ce27c302470dde1e57de71bf37731ec2240d92e39ba2456eea58401c,# Phase 19C.1 hosted pilot · final technical decision
+reports/hosted19c/REPRODUCE.md,4141,8270744cc7f5c96371d0252f649aadda75cd69e78dc66e42cebe5864e014de29,# Technical reproduction and review handoff
+reports/phase17a/baseline.sha256,15249,6e07b868752b14efb0f48a82e5e0e7c87e6012529684dd499005594ed2768aaa,
+reports/phase17a/REPORT.md,9852,5a3c5ca4df024bbe36d0fd8aebb71809bfd67c9cbe9df017227041d1ed56bf6c,# Phase 17A verification and proposed Phase 17B plan
+reports/phase17b/ABLATIONS.md,4629,8a10957ddbc0b26eedfdb9d86a72f9b1a1f7f4fae5536690755027dc6b4210c4,# Proposed controlled experiments after Phase 17B
+reports/phase17b/OUTCOMES.md,8307,2eae71558af2d14fa2fdfb90d507848c0b9fe64350c5351c03c70afd46ff4e64,# Outcome discrepancies and controls
+reports/phase17b/REPORT.md,11893,bb667734d3913fd988587a6305c2c5208898b3d3c978596eafe839618c6272e0,# Phase 17B | Systematic failure analysis
+reports/phase17c/REPORT.md,12463,9dbfcdcaaa65342ca29b99f2abc9872c69ba12ff84e07de92ac278bee42face7,# Phase 17C · Step-alignment sensitivity and benchmark review preparation
+reports/phase17c/REVIEW.md,5955,84b0e1321f7366587c89c2a3a6b2a6c7daf5d143a859bc047c619f7b84613d54,# Independent benchmark review protocol
+reports/phase17d/CORPUS.md,3155,8357dae9cbeda07b2d82afe8974ab83164b12e606ff979c8b94218acc9a9825b,# Section metadata investigation
+reports/phase17d/EXPERIMENTS.md,8510,834b04cf2fca9276470d72662d8c9baf659c90a3cc60ceca0a61c7943f84e36a,# Controlled experiment plan
+reports/phase17d/HELD_OUT.md,5385,a312b012ac0c9fd173a8034e09f1346fd91c99220364709ce317c81c687398b2,# Held-out construction and validation protocol
+reports/phase17d/mapping.schema.json,2232,54328ebe8ff0323497f15f4a8026ab62a423800ec0eab1528cc6f276f2040a77,
+reports/phase17d/prior.sha256,2983,58f6b7fa5d09d699014b43b45e1509d7c790ecea75dbeca8a4ad191b55cce691,
+reports/phase17d/REPORT.md,5730,804e0ae0d7cd9bd2d7d8590ee55395aafbc0a4f7eb0ecb742aa9d8ce97fceeda,# Phase 17D technical verification
+reports/phase17d/WORKFLOW.md,8010,4d3faa5123e2bfd5c90e97b782a919b54f76052fa16d50fb4d87a082f5b10b40,# Independent review and adjudication runbook
+reports/phase18a/DESIGN.md,4891,43a255505b4a64dd10bd2054f036fd4be8d80a6a46dc7988e2da864f1b34a9a9,# Phase 18A · exploratory planner design
+reports/phase18a/fresh/summary.json,6999,728bc2e4414ef7e0473c36af616a6daec491c062557deb64f7a7f237c37d9198,
+reports/phase18a/REPORT.md,11377,e8fb7f6fb0f5a3d95cd653589085641d1833c300fa526180820a910c1a235fd8,# Phase 18A · Repeated-objective planner experiment
+reports/phase18b/DESIGN.md,3909,a6ab6f0283a20e07f52fb8a89d21cdc3093172009c52372b3f1703318cedca3f,# Phase 18B · Fixed-evidence attribution design
+reports/phase18b/prior.sha256,5632,1efd50dcc8d1b705441ef64e905649bf00574f23bf1155dbf16f21e2eae00f18,
+reports/phase18b/REPORT.md,14080,20ad24537b1dde181fa682f0f1ff4caa437dd8cb3c4539500a5da4a74d081155,# Phase 18B · Selective cross-step evidence attribution
+reports/phase18c/DESIGN.md,6776,8e837910f04e1ff3109b53540fccf37019a0336e98c15213b6aea1564743c0ce,# Phase 18C · Exploratory assessment protocol
+reports/phase18c/prior.sha256,7142,fb413067d885148212f4cba1e5edb67578b5369723fa9b995b26c7827acca91d,
+reports/phase18c/REPORT.md,12286,b9926fc0a317d534c66537374254f0d477e78f6d899de22cd7089b2500f262de,# Phase 18C · Requirement-specific sufficiency
+reports/phase18c1/PLAN.md,713,dd41c067d4b3fca60d003f94f6b8065ea9517e775be9884a850dd23bad7495a9,# 18C1 prospective protocol · 19 December 2026
+reports/phase18c1/prior.sha256,9036,943dc91c849438f94a083306b0df5ce753d4a07b5c3746f2814313ce81a3b8ca,
+reports/phase18c1/REPORT.md,3404,8a419a514c5ec3218552bb2eb897f1caf9cd2fe354dec69d00e67e4f2777c86d,# Phase 18C1 · General-rule sufficiency ablation
+reports/phase18c1/summary.json,29846,24ef2e914309db1b794cb80750a6b2620124d078d57f4e2c400f40a8af53bef2,
+reports/phase18d/corrected/summary.json,39995,3b47f2c61ac20605bf65913beb0af0fd3a6da802b7075795bc8d316f3606b9e3,
+reports/phase18d/PLAN.md,701,ade9ef13ac4097f437caf609da4cebb4bb9a57133ca1b7a21e69628bfc6451cb,# 18D prospective protocol · 19 December 2026
+reports/phase18d/REPORT.md,3344,630d385b6bcfe46ed1e5ddc9fcf003501df1115e22e83f44b4b2d75396992e35,# Phase 18D · Budget sensitivity
+reports/phase18d/summary.json,30187,7277392b5a6816d39e0d3fca3cca88effa97a8b3f3c4c87f2b8fa812c779c04e,
+reports/phase18e/PLAN.md,637,8098896149c35427ee88b6eff8e12c5942a4ad5f3844b950d639d3c566502095,# 18E prospective protocol · 19 December 2026
+reports/phase18e/REPORT.md,2923,503cfc6234f7d015e1362e56cd4d9a9df423743bbcd879dfec8f3e5896a58a00,# Phase 18E · Autonomous factual screening
+reports/phase18e/summary.json,9994,ba9f1421843ea48ea412ef3b3bc7ddc3dd0b6b261a2bd60b445129c4bbb5d626,
+reports/phase18f/PLAN.md,660,7edec486b1eb516db3b34139755004107a5ee909ff24643d3c968927b0594314,# 18F prospective protocol · 19 December 2026
+reports/phase18f/REPORT.md,2399,d312782680b2e02b38232832b1f1f73c202c0907d4ff967cb3f48301c0edf7e8,# Phase 18F · Decision safeguards
+reports/phase18f/summary.json,10007,29984b319b57ced63ff443f4030266fe1a3cd44920a58605689373983bc9c4fc,
+reports/phase18g/PLAN.md,670,48134453398952d13b8c5e7c816251efce5d2d65fb43c4ed60040826d701feb9,# 18G prospective protocol · 19 December 2026
+reports/phase18g/REPORT.md,3050,49a35c8ee6c0fb42ce3ddf7d03cbc13a0d6231e4afdc6e5fafae51db0843b601,# Phase 18G · Integrated research configuration
+reports/phase18g/summary.json,9845,fbd06f9b8113e3428da4ebd93dc1c4cf4aea492322cf132561aedbb47141fa14,
+reports/phase18h/PLAN.md,639,430fd1686c23b9bf82c2df07887ebf4c13cb51d8bc8a7dfaffb58707d4ac2afd,# 18H prospective protocol · 19 December 2026
+reports/phase18h/REPORT.md,3368,42f76bdc32f2e07ccb8edbf1bfd98480184b9a52edeb14a6a4ef54b7cbb810c1,# Phase 18H · Ablation and comparative evaluation
+reports/phase18h/summary.json,24518,0222723770d5e15ab90cee3c5be61426fc648202c0ab8b44e54f8438841b0cd6,
+reports/phase19a/PLAN.md,610,d170bfb221c565ef4eebba030c679a9bc6668f9e66703d60f97717f4247f30a1,# 19A prospective protocol · 19 December 2026
+reports/phase19a/REPORT.md,2187,17df3e940fa5c07b626619c682c4dce56c58284172cb06fe333a355891c291b0,# Phase 19A · Answer evaluation infrastructure
+reports/phase19a/RUBRIC.md,2115,8fe4541c86389ecef058a624931eab32d5f4100732238732699ba04c6d0ffc48,# Independent blinded answer assessment v1
+reports/phase19b/PLAN.md,620,1b06ef9880979653d2a55a1379776389f5ee1f3dea377a37cf244d06c136a5c4,# 19B prospective protocol · 19 December 2026
+reports/phase19b/README.md,2263,718c96486543dc84487e4fab2875643bee90d2f45bcb962897dd0413abfbfe20,# Generation and custody
+reports/phase19b/REPORT.md,4697,ca9d324f5c7abcb1dd4498c0984687e92fc3f669ca29a436286394c1bc6a8156,# Phase 19B · Hosted generation and technical answer review
+reports/phase19c/COST.md,2016,990d409c46f5db2fb5bc98d47ee6cb2106d31e91eda9926e5e04955ba356367c,# Availability and resource record
+reports/phase19c/DESIGN.md,3716,579a270dca57ac491c44bef655005d63d51ab4f6d2ec8db1f2d08941d0004b30,# 19C.1 prospective pilot protocol · 19 December 2026
+reports/phase19c/FAILURES.md,5395,cf56afd268319d35ec53e2728cd333bb3763d327e3e337d19cd8077ea6cba2cb,# Phase 19B failure analysis · 19 December 2026
+reports/phase19c/phase19c.sha256,2724,a04a3587bf7628ded5fb5cada3533647ae5a71ee85087c6bf23444e6dddcfb17,
+reports/phase19c/prospective.json,29978,4ea11519d92ded8b87a98ef1abdc42dcf4931acc26494ebfeedd1f26f2bb3974,
+reports/phase19c/REPORT.md,5752,a5eb4ee4bbea322f300d461c7fb3b401758b1abf4c7ee7f521559208566c8cb6,# Phase 19C · generated-answer reliability checkpoint
+reports/phase19c/REVIEW.md,1652,05f2b271a79e223746209a4d55eebf6915ec0eef710dbec8b75123214b8d2815,# Independent review preparation
+reports/phase19c2/COMPARISON.md,4417,04ca61dd5a5e820ef837445f80a1b8002a86d3149f81c7aae8d87aa584658c42,# Matched technical comparison
+reports/phase19c2/DESIGN.md,3803,9fcc727a405feb48e118787e12963c3e31dc52c79e6ded72632000a5fa16ffc1,# 19C.2 prospective design · final bounded development experiment
+reports/phase19c2/integrity.sha256,9517,74dd74cbdeca8d79bc475a3b0afc3d3d23f6d6d1b8b0fac3871f24ed8ec21b74,
+reports/phase19c2/prospective.json,51754,0ca2df53294853122c334a47ccaf3add95070d9ac18b12bb2c63ee556aa1c5ed,
+reports/phase19c2/REPORT.md,7135,4f4252fadba0f8cc0e812d211915472d5cbd46cb349dfe91df7458ad35613cde,# Phase 19C.2 · final bounded reliability study
+reports/phase19c2/REPRODUCE.md,4381,d8d4593246acc1d2c01471ecbc8d680ac26644a677f31854f7e264b4d6e45360,# Reproduction and custody
+reports/phase19c2/ROOT_CAUSES.md,4022,5f5eadbcbdb5353ef5c4e02221b769690197e990e109069bdbdad6d6f422ab5f,# What failed in 19C.1
+reports/phase20a/PLAN.md,587,baf73b60d80601c2eac55aa2b9d5f584bea7fc68f9be4cd663d3663db2dbe95a,# 20A prospective protocol · 19 December 2026
+reports/phase20a/RELEASE.md,1509,5ca3382fdc389d8155519fe3025f4567e658564c436f03704a26c6b12158a2c1,# Candidate-specific release addendum
+reports/phase20a/REPORT.md,2186,148916826ece714d17abfe869f7f35cd3e31c1b75229c9a41081bf9792e99fc9,# Phase 20A · Independent adjudication preparation
+reports/phase20a/WORKFLOW.md,2268,75d55cc912276febf8145ab810bb746d34076f743172ee1560baa42ed55072a7,# Two separate plan reviews
+reports/phase20b/DATASET_CARD.md,1634,d0a7ea423120b05f934f6cbde036162f14f9194fc006965610369a2b7a73b076,# Prospective English-only confirmation set · no items collected
+reports/phase20b/PLAN.md,566,fd0b2c202767018190aa3ac7825c10480e7f3088c4fed033de45c023b596af09,# 20B prospective protocol · 19 December 2026
+reports/phase20b/REPORT.md,2112,f6ce66809a6b4c2106c6307316e7fd4f5b1158e4aae0d2bd771cb3ffbe2e3367,# Phase 20B · Independent benchmark design
+reports/phase20c/PLAN.md,560,1d8e217fe6076b9bfc44a1a6ba18ccb582a662aabdc6830c8a95f6025cfa543b,# 20C prospective protocol · 19 December 2026
+reports/phase20c/PROTOCOL.md,1843,243e6e174bdeecc925c2aa04ce750ee69a99bafeab8d1c5d2f13f09b10314434,# Proposed confirmation protocol · 2026-12-19 · unapproved
+reports/phase20c/REPORT.md,1766,ab2dc5a8cedaa293dab5f205253ded69c3b8b707b38297276ecc46841e99c59b,# Phase 20C · Confirmatory protocol pending approval
+reports/phase20d/PLAN.md,572,544cd7bc8fa7a3586647a02bcf949bac742b85b3f8ef426d37eedac4bb94e632,# 20D prospective protocol · 19 December 2026
+reports/phase20d/REPORT.md,3204,979f86964ec3663cb458c3d6799133b6efc80765835337eeb4b74e1a0ec0841a,# Phase 20D · Paired statistical and reproducibility audit
+reports/phase20e/CONTRIBUTIONS.md,3269,a02699284f45ce6220ad9f5b784b9f21c65078691c60086b6082f448ad056959,# Evidence register and selection logic
+reports/phase20e/freeze.sha256,53126,831d02485ffef43b21a19a71fabaeb420bc71c19301f9623c4ae3f27e32348c1,
+reports/phase20e/GUIDE.md,7635,6fe5617ee88877702574dbddce7aa20eb9f27dc6dc67090cf91656be7081cbe3,# Legal-RAG-BD · technical research guide v1
+reports/phase20e/INDEX.md,1837,a02277efc4013a217bc2e6a33f303cb83bc22c20061023dd9ae81a3c4ae2c87f,# Development tables and figures
+reports/phase20e/PLAN.md,565,5f895af19eaa4b08c47f919149cb9d500ab74eac4206bd3c1ee975ff197d87c9,# 20E prospective protocol · 19 December 2026
+reports/phase20e/RELEASE.md,2033,d417a3f6836f8e3e65c7465eac1c411eea6747d67cb4c11857391bd84e1d9184,# Internal technical release 1.0
+reports/phase20e/REPORT.md,2910,e566f9237ae15481180c880cd4663c025ea8217cbb81eeded51bb7594b74e6b6,# Phase 20E · Pre-manuscript package
+reports/phase20e/supplement.sha256,98,c8f4903404e045fe1f5d6e22127c4fda428bf41bf8e697d78cc26e3442a6d182,
+reports/phase20e/systems.json,729,f35fbb1ce297c5f394ed0e735106c4b9194d002265abb29dbeba5ea209fe6046,
+reports/resume19c/COORDINATOR.md,7346,8970aaa18b82a08ce84ea2af34fda5d886ab5b14a17d4fa8d3d2cdbca7581daf,# Independent legal review · coordinator runbook
+reports/resume19c/HOLDOUT.md,3931,bd858146c9eb744211b1150c24002ecf87ed705d94e0c039c75a182e06d7feff,# Confirmatory handoff · blocked
+reports/resume19c/REPORT.md,7515,ed4c8c115ff6224ad5edc78db5a6a6306e357e43a7c6c51d3c0bdba5e258ad6a,# Outstanding pre-manuscript evaluation · 19 December 2026
+reports/resume19c/snapshot.sha256,2394,8f8c0fee8a06e18c15b3e6682ed886b97153a4978e3f3e53bb164261b7582175,
+requirements.txt,2097,30a870f613db3fa1068809c3301f197cd86733d4a14129d99fd3d1d798b96426,

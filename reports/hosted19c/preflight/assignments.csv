@@ -1,0 +1,17 @@
+query,arm,key,control,state,finish,completed,fields,schema,policy,citations,repaired,passed,error,disposition,points,linked,verified_spans,prompt,completion,reasoning,seconds,historical_status,historical_provider,historical_valid
+q001,single,58da55433304a25fce2de4dd0c27f5de95a73cc413ef3e0b7c8062d0108ba48f,grounded,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q001,memory,33bf2e0646c44495f399aca87c84c338d73d5b75b38ba5c1d80313fccbe3bb42,ungrounded,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q001,control_original,a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8,completed,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q001,experimental_original,a05267dc1808c6c60a67495514da71e658566fb60134a536da43c0fc02dfdfa8,completed,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q043,control_original,e7a95eb7e2a7f35dd5f900c72558abbd88bde86a19c363282d2270db189baf33,completed,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,incomplete,False
+q043,experimental_original,f6a602c239449a93678291cdef034c9ab8a97d0f71e4a4b2bb8d1ef3734f50ff,uncertainty_acknowledged,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q043,single,473ed64c4370e2d68047cb3e8eec2ddf971a653c086fcab74e22d09920cd28ae,grounded,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,incomplete,False
+q043,memory,166e5d07d9779aae5a4cda889b54a913cd2e42963f344f7dde0589f6ff0584ce,ungrounded,unattempted,,,,,,,,,,,0,0,0,,,,,accepted,completed,True
+q048,experimental_original,88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4,completed,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,incomplete,False
+q048,single,00d0b723de6fb0da3d2b2b7d700c02b423bdffd98c99623fd3a7c07df7a7414f,grounded,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q048,memory,b2b32f191aedb7572b7bb3701487713f96588a4be222307a51dfb73a805fea82,ungrounded,unattempted,,,,,,,,,,,0,0,0,,,,,accepted,completed,True
+q048,control_original,88c3e1724b57037e9b5a15db40e8759620cd12b87d1d3bc21be19f89be6bbdf4,completed,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,incomplete,False
+q049,single,11ab9e6ce237223022965231ad6de1a9e77f85e0535fa44a933560411035ec2b,grounded,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q049,memory,286fcc3fc5fa9cdea712c9be22844bd28bf4e9ab54f3953e4a8b9c1d26e28f64,ungrounded,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q049,control_original,a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298,no_reasoning_steps,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False
+q049,experimental_original,a45fd401d2e83ae8a791033c1af3688af7ba7438cb6c1777b321ce796de67298,no_reasoning_steps,unattempted,,,,,,,,,,,0,0,0,,,,,rejected,completed,False

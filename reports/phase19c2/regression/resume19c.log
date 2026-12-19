@@ -1,0 +1,8 @@
+test_blank (test_coordinate.Coordinator.test_blank) ... ok
+test_closed (test_coordinate.Coordinator.test_closed) ... ok
+test_masks (test_coordinate.Coordinator.test_masks) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.019s
+
+OK

@@ -1,0 +1,20 @@
+# What failed in 19C.1
+
+The original [assigned responses](../hosted19c/pilot_snapshot/ledger.json), supplied excerpt indexes and execution controls were inspected together. [Replay](offline.json) enumerates all sixteen, including each reused response. The counts below concern assignments. An identical response reused across arms is one generation event.
+
+|Cases|First rejection|Diagnosis and control boundary|
+|---|---|---|
+|q001 single and both adaptive arms|Prose, 3|The murder provision number 302 or title appears directly in generated text. These references correspond to available labels. The renderer can attach the actual label from the selected span. The blanket ban also catches legitimate explanatory references. There is no evidence here of a fabricated span. Whether the selected excerpt supports each qualification remains open.|
+|q048 single|Prose, 1|The reference to 73 is consistent with supplied metadata. Moving reference construction outside the model is feasible. Deleting the phrase from the saved explanation would change it, so the original remains rejected.|
+|q001, q043, q048, q049 memory|Limitation, 4|All abstain but choose the memory disclaimer. Their abstentions pass the original gate with just the required uncertainty code substituted. The new renderer preserves both the abstention and the absence of source verification. An abstention supplies no evidence of answer quality.|
+|q049 single and both adaptive arms|Limitation, 3|All select clarification language and include a question. The single response abstains and both adaptive responses are out of scope. Correcting only the code exposes three terminal conflicts. Empty substantive fields alone do not make these compliant. Adaptive scope is fixed locally in the new design. The single arm must still choose whether to abstain.|
+|q043 single|Terminal fields, 1|Uncertainty also requests missing authority. That is an evidence gap, not a user fact. A closed abstention object prevents this combination but cannot supply the missing authority.|
+|q043 original adaptive|Point count, 1|Three information and three explanation points exceed the two-per-field cap. There is also a support concern. P1 on agreements lacking consideration does not by itself establish the proposed implications for minority or voidability. Inadequate consideration in P5/P8 does not by itself establish threats. The count failure obscures potential substantive overreach. Fixed slots restrict length but could encourage compression or omission.|
+
+The three passes were candidate q043 uncertainty and a shared q048 adaptive answer across two arms. The latter diverges from the development clarification target. The execution state allowed that answer. Passing the state check does not vindicate the upstream decision.
+
+## Attribution of failure
+
+All 16 completed, parsed and conformed to the old schema. None required repair. The provider enforced a permissive shape with independent fields and variable-length arrays. The parser did not create these conflicts. The old renderer had the metadata to construct citations but could not safely infer which free-text references to replace. The validator reports the first blocking issue and its prose screen is conservative. A matching source number is different from an unsupported citation. Neither a number match nor an exact quote proves entailment. No substantive claim is classified as legally false without expert assessment.
+
+The unchanged checker reproduces 3 passes, 7 limitation errors, 4 prose errors, 1 length error and 1 terminal error. In a read-only counterfactual, changing only the mandatory code produces 7 passes, 4 terminal errors, 4 prose errors and 1 length error. No other fields were edited. This identifies four clean responsibility transfers. It does not estimate the performance of fresh generation. Replacing an entire terminal response or squeezing multiple claims into one point would not be a faithful replay. The new schema is deliberately incompatible with old wire responses.

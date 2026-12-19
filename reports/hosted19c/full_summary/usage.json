@@ -1,0 +1,19 @@
+{
+  "states": {
+    "unattempted": 169
+  },
+  "unique": 169,
+  "slots": 220,
+  "gate": "not applicable",
+  "failures": {},
+  "seconds": 0,
+  "mean_seconds": null,
+  "median_seconds": null,
+  "usd": 0,
+  "prompt": 0,
+  "prompt_metered": 0,
+  "completion": 0,
+  "completion_metered": 0,
+  "reasoning": 0,
+  "reasoning_metered": 0
+}

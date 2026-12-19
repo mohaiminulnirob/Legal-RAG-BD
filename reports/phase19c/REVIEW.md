@@ -1,0 +1,8 @@
+# Independent review preparation
+
+Only blank forms are available for the new [pilot](pilot_checkpoint/blank.csv) and [full study](full_checkpoint/blank.csv). Neither contains a model result or a human judgment. Keep the previous packets separate. Use the [same rubric](../phase19a/RUBRIC.md) for both reviewers, with the following checks.
+
+- A coordinator verifies qualifications, confidentiality, consent, conflicts and assignment independence. Never give the reviewer the private key, allocation ledger, API receipt, validation flags or arm labels.
+- After real outputs exist, batch.py snapshot with a new output folder randomizes each reviewer order independently. Issue each reviewer only their own answers.jsonl and form.csv. Keep the key outside their access. Review all nonempty results, including malformed text for error analysis. Missing responses remain in coverage denominators. Record potential unmasking due to response structure and source sets.
+- For each displayed citation verify the cited statute, effective date, location, exact excerpt, exceptions, support for the linked point and whether factual qualifications are sufficient. Exact extraction cannot validate entailment. For memory answers mark nonapplicable citation dimensions with a reason. Review terminal messages and missing-fact prompts for relevance and absence of definitive advice.
+- Use phase19a/ratings.py privately for pre-adjudication agreement and disagreement routing. Preserve independent versions, record an adjudicator's rationale and retain unresolved differences. Report pilot and full results separately. No review should be inferred from format success.

@@ -1,0 +1,30 @@
+test_archived_responses (test_generation.Generation.test_archived_responses) ... ok
+test_cost (test_generation.Generation.test_cost) ... ok
+test_fence (test_generation.Generation.test_fence) ... ok
+test_gates (test_generation.Generation.test_gates) ... FAIL
+test_ids (test_generation.Generation.test_ids) ... ok
+test_invalid_json (test_generation.Generation.test_invalid_json) ... ok
+test_limit (test_generation.Generation.test_limit) ... ok
+test_lock (test_generation.Generation.test_lock) ... ok
+test_memory (test_generation.Generation.test_memory) ... ok
+test_no_missing (test_generation.Generation.test_no_missing) ... ok
+test_no_partial (test_generation.Generation.test_no_partial) ... ok
+test_no_prose_refs (test_generation.Generation.test_no_prose_refs) ... ok
+test_quotation_injection (test_generation.Generation.test_quotation_injection) ... ok
+test_quote (test_generation.Generation.test_quote) ... ok
+test_terminal (test_generation.Generation.test_terminal) ... ok
+test_unattempted (test_generation.Generation.test_unattempted) ... ok
+
+======================================================================
+FAIL: test_gates (test_generation.Generation.test_gates)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\Desktop\RAG agent\Legal_RAG\reports\phase19c\test_generation.py", line 102, in test_gates
+    with self.assertRaises(ValueError):run('pilot',False,0,0)
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 16 tests in 7.765s
+
+FAILED (failures=1)

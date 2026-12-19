@@ -1,0 +1,62 @@
+{
+  "key": "e7a95eb7e2a7f35dd5f900c72558abbd88bde86a19c363282d2270db189baf33",
+  "raw": {
+    "id": "chatcmpl-78073535-ffee-425c-a689-6766000802d4",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"answer\",\n  \"information\": [\n    {\n      \"text\": \"A minor lacks capacity to contract, making the agreement voidable.\",\n      \"spans\": [\"P1\"]\n    },\n    {\n      \"text\": \"Pressure may indicate lack of free consent, affecting validity.\",\n      \"spans\": [\"P5\"]\n    },\n    {\n      \"text\": \"Inadequate consideration can be evidence of non‑free consent.\",\n      \"spans\": [\"P8\"]\n    }\n  ],\n  \"explanation\": [\n    {\n      \"text\": \"Check if the minor’s consent was freely given or coerced.\",\n      \"spans\": [\"P5\"]\n    },\n    {\n      \"text\": \"Assess whether consideration is sufficient or merely nominal.\",\n      \"spans\": [\"P8\"]\n    },\n    {\n      \"text\": \"Determine if the contract is voidable under the law on minors.\",\n      \"spans\": [\"P1\"]\n    }\n  ],\n  \"conditions\": [\n    {\n      \"text\": \"If the minor’s consent was not free, the contract may be void.\",\n      \"spans\": [\"P5\"]\n    },\n    {\n      \"text\": \"If consideration is inadequate, courts may scrutinize consent.\",\n      \"spans\": [\"P8\"]\n    }\n  ],\n  \"missing_facts\": [],\n  \"limitation\": \"information_only\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need completed answer. Provide fields: outcome, information, explanation, conditions, missing_facts, limitation. Check contract law issues for minor under pressure: capacity, consent, consideration adequacy, voidable contract under section 25? Actually minors lack capacity, contracts voidable. Also undue influence/pressure affects consent. Use spans P1-P5 etc for consideration and consent. Use P21 etc maybe not. Provide info."
+        }
+      }
+    ],
+    "created": 1797647037,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_4a17ee388c",
+    "usage": {
+      "completion_tokens": 392,
+      "prompt_tokens": 3422,
+      "total_tokens": 3814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 87,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": null,
+      "queue_time": 0.053941008,
+      "prompt_time": 0.080996418,
+      "completion_time": 0.578880369,
+      "total_time": 0.659876787
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma61sw6qepdskkmq507rp4s5",
+      "seed": 1834294177
+    }
+  },
+  "seconds": 0.9189484000089578,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "23",
+    "x-ratelimit-remaining-tokens": "4393",
+    "x-ratelimit-reset-requests": "18h28m48s",
+    "x-ratelimit-reset-tokens": "27.052s"
+  },
+  "usd": 0
+}

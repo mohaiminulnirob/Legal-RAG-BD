@@ -1,0 +1,66 @@
+{
+  "compatible": {
+    "answer": {
+      "answer": 29,
+      "uncertainty": 1
+    },
+    "clarify": {
+      "answer": 6
+    },
+    "out_of_scope": {
+      "out_of_scope": 3
+    },
+    "uncertainty": {
+      "answer": 13,
+      "uncertainty": 3
+    }
+  },
+  "exact": {
+    "answer": {
+      "answer": 20,
+      "uncertainty": 1
+    },
+    "clarify": {
+      "answer": 6
+    },
+    "out_of_scope": {
+      "out_of_scope": 3
+    },
+    "uncertainty": {
+      "answer": 22,
+      "uncertainty": 3
+    }
+  },
+  "pool": {
+    "answer": {
+      "answer": 34,
+      "uncertainty": 1
+    },
+    "clarify": {
+      "answer": 6
+    },
+    "out_of_scope": {
+      "out_of_scope": 3
+    },
+    "uncertainty": {
+      "answer": 8,
+      "uncertainty": 3
+    }
+  },
+  "text": {
+    "answer": {
+      "answer": 26,
+      "uncertainty": 1
+    },
+    "clarify": {
+      "answer": 6
+    },
+    "out_of_scope": {
+      "out_of_scope": 3
+    },
+    "uncertainty": {
+      "answer": 16,
+      "uncertainty": 3
+    }
+  }
+}

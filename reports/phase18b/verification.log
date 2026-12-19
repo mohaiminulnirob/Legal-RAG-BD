@@ -1,0 +1,24 @@
+test_chronology_and_protected_ranks (test_attribution.Allocator.test_chronology_and_protected_ranks) ... ok
+test_dedup_preserves_all_occurrences (test_attribution.Allocator.test_dedup_preserves_all_occurrences) ... ok
+test_disabled_path (test_attribution.Allocator.test_disabled_path) ... ok
+test_margin_and_slots (test_attribution.Allocator.test_margin_and_slots) ... ok
+test_no_ambiguous_requirement (test_attribution.Allocator.test_no_ambiguous_requirement) ... ok
+test_no_future_or_cross_query (test_attribution.Allocator.test_no_future_or_cross_query) ... ok
+test_reject_low_rank_or_no_context (test_attribution.Allocator.test_reject_low_rank_or_no_context) ... ok
+test_retries_keep_native_history (test_attribution.Allocator.test_retries_keep_native_history) ... ok
+test_anchor_and_ceilings (test_attribution.FrozenReplay.test_anchor_and_ceilings) ... ok
+test_every_prefix_independent_of_future (test_attribution.FrozenReplay.test_every_prefix_independent_of_future) ... ok
+test_exports (test_attribution.FrozenReplay.test_exports) ... ok
+test_prior_misses (test_attribution.FrozenReplay.test_prior_misses) ... ok
+test_provenance_reconstructs_rankings (test_attribution.FrozenReplay.test_provenance_reconstructs_rankings) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 4.803s
+
+OK
+summary.json
+ledger.jsonl
+queries.csv
+steps.csv
+prior20.csv
+transfers.csv

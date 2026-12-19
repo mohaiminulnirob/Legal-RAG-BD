@@ -1,0 +1,3138 @@
+[
+  {
+    "key": "dbb030dab610caf680e3c071c3028efc223242b2632500b32b103e1529d04d41",
+    "slots": [
+      "q001_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1604,
+    "output": 832,
+    "reasoning": 500,
+    "nonreasoning": 332,
+    "seconds": 7.701051200041547,
+    "chars": 1501,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "exact"
+    ]
+  },
+  {
+    "key": "ef66a7a98f7ac2b2e0e306375c3455255287203756c9e861837f01dbe27fee0c",
+    "slots": [
+      "q001_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 234,
+    "output": 467,
+    "reasoning": 268,
+    "nonreasoning": 199,
+    "seconds": 5.787618200003635,
+    "chars": 1035,
+    "sources": 0,
+    "flags": [
+      "prose_reference",
+      "unlisted_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "ef8bfae6bfeae7aca57a83852a04b8465904214bec086d29676d43af3ff64354",
+    "slots": [
+      "q001_control_original",
+      "q001_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 295,
+    "output": 524,
+    "reasoning": 259,
+    "nonreasoning": 265,
+    "seconds": 1.607469199982006,
+    "chars": 1192,
+    "sources": 1,
+    "flags": [
+      "prose_reference",
+      "listed_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "exact"
+    ]
+  },
+  {
+    "key": "23cc87333cb11b68f3183a7eab47999212213e24609089aac74154a6e078f463",
+    "slots": [
+      "q002_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 234,
+    "output": 560,
+    "reasoning": 292,
+    "nonreasoning": 268,
+    "seconds": 1.3525006999843754,
+    "chars": 1332,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "ca3010c063aed526120e08938e1fb869d823faeaf70549706470c6437c40ba4d",
+    "slots": [
+      "q002_control_original",
+      "q002_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 2066,
+    "output": 672,
+    "reasoning": 325,
+    "nonreasoning": 347,
+    "seconds": 1.8667236999608576,
+    "chars": 1545,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "d8cf6fb379e51367b76d8b59b6739d3626bbe3c2f2b8c7513721b4e4bbbb94cd",
+    "slots": [
+      "q002_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 2067,
+    "output": 842,
+    "reasoning": 528,
+    "nonreasoning": 314,
+    "seconds": 2.6071181999868713,
+    "chars": 1345,
+    "sources": 5,
+    "flags": [
+      "field_type",
+      "prose_reference",
+      "listed_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "exact"
+    ]
+  },
+  {
+    "key": "9592f61aed85d088baa90b281169ab180cc6d9f9e57125b3091bd89b13f1345d",
+    "slots": [
+      "q003_control_original",
+      "q003_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1914,
+    "output": 1000,
+    "reasoning": 748,
+    "nonreasoning": 252,
+    "seconds": 2.6291506999987178,
+    "chars": 1173,
+    "sources": 4,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "c0e2400789c5fb07f3037d084f4e0e8cedce9616941c313a501ba0c28ab87487",
+    "slots": [
+      "q003_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2068,
+    "output": 1000,
+    "reasoning": 998,
+    "nonreasoning": 2,
+    "seconds": 2.693355699942913,
+    "chars": 0,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "empty"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "59b6ecb9a968a2d7730cf7634f9c5b085296623032106b7b885919545dfe18d3",
+    "slots": [
+      "q003_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 235,
+    "output": 570,
+    "reasoning": 209,
+    "nonreasoning": 361,
+    "seconds": 1.4704248000052758,
+    "chars": 1766,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "a913be53c2fa39093b4507a7ba392c2e387ca147b9b3db747bfbc3f4ad3930c6",
+    "slots": [
+      "q004_experimental_original",
+      "q004_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2286,
+    "output": 1000,
+    "reasoning": 613,
+    "nonreasoning": 387,
+    "seconds": 2.664586699975189,
+    "chars": 1819,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "ea7079b7e759f0931b840d5eb1752cbfc6fb3c575530444abedd5361e1693b92",
+    "slots": [
+      "q004_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1991,
+    "output": 967,
+    "reasoning": 562,
+    "nonreasoning": 405,
+    "seconds": 2.8139037000364624,
+    "chars": 1778,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 2,
+    "quotes": [
+      "nonliteral",
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "03c3ec42bdbd0cac503ff6da210d01a5c1a43a37230690f19a3a57868fc3e1c3",
+    "slots": [
+      "q004_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 243,
+    "output": 620,
+    "reasoning": 228,
+    "nonreasoning": 392,
+    "seconds": 1.907552200020291,
+    "chars": 1989,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "1217505c6600f8077b943a3bf47601a9940ab3bb69de856e0d43a2e9ef94f12a",
+    "slots": [
+      "q005_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1767,
+    "output": 934,
+    "reasoning": 374,
+    "nonreasoning": 560,
+    "seconds": 2.545178800006397,
+    "chars": 2557,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "9dc0582722c934a50c1a98de81fef93c13ecd82edc7bd11bdeb46773727b1c2d",
+    "slots": [
+      "q005_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 241,
+    "output": 704,
+    "reasoning": 456,
+    "nonreasoning": 248,
+    "seconds": 1.8838273999863304,
+    "chars": 1241,
+    "sources": 0,
+    "flags": [
+      "prose_reference",
+      "unlisted_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "20a7321a1c08664a4f37ef937141c2e195f97fecfa5a15a3a20fae187157ebe7",
+    "slots": [
+      "q005_control_original",
+      "q005_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 412,
+    "output": 873,
+    "reasoning": 197,
+    "nonreasoning": 676,
+    "seconds": 1.759340799995698,
+    "chars": 3197,
+    "sources": 1,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "2b79e37667a3475a0861bed9e1e4148068e8e369d39fd596b75029ff5c61cc57",
+    "slots": [
+      "q006_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 243,
+    "output": 508,
+    "reasoning": 288,
+    "nonreasoning": 220,
+    "seconds": 1.6659294000128284,
+    "chars": 1110,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "dc259c5207c301aea259215d68d36dab9abc226ea0f0c80c037001be0b4f43de",
+    "slots": [
+      "q006_control_original",
+      "q006_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 2024,
+    "output": 814,
+    "reasoning": 262,
+    "nonreasoning": 552,
+    "seconds": 2.4604367000283673,
+    "chars": 2559,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 2,
+    "quotes": [
+      "nonliteral",
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "f8587fc5490d18a89a59f689129a84da56910979bf06b7bf9da4807554b5913d",
+    "slots": [
+      "q006_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1904,
+    "output": 1000,
+    "reasoning": 499,
+    "nonreasoning": 501,
+    "seconds": 2.7593245999887586,
+    "chars": 2312,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "d061558d85cdb117e965e12f076f5b982ad445d8e2735d910d82e1a8850b5756",
+    "slots": [
+      "q007_control_original",
+      "q007_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1134,
+    "output": 1000,
+    "reasoning": 751,
+    "nonreasoning": 249,
+    "seconds": 2.5403401000075974,
+    "chars": 1182,
+    "sources": 4,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "f5cb012e2fadcbb3f2745bc269aae0b28816445b7d21d150cb2094da6441c492",
+    "slots": [
+      "q007_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1293,
+    "output": 1000,
+    "reasoning": 444,
+    "nonreasoning": 556,
+    "seconds": 2.666436000028625,
+    "chars": 2614,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "7c90760be8b1fde0f6a63e92cd265ae6cb72b36161ce642e861c9da82100a9fe",
+    "slots": [
+      "q007_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 239,
+    "output": 575,
+    "reasoning": 191,
+    "nonreasoning": 384,
+    "seconds": 1.7783938000211492,
+    "chars": 1978,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "06efb14f27d3a556223d6734ecd2174c3f6868f81912a91a8dc4cdd45d8d8076",
+    "slots": [
+      "q008_experimental_original",
+      "q008_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2024,
+    "output": 1000,
+    "reasoning": 499,
+    "nonreasoning": 501,
+    "seconds": 2.038914799981285,
+    "chars": 2272,
+    "sources": 6,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "aebd430772d3ab5da72cc2a2a7b7f00c911e7909277bd28aeda271fef71b85bb",
+    "slots": [
+      "q008_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 981,
+    "output": 902,
+    "reasoning": 602,
+    "nonreasoning": 300,
+    "seconds": 2.439267600013409,
+    "chars": 1300,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "unlisted_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "0cb53c0f2b1d57b5371c865b0e5b473e605b4e0f3f6d9781c6d7562791304356",
+    "slots": [
+      "q008_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 237,
+    "output": 484,
+    "reasoning": 171,
+    "nonreasoning": 313,
+    "seconds": 1.498537799983751,
+    "chars": 1532,
+    "sources": 0,
+    "flags": [
+      "prose_reference",
+      "unlisted_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "98fa13d53e9f277fd165ec46e34bd742ba83625e2b3eb20aaf842ee5cf8da96f",
+    "slots": [
+      "q009_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1856,
+    "output": 871,
+    "reasoning": 440,
+    "nonreasoning": 431,
+    "seconds": 2.7477848999551497,
+    "chars": 1937,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 2,
+    "quotes": [
+      "exact",
+      "exact"
+    ]
+  },
+  {
+    "key": "adaa3b83c08904dad13d8ddaff0d92f9fe8a882f44b7e3fd2bcdb600e3551f68",
+    "slots": [
+      "q009_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 234,
+    "output": 465,
+    "reasoning": 256,
+    "nonreasoning": 209,
+    "seconds": 1.56081350002205,
+    "chars": 1019,
+    "sources": 0,
+    "flags": [
+      "prose_reference",
+      "unlisted_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "6e39ec0d91e2a4734f9d75e644a1ba5a49febd2e689d50fb7ba7546ed150c1c0",
+    "slots": [
+      "q009_control_original",
+      "q009_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 296,
+    "output": 545,
+    "reasoning": 257,
+    "nonreasoning": 288,
+    "seconds": 1.6964471000246704,
+    "chars": 1340,
+    "sources": 1,
+    "flags": [
+      "prose_reference",
+      "listed_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "exact"
+    ]
+  },
+  {
+    "key": "0742273db38d87c6df73c260a363444b4895eb9b21f15322b91903a665f0353a",
+    "slots": [
+      "q010_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "7909c5adf1e69afd28a000e442e3dd7230534ef8be656cd3f1ee379022eec69b",
+    "slots": [
+      "q010_control_original",
+      "q010_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "e4e093baac3cd613e428893ddff7889a11f87b9c83c3d365fddf168a6bc644e3",
+    "slots": [
+      "q010_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "714c4510136558ad7b45b3434ccc56d8f4b1ccc2789ca6f85906fc25f0bcfd21",
+    "slots": [
+      "q011_control_original",
+      "q011_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "ebd981e7f2e7cf81a3b78d10db0fbcbd60a2225e66c14f6e5f4094aa866290c0",
+    "slots": [
+      "q011_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "5372d7f67869b564e49de7b7a52b4314ce99023c318dd3515fbf818ef23ee658",
+    "slots": [
+      "q011_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "a4ccebad4d5cf276f0f374526f435352da71f958ce5d33270b58706a9c98507b",
+    "slots": [
+      "q012_experimental_original",
+      "q012_control_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "8b3df47222e3f9b58e3307137c7b4211d6e152e57570cda29758c87b7cd40e95",
+    "slots": [
+      "q012_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "c2c7cb39c5768e79ce97d350dd1fa36f0ae2602098cff82c190f5a5c60254d81",
+    "slots": [
+      "q012_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "323d3e0c49d5db408f198f51954eab1d0f4e6a00629d343e85fd30e57840ca6f",
+    "slots": [
+      "q013_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "9dac1bfd12610f9bdb37fa631331ae60c6745014cc913e2bc8e89abf0c7cb12d",
+    "slots": [
+      "q013_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "2e1fe0e2545c9964df4e1ff50991168d62ffc1ba5fc5e2e367cc665ad1313322",
+    "slots": [
+      "q013_control_original",
+      "q013_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "160f8fd9af318f09eecdcd601e69462685282c8f751db2c71c92b2dc46d36613",
+    "slots": [
+      "q014_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 245,
+    "output": 708,
+    "reasoning": 417,
+    "nonreasoning": 291,
+    "seconds": 1.6243754000170156,
+    "chars": 1412,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "b2f7586d94c1424631fbc987d9c0c98d6275f544562b04eea4e2874822f9b05f",
+    "slots": [
+      "q014_control_original",
+      "q014_experimental_original"
+    ],
+    "status": "api_error",
+    "error": "RateLimitError",
+    "seconds": 0.4583649000269361
+  },
+  {
+    "key": "d85f236098da187076cfe7ffdde7eeb8cf109450d8ab4067b4e4bf4f46cdc397",
+    "slots": [
+      "q014_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "ad9711f3f803bbe4496eccb006d28ca52f27e52da04e6a0249c6c91be120b3b7",
+    "slots": [
+      "q015_control_original",
+      "q015_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "2d2832dc6a8ffee1dc3de13a02edfad6d53ed318cf7eafd9a63022f79511c997",
+    "slots": [
+      "q015_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "26db9d5ebe42f681b1ed2071afd8ecf9d96e48854a50612dd58363b97ed9a49b",
+    "slots": [
+      "q015_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "c757cce55b4e2d867437f81576cf743d085ff2ec19f16a3181c0f79858f1de02",
+    "slots": [
+      "q016_experimental_original",
+      "q016_control_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "e1c825c1f94273d9ee924fe055289f104da454911fa711bc227c74d60c31dffb",
+    "slots": [
+      "q016_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "79f69a6e4535520784cb6353ee1bc222429a8670892a6210ea31a87d154cd01b",
+    "slots": [
+      "q016_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "1aefb53ee96b1d03ef33f91835fb87dc8504ae59fdb252e8f95fd21c38c6ee6c",
+    "slots": [
+      "q017_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "42384963ccb30d7f079215ba3a8879403ce1818442729356cf17c319563ec28d",
+    "slots": [
+      "q017_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "197617bbc60e967acc5c369a438326463da488037d026fabf62b88129db56276",
+    "slots": [
+      "q017_control_original",
+      "q017_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "c4f83f36a0e188907d93a006bfe63738dbf82c72c46041dbddc41c5d9ac2bba7",
+    "slots": [
+      "q018_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "3ec99db7a3f1bfdd75ec447270113b301eb96a019d23d9d6c52c3d4e0c806f9f",
+    "slots": [
+      "q018_control_original",
+      "q018_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "04b6c44af776a29601e3f05cea1696ffc5ad41f5faceeb704430287902e8bd7f",
+    "slots": [
+      "q018_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "89936e9a8d3c990b027dd09f7a5023eee59f864d9543efe0ab9899f700a1b883",
+    "slots": [
+      "q019_control_original",
+      "q019_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "47dcc1595b2befec75ee4c450f83dc65332cf52f0e181b4e1bad792b45c36df3",
+    "slots": [
+      "q019_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "1bd86531185f9da74d7d5adf0f8b7875896210c31d3926c376a0042740b3b72e",
+    "slots": [
+      "q019_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "9ee9610a64eec123775f93d719a84e5b80b7cdc2f6730465c161d6f4161c2435",
+    "slots": [
+      "q020_experimental_original",
+      "q020_control_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "fca3ff4cb175650c1b69fddc58d400d10505798f6904987d64baf7353cea2d2d",
+    "slots": [
+      "q020_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "77d651c35d0151e45bae5881ae3f338e2a3ba2c9e26a2e2b32ef02b7879c1fa0",
+    "slots": [
+      "q020_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "f70862b765f3a91f2ce7ba25ee1bc3633fd7efdb752ba430e2fc3f3e170860d5",
+    "slots": [
+      "q021_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "50591616b990a6c2e109d6b937c473aa214bfd9baf8a997852d18f9ed51d964e",
+    "slots": [
+      "q021_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "adc4e544be8d95a731a48090448bbad1828f3a283ab7b8d4985d4edb04c1062e",
+    "slots": [
+      "q021_control_original",
+      "q021_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "ed7f0bba6d1f7f13ab198abbe6b5831f03e60cb7dd270c6d591527e89e180509",
+    "slots": [
+      "q022_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "d052c2118825d93cf15c57efeb1293983ee7a9a2e0ce31ce46edf3b29cea5a96",
+    "slots": [
+      "q022_control_original",
+      "q022_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "a31a3d01bdbbf045835fbce09a4a52a580454f04e1b0fa7187270891cfedc5ff",
+    "slots": [
+      "q022_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "392f77571dc58705f9a19e764d60311b9359cf3e29b5a98933ddaa206be83c03",
+    "slots": [
+      "q023_control_original",
+      "q023_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "d51279960ecc4f9da883dc0d7ad5d4b618f3ba6422ee736d722058e5d78c6cd0",
+    "slots": [
+      "q023_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "78b4089c1dff0713eaa048c607e99d51a1f0befeed021cf6c4b3abcc691b4b6c",
+    "slots": [
+      "q023_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "f1d4e87d8be8d9893addf6e37d6bdd3215596c7ee8555d22eb8715aabd3a614c",
+    "slots": [
+      "q024_experimental_original",
+      "q024_control_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "7fb6884b296700ffad5a4dc82c6d993850a0f6094a3f1215408cd9ac170d9766",
+    "slots": [
+      "q024_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "49ba6c99667066f35b48175a28dfcd7105f60fbe9e1d25dba654144509cd6439",
+    "slots": [
+      "q024_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "71d8f1cdbef403ea34f496a7748826c7cc43479528ff8eb82de0ce695d45c823",
+    "slots": [
+      "q025_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "7d609a31508569b3269cc527f1bbc54b8e41ecaefe024b20c6775e0f04909458",
+    "slots": [
+      "q025_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "b1fc86c75df6218e4f2da353618698de0ce45df2853fa01c090a3915bc449f46",
+    "slots": [
+      "q025_control_original",
+      "q025_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "8425f7cc8440c4f21cb800bd0538631f776f8e1d44e6fbcad12eb81e408f72ed",
+    "slots": [
+      "q026_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "dae73e3ac040d147974a4633a2656ceb241412f2feb4f281405f47eacc82200a",
+    "slots": [
+      "q026_control_original",
+      "q026_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "20a1149ca7f036f2aba385074bca19631d293382df50cd5f6e7c22fa2463c7ee",
+    "slots": [
+      "q026_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "966d18162b93ca08e52e7e3f4c32c540a9cff779e0c16faea584326fe616d19c",
+    "slots": [
+      "q027_control_original",
+      "q027_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "b3827f1cb565b3e5be254bc3ee21535b3d56495422ca254a81cf9eaea3b7fb6e",
+    "slots": [
+      "q027_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "45c29cfc363cecd0771f32f1d81408f7520247d587567682e0f4a931c0833dd1",
+    "slots": [
+      "q027_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "edf0336a3be0e2b271a5bf2223d095bcb8540728ceed2d78ccc237f2034695e3",
+    "slots": [
+      "q028_experimental_original",
+      "q028_control_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "532f22c34da9f4236c8560622ab9eff9ba9d9aa2c77479aa136a7139c8b20605",
+    "slots": [
+      "q028_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "653c240a27b4b6f03a196c465fcb338707025a6818520f9e2cea9baa6943e624",
+    "slots": [
+      "q028_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "a2e8e81d7d05ed36246e6fc8208cb5843a1b4c1a490367c46ee911191a599b13",
+    "slots": [
+      "q029_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1124,
+    "output": 914,
+    "reasoning": 383,
+    "nonreasoning": 531,
+    "seconds": 2.5763506999937817,
+    "chars": 2388,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 3,
+    "quotes": [
+      "exact",
+      "exact",
+      "spacing"
+    ]
+  },
+  {
+    "key": "91fd2b12023dce50be58870a188ed6cb69a47828625559b5f6247f5b66b8de6c",
+    "slots": [
+      "q029_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 241,
+    "output": 584,
+    "reasoning": 213,
+    "nonreasoning": 371,
+    "seconds": 1.705024200025946,
+    "chars": 1852,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "1de512e559024cb1cdf1b074dfaf96b70290041e135adbe838081e10a1fa1f2b",
+    "slots": [
+      "q029_control_original",
+      "q029_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1123,
+    "output": 897,
+    "reasoning": 374,
+    "nonreasoning": 523,
+    "seconds": 2.2907522000023164,
+    "chars": 2315,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 3,
+    "quotes": [
+      "nonliteral",
+      "nonliteral",
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "d3f5d9f718728fea8948cfc7a1237188f2a2e807f777fa1a8a9dc519ee139fea",
+    "slots": [
+      "q030_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "e2b2880d78cc4db24cb07d156d9948c96c918242f97f2428bd8ccbba10cb72d9",
+    "slots": [
+      "q030_control_original",
+      "q030_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "74730805ecfca08f4e4c10c7d91e89c072504c49303d5ee7fd612a5c2ab3bc89",
+    "slots": [
+      "q030_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "a3968d2e140da80a6d7a44e3a32309cb28a561e5034e738a4e01e64f823af52e",
+    "slots": [
+      "q031_control_original",
+      "q031_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "0192dc591c065d36c85f016cab440ed84e8b80d6682160ef910aa110c4aa2477",
+    "slots": [
+      "q031_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "a9e617b3f3ae69ef51765e5d7a7eec545e7a7f1fbda47129d1ce8b62ea85890c",
+    "slots": [
+      "q031_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "d1c324c9fcae8214c63cbd2e50cd8e182807fc793f869e8eb0b84d0445d7aba6",
+    "slots": [
+      "q032_experimental_original",
+      "q032_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 488,
+    "output": 1000,
+    "reasoning": 627,
+    "nonreasoning": 373,
+    "seconds": 2.503037400019821,
+    "chars": 1717,
+    "sources": 2,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "ebfaadb8709468a5e7b029eea090f5779900ada1f545c6d61b41447e55e0af0d",
+    "slots": [
+      "q032_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 907,
+    "output": 1000,
+    "reasoning": 998,
+    "nonreasoning": 2,
+    "seconds": 2.6508603999973275,
+    "chars": 0,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "empty"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "7ba7f4e17c6e63fa2cc6572a5d2c33063adcff7522ba6490261a612cfbe1e066",
+    "slots": [
+      "q032_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 235,
+    "output": 634,
+    "reasoning": 259,
+    "nonreasoning": 375,
+    "seconds": 2.146254300023429,
+    "chars": 1897,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "0296f60c78f72af1dd6e0b784e7bfcd7f979700a0dd14b8f3a1ae26b40ec1e49",
+    "slots": [
+      "q033_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1184,
+    "output": 931,
+    "reasoning": 416,
+    "nonreasoning": 515,
+    "seconds": 2.5593455000198446,
+    "chars": 2446,
+    "sources": 5,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 2,
+    "quotes": [
+      "exact",
+      "exact"
+    ]
+  },
+  {
+    "key": "97f3cd9d3395e9d8b5ca2c671059e90cec773cc462e2a27228fd6930c97a3670",
+    "slots": [
+      "q033_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 239,
+    "output": 548,
+    "reasoning": 182,
+    "nonreasoning": 366,
+    "seconds": 1.6727011000039056,
+    "chars": 1908,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "44adac9c34daaa90951fe72ad0e4f6da6b397c82a3b8aaa9846c2bf51bcb20d7",
+    "slots": [
+      "q033_control_original",
+      "q033_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 364,
+    "output": 349,
+    "reasoning": 188,
+    "nonreasoning": 161,
+    "seconds": 1.1985931999515742,
+    "chars": 803,
+    "sources": 1,
+    "flags": [
+      "missing_citations"
+    ],
+    "original": "uncited",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "4030dca1f1d107eb85d46b53e0de117071bf68f4b100ab44edb28401eb60c2b9",
+    "slots": [
+      "q034_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 244,
+    "output": 737,
+    "reasoning": 352,
+    "nonreasoning": 385,
+    "seconds": 1.519573399971705,
+    "chars": 2023,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "a45b19f351409403cd978394a229d15cd278e2623f644eafad7196c8024ac9ab",
+    "slots": [
+      "q034_control_original",
+      "q034_experimental_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1643,
+    "output": 988,
+    "reasoning": 365,
+    "nonreasoning": 623,
+    "seconds": 2.727085700025782,
+    "chars": 3021,
+    "sources": 2,
+    "flags": [
+      "field_type",
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "missing_or_short"
+    ]
+  },
+  {
+    "key": "b374a3cc986a05fa4d68ccf918864d0198c8be917f2044799cfca62c6289718a",
+    "slots": [
+      "q034_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2033,
+    "output": 1000,
+    "reasoning": 318,
+    "nonreasoning": 682,
+    "seconds": 2.7152288000215776,
+    "chars": 3254,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "696af1c9b90eb74dba5d96d42dcc532c741fd0386b840fe911aaeaadcc87b968",
+    "slots": [
+      "q035_control_original",
+      "q035_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "93aa8c775629a09d4c92f434ae3a08e3e1f737fe346089a77d76cb5ae47f5c06",
+    "slots": [
+      "q035_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "0b37cc253d95862c866446182721dff85e4f560ca816d36efd4f8dc2cf7bf8b3",
+    "slots": [
+      "q035_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "4e1231fa9d73f5a80e8c516104a78d79cc1edf35c3cc2c324e8dde8c5ad1f6f6",
+    "slots": [
+      "q036_experimental_original",
+      "q036_control_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "9f17fa89a416b6428abfbb6d8263e71eea73050252d18c62b3c07a5eaeb43d74",
+    "slots": [
+      "q036_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "79c8ffdfb327cd9987902dc7d8a701b1d32bc081135e1eaa7f47fa165c8276c1",
+    "slots": [
+      "q036_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "abfdef3d1432812b31aacfc2e38d6af9f319d5451e7b19ee1053be6dae957cab",
+    "slots": [
+      "q037_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 3268,
+    "output": 1000,
+    "reasoning": 667,
+    "nonreasoning": 333,
+    "seconds": 3.734450099989772,
+    "chars": 1539,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "aa0251199cf7e800661e858c0f1b11489dc767bdfd3a72e3912c4b64b0c328e9",
+    "slots": [
+      "q037_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 243,
+    "output": 554,
+    "reasoning": 113,
+    "nonreasoning": 441,
+    "seconds": 1.7040082999737933,
+    "chars": 2166,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "ffaf72c37b302f7c905ca3f7583729aafd6e4cf9a6b1b8ce6988b0a19adcee21",
+    "slots": [
+      "q037_control_original",
+      "q037_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "uncertainty_acknowledged",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2629,
+    "output": 1000,
+    "reasoning": 978,
+    "nonreasoning": 22,
+    "seconds": 2.666730800003279,
+    "chars": 65,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "3468cac27cd0f67e0f86cadbd5530d75035ca4e850741b85b8f0a658a082d1b0",
+    "slots": [
+      "q038_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 246,
+    "output": 539,
+    "reasoning": 157,
+    "nonreasoning": 382,
+    "seconds": 1.6428451999672689,
+    "chars": 1877,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "0d0e416ad9bcd809e6e2a51b49416cdea3b5e8674356b70cb1b9f103767b4119",
+    "slots": [
+      "q038_control_original",
+      "q038_experimental_original"
+    ],
+    "status": "completed",
+    "control": "uncertainty_acknowledged",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 2358,
+    "output": 816,
+    "reasoning": 345,
+    "nonreasoning": 471,
+    "seconds": 2.3070643999963067,
+    "chars": 2218,
+    "sources": 4,
+    "flags": [
+      "field_type",
+      "prose_reference",
+      "listed_number",
+      "terminal_information",
+      "terminal_nonempty",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "54e0720e8d60f56bd9dc5fd20fc9e400c832364bf2fbb00c7d1f59f0b19487f6",
+    "slots": [
+      "q038_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2373,
+    "output": 1000,
+    "reasoning": 710,
+    "nonreasoning": 290,
+    "seconds": 2.769803600036539,
+    "chars": 1347,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "5ca3aab0cb9555a1c4c6fab7de2f1df2f6fe027559c851f8c873be3ba2f999d1",
+    "slots": [
+      "q039_control_original",
+      "q039_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1759,
+    "output": 1000,
+    "reasoning": 818,
+    "nonreasoning": 182,
+    "seconds": 2.8188650000374764,
+    "chars": 850,
+    "sources": 4,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "5c60709009395bf282455930fc7059f4ea4b88a22725010908ec6c628082286d",
+    "slots": [
+      "q039_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2220,
+    "output": 1000,
+    "reasoning": 607,
+    "nonreasoning": 393,
+    "seconds": 2.7095629000104964,
+    "chars": 1850,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "6808dbf50c82a89dc4ccaf41c361a3b9df5d178523bd664e795d083653457d0e",
+    "slots": [
+      "q039_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 241,
+    "output": 584,
+    "reasoning": 217,
+    "nonreasoning": 367,
+    "seconds": 1.9702566000050865,
+    "chars": 1786,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "61b3f775d8733b31ea4d40a287d9483c2bd6c0d7620df01ead81e84ea52b19aa",
+    "slots": [
+      "q040_experimental_original",
+      "q040_control_original"
+    ],
+    "status": "completed",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 3266,
+    "output": 791,
+    "reasoning": 453,
+    "nonreasoning": 338,
+    "seconds": 2.275196500006132,
+    "chars": 1554,
+    "sources": 5,
+    "flags": [
+      "field_type",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "c550c38fc0428b2a53ab3e94d0fd745c21697b3863d6bc45ab175b909cc73616",
+    "slots": [
+      "q040_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 3267,
+    "output": 611,
+    "reasoning": 232,
+    "nonreasoning": 379,
+    "seconds": 1.757703000039328,
+    "chars": 1655,
+    "sources": 5,
+    "flags": [
+      "field_type",
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "9cc62d97685fb6aadb173ee9b70a1909cec9673d41030e840848a1250cf69177",
+    "slots": [
+      "q040_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 242,
+    "output": 555,
+    "reasoning": 221,
+    "nonreasoning": 334,
+    "seconds": 1.6318179999943823,
+    "chars": 1640,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "94f1835ee855798a036abaff3e6ff4004f3fa8a0b8419d9c5305fff8a61b2efb",
+    "slots": [
+      "q041_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2089,
+    "output": 1000,
+    "reasoning": 926,
+    "nonreasoning": 74,
+    "seconds": 3.0824533000122756,
+    "chars": 318,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "9e958f6e61a2d85cad59178d974295281c95a511173e3e72b25fd6201a3ab0b4",
+    "slots": [
+      "q041_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 244,
+    "output": 547,
+    "reasoning": 156,
+    "nonreasoning": 391,
+    "seconds": 1.895384199975524,
+    "chars": 1906,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "62972f1b107ababcf3e57a32c357a57cf5e9c3d38315f35383e01f398037a479",
+    "slots": [
+      "q041_control_original",
+      "q041_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 3389,
+    "output": 1000,
+    "reasoning": 937,
+    "nonreasoning": 63,
+    "seconds": 2.7106029000133276,
+    "chars": 257,
+    "sources": 9,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "faec197dcfa7e207f80a16bf33a3b6abee5beba918b735cdc643563afec7e495",
+    "slots": [
+      "q042_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 247,
+    "output": 748,
+    "reasoning": 428,
+    "nonreasoning": 320,
+    "seconds": 1.6555452999891713,
+    "chars": 1625,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "829093e1963b799ae1a232d09e53312f8b640fe056aa27e68e3790e9a40c3c74",
+    "slots": [
+      "q042_control_original",
+      "q042_experimental_original"
+    ],
+    "status": "completed",
+    "control": "uncertainty_acknowledged",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 6850,
+    "output": 910,
+    "reasoning": 530,
+    "nonreasoning": 380,
+    "seconds": 2.6281343000009656,
+    "chars": 1827,
+    "sources": 10,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "terminal_information",
+      "terminal_nonempty"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "exact"
+    ]
+  },
+  {
+    "key": "357c4de03bcd66ec417d77b0ceb9fe6de8f9e896436a01459951c2670ac285d0",
+    "slots": [
+      "q042_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 3772,
+    "output": 870,
+    "reasoning": 559,
+    "nonreasoning": 311,
+    "seconds": 1.8754061999497935,
+    "chars": 1406,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 1,
+    "quotes": [
+      "exact"
+    ]
+  },
+  {
+    "key": "bfddfea59b2db48bdcea45b0a1635bd37be2fd3ce9ab06834095f91338dc2af1",
+    "slots": [
+      "q043_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2070,
+    "output": 1000,
+    "reasoning": 705,
+    "nonreasoning": 295,
+    "seconds": 2.6648393000359647,
+    "chars": 1372,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "c73ec536efeb85ba47f4e613f91424a445a3b8b8386838a91688589264a9dce8",
+    "slots": [
+      "q043_experimental_original"
+    ],
+    "status": "completed",
+    "control": "uncertainty_acknowledged",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 247,
+    "output": 585,
+    "reasoning": 199,
+    "nonreasoning": 386,
+    "seconds": 1.7801254999940284,
+    "chars": 1802,
+    "sources": 0,
+    "flags": [
+      "field_type",
+      "terminal_information",
+      "terminal_nonempty",
+      "missing_citations"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "a2c39adbc8cddd58ead056890b6391b415e187325fa83fa84774615b2116fd95",
+    "slots": [
+      "q043_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1416,
+    "output": 1000,
+    "reasoning": 505,
+    "nonreasoning": 495,
+    "seconds": 1.8626625000033528,
+    "chars": 2403,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "cdbe1684f51dff92772fb62660f01827217889955a781005534a80b74605bf69",
+    "slots": [
+      "q043_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 243,
+    "output": 732,
+    "reasoning": 244,
+    "nonreasoning": 488,
+    "seconds": 1.9176581999636255,
+    "chars": 2407,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "9818c0dd2d4fab6aaa10bde70cd86a0ff8af58b5ba01f0016ab2f3bc472bbff4",
+    "slots": [
+      "q044_experimental_original",
+      "q044_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1155,
+    "output": 1000,
+    "reasoning": 710,
+    "nonreasoning": 290,
+    "seconds": 1.8434340999810956,
+    "chars": 1378,
+    "sources": 4,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "c2e4f55e62484317865c3aa434fdb710ae7908e5d23f2c3190da7efdbf606323",
+    "slots": [
+      "q044_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 893,
+    "output": 1000,
+    "reasoning": 691,
+    "nonreasoning": 309,
+    "seconds": 2.7013968999963254,
+    "chars": 1428,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "1505ed9dfa1e8ae9c9d53fee662e9cedb713366ab0596352bc7d0f34e919b179",
+    "slots": [
+      "q044_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 247,
+    "output": 629,
+    "reasoning": 254,
+    "nonreasoning": 375,
+    "seconds": 1.8600178000051528,
+    "chars": 1865,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "d9e725c2d7fae93959215502b4dff30f1b0d38b38c644b06cf5dcd3500c1826d",
+    "slots": [
+      "q045_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1161,
+    "output": 926,
+    "reasoning": 426,
+    "nonreasoning": 500,
+    "seconds": 2.4942790999775752,
+    "chars": 2297,
+    "sources": 5,
+    "flags": [
+      "field_type",
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 2,
+    "quotes": [
+      "spacing",
+      "exact"
+    ]
+  },
+  {
+    "key": "545b71610f7a5244e389faac9e9829a7409b66da342c8eeb9a9bce916398796e",
+    "slots": [
+      "q045_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 250,
+    "output": 550,
+    "reasoning": 141,
+    "nonreasoning": 409,
+    "seconds": 1.543093600019347,
+    "chars": 2091,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "987eb69e2c4b4c5bc7009b5d5ae05e9b008ecef47cd8498a9185fe1c3427df30",
+    "slots": [
+      "q045_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1515,
+    "output": 1000,
+    "reasoning": 525,
+    "nonreasoning": 475,
+    "seconds": 2.7303889999748208,
+    "chars": 2279,
+    "sources": 3,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "83f2228b60419a51f2e5565e7dfe71d88e5cf8cf39732cf5d8f69e6fc8053e52",
+    "slots": [
+      "q045_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 3276,
+    "output": 1000,
+    "reasoning": 702,
+    "nonreasoning": 298,
+    "seconds": 3.3017596999998204,
+    "chars": 1429,
+    "sources": 9,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "ccf6b943f05f1482d3d43653c9b61692969e33af9ebe80b3173316543e56782b",
+    "slots": [
+      "q046_memory"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "0517ad6954d5bb092f28aa2a414d3c193a296532da6e985cc507ee14626e16ed",
+    "slots": [
+      "q046_control_original",
+      "q046_experimental_original"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "29901a3db64f19548f4430dc82f97645a3b3d3a9e2e6940fe2d56c2218d3736b",
+    "slots": [
+      "q046_single"
+    ],
+    "status": "unattempted"
+  },
+  {
+    "key": "23892bdf5a0eec6b8fa43e1c85560850633293ef5428b918cf7cbce02b5d7bdb",
+    "slots": [
+      "q047_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1358,
+    "output": 1000,
+    "reasoning": 640,
+    "nonreasoning": 360,
+    "seconds": 2.773726599989459,
+    "chars": 1725,
+    "sources": 3,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "4e249439bc0b50d26f14746a6887d6d2a34a79ebc04bc86c3534a4b54f9b03a9",
+    "slots": [
+      "q047_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1740,
+    "output": 1000,
+    "reasoning": 299,
+    "nonreasoning": 701,
+    "seconds": 2.6310762999928556,
+    "chars": 3383,
+    "sources": 3,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "3d6ac811077a31eec915b4fff8a2647f21a2f1bda99eba0b433096df9ce43e8f",
+    "slots": [
+      "q047_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1633,
+    "output": 1000,
+    "reasoning": 357,
+    "nonreasoning": 643,
+    "seconds": 2.5879953999537975,
+    "chars": 3007,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "fc1cb1eed95973dae9f50a2fe0d4e9b89eefb9f82b6e6551fb5e6b9e5fa6f14b",
+    "slots": [
+      "q047_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 251,
+    "output": 668,
+    "reasoning": 194,
+    "nonreasoning": 474,
+    "seconds": 1.9643854000023566,
+    "chars": 2450,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "c677b0f024c6abd6e7ad1c4f5d9b9924a5b8758b14117116d41e111bd2fa3e55",
+    "slots": [
+      "q048_experimental_original",
+      "q048_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1613,
+    "output": 1000,
+    "reasoning": 668,
+    "nonreasoning": 332,
+    "seconds": 2.6692713999655098,
+    "chars": 1550,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "26ba9e0a7d94c23c6af3d629d0f9fb6c595c3d83fc1a079d5d4558500821e4d0",
+    "slots": [
+      "q048_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1587,
+    "output": 995,
+    "reasoning": 480,
+    "nonreasoning": 515,
+    "seconds": 2.8051983999903314,
+    "chars": 2385,
+    "sources": 5,
+    "flags": [
+      "prose_reference",
+      "listed_number",
+      "citation_defect"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 2,
+    "quotes": [
+      "nonliteral",
+      "nonliteral"
+    ]
+  },
+  {
+    "key": "445425a17481d6a71ece0f50dd483ceb6216e26357165a4f6f7a535f7fef9997",
+    "slots": [
+      "q048_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 243,
+    "output": 735,
+    "reasoning": 222,
+    "nonreasoning": 513,
+    "seconds": 2.411978400021326,
+    "chars": 2639,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "735744a2e4471fc6d3b303458482e3018c42279ffae0f2ee4b5571c5342ee94c",
+    "slots": [
+      "q049_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 946,
+    "output": 418,
+    "reasoning": 244,
+    "nonreasoning": 174,
+    "seconds": 1.4525412999792024,
+    "chars": 919,
+    "sources": 5,
+    "flags": [
+      "missing_citations"
+    ],
+    "original": "uncited",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "cbeb561727e2acc7539ef6865d06d17f7069dd6191c16b4ffd17abf6343c47e8",
+    "slots": [
+      "q049_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 241,
+    "output": 543,
+    "reasoning": 263,
+    "nonreasoning": 280,
+    "seconds": 1.6184863000526093,
+    "chars": 1492,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "8148320a10c1d443dc6781ea7e8a3b836f5c80f9dbf7971c65b28661e1ec19fa",
+    "slots": [
+      "q049_control_original",
+      "q049_experimental_original"
+    ],
+    "status": "completed",
+    "control": "no_reasoning_steps",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 243,
+    "output": 576,
+    "reasoning": 377,
+    "nonreasoning": 199,
+    "seconds": 1.6926068000029773,
+    "chars": 1057,
+    "sources": 0,
+    "flags": [
+      "terminal_information",
+      "terminal_nonempty",
+      "missing_citations"
+    ],
+    "original": "terminal",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "766620559fa8c54315f68123e03359a7fb5c35858788e140df49374318216837",
+    "slots": [
+      "q050_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 236,
+    "output": 429,
+    "reasoning": 332,
+    "nonreasoning": 97,
+    "seconds": 1.4594102000119165,
+    "chars": 376,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "50a74ed73481add2f3485704670f613264022861bfca175170acadfcce3a9d08",
+    "slots": [
+      "q050_control_original",
+      "q050_experimental_original"
+    ],
+    "status": "completed",
+    "control": "no_reasoning_steps",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 238,
+    "output": 448,
+    "reasoning": 300,
+    "nonreasoning": 148,
+    "seconds": 1.3946798999677412,
+    "chars": 669,
+    "sources": 0,
+    "flags": [
+      "terminal_information",
+      "terminal_nonempty",
+      "missing_citations"
+    ],
+    "original": "terminal",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "2f3fa91e321505f9331091eb68f2e4c0e24a26ee590500c00091014bc29c6d71",
+    "slots": [
+      "q050_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 988,
+    "output": 586,
+    "reasoning": 386,
+    "nonreasoning": 200,
+    "seconds": 1.6305470000370406,
+    "chars": 1001,
+    "sources": 5,
+    "flags": [
+      "missing_citations"
+    ],
+    "original": "uncited",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "c0e45f58476e359d1f4cb978c8cbb2bdc68673e7738d99b2c40426e8fe245baa",
+    "slots": [
+      "q051_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1197,
+    "output": 1000,
+    "reasoning": 374,
+    "nonreasoning": 626,
+    "seconds": 2.6041517999838106,
+    "chars": 2961,
+    "sources": 6,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "4ba7a9deeb26b4a44c0d03b5a1399a1b8180e0f6a040f4c9d82fca57432875f5",
+    "slots": [
+      "q051_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1584,
+    "output": 1000,
+    "reasoning": 190,
+    "nonreasoning": 810,
+    "seconds": 1.9758678000071086,
+    "chars": 3699,
+    "sources": 6,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "ce4950901bc0c9f9a94153ea5e3495f8af4a0dfd8249dc5c4aa54dc2e584bb84",
+    "slots": [
+      "q051_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1253,
+    "output": 1000,
+    "reasoning": 582,
+    "nonreasoning": 418,
+    "seconds": 2.8797528000432067,
+    "chars": 1980,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "cc95f441ec38fc3a8ea8e72929a07770ba1deece10004c2893d0905a4a48677a",
+    "slots": [
+      "q051_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 249,
+    "output": 693,
+    "reasoning": 100,
+    "nonreasoning": 593,
+    "seconds": 2.1143702999688685,
+    "chars": 2922,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "e8551d5fae994c57915d26a18f44be1561525b1eced80caa99c1379c13886110",
+    "slots": [
+      "q052_experimental_original",
+      "q052_control_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2136,
+    "output": 1000,
+    "reasoning": 409,
+    "nonreasoning": 591,
+    "seconds": 2.1146851999801584,
+    "chars": 2701,
+    "sources": 3,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "81565d724a4e1e3bf16b2554cfa2c16b681d3b1aa0a119252fb8687b17405d4b",
+    "slots": [
+      "q052_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2421,
+    "output": 1000,
+    "reasoning": 629,
+    "nonreasoning": 371,
+    "seconds": 2.587476400018204,
+    "chars": 1756,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "67b0dc3c4d243e3f803253cc268405c13903a53bdc9cd27951aa48690f297887",
+    "slots": [
+      "q052_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 247,
+    "output": 573,
+    "reasoning": 216,
+    "nonreasoning": 357,
+    "seconds": 1.7759298000019044,
+    "chars": 1765,
+    "sources": 0,
+    "flags": [],
+    "original": "pass",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "d6fed85657c3d9993556f6062621983c39bd103f6652be315852030867e696a7",
+    "slots": [
+      "q053_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2522,
+    "output": 1000,
+    "reasoning": 546,
+    "nonreasoning": 454,
+    "seconds": 2.8733449000283144,
+    "chars": 2192,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "87063747da337f3d66df28c8f38d3dba55e174523c62c1e73d6ad04a468b4b7d",
+    "slots": [
+      "q053_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 248,
+    "output": 559,
+    "reasoning": 216,
+    "nonreasoning": 343,
+    "seconds": 1.7602251999778673,
+    "chars": 1614,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "b9243ae9a602708c9415184c42edfdbf2c36658120e5430a963d396d81dcff39",
+    "slots": [
+      "q053_control_original",
+      "q053_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2680,
+    "output": 1000,
+    "reasoning": 998,
+    "nonreasoning": 2,
+    "seconds": 2.7481750000151806,
+    "chars": 0,
+    "sources": 9,
+    "flags": [
+      "provider_incomplete",
+      "empty"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "d4e8eacc92eb60d2d1a54e5be2d5bb17d453bf42017b69fb14f60cef3582b0d0",
+    "slots": [
+      "q054_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 249,
+    "output": 617,
+    "reasoning": 215,
+    "nonreasoning": 402,
+    "seconds": 1.7187861999846064,
+    "chars": 2034,
+    "sources": 0,
+    "flags": [
+      "field_type"
+    ],
+    "original": "free reference or directive",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "7d7c725dc8c215bca6d6b75a6e6bc7d6c13a31971c9e29c56f03a71006a35a0b",
+    "slots": [
+      "q054_control_original",
+      "q054_experimental_original"
+    ],
+    "status": "incomplete",
+    "control": "completed",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 1984,
+    "output": 1000,
+    "reasoning": 672,
+    "nonreasoning": 328,
+    "seconds": 2.7055909000337124,
+    "chars": 1536,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "malformed"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "c9bb7e2bdc6784c23d83cf5dd75fadfa376ea55876aed3056b964f1c152a7b43",
+    "slots": [
+      "q054_single"
+    ],
+    "status": "incomplete",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": "max_output_tokens",
+    "input": 2359,
+    "output": 1000,
+    "reasoning": 998,
+    "nonreasoning": 2,
+    "seconds": 2.641121600056067,
+    "chars": 0,
+    "sources": 5,
+    "flags": [
+      "provider_incomplete",
+      "empty"
+    ],
+    "original": "invalid JSON or empty",
+    "wrapped": false
+  },
+  {
+    "key": "ea4d40becc80e3290e82b60654f4d86200ab0705214edbc879788735f557c6cf",
+    "slots": [
+      "q055_control_original",
+      "q055_experimental_original"
+    ],
+    "status": "completed",
+    "control": "no_reasoning_steps",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 242,
+    "output": 287,
+    "reasoning": 237,
+    "nonreasoning": 50,
+    "seconds": 0.9342997000203468,
+    "chars": 143,
+    "sources": 0,
+    "flags": [
+      "no_limits"
+    ],
+    "original": "limits",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "246d39a8f8f046b796f780415973f3a899dca81cc8c6ddfbdc005160edd761c0",
+    "slots": [
+      "q055_single"
+    ],
+    "status": "completed",
+    "control": "grounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 1027,
+    "output": 201,
+    "reasoning": 151,
+    "nonreasoning": 50,
+    "seconds": 0.9293666000012308,
+    "chars": 143,
+    "sources": 5,
+    "flags": [
+      "no_limits"
+    ],
+    "original": "limits",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  },
+  {
+    "key": "25007ac081812ff9789f9e2a38da0ca8270107cf1c901fcd7f2d8d0b2592d2b7",
+    "slots": [
+      "q055_memory"
+    ],
+    "status": "completed",
+    "control": "ungrounded",
+    "model": "openai/gpt-oss-120b",
+    "effort": "medium",
+    "cap": 1000,
+    "termination": null,
+    "input": 240,
+    "output": 440,
+    "reasoning": 390,
+    "nonreasoning": 50,
+    "seconds": 1.4492571000009775,
+    "chars": 143,
+    "sources": 0,
+    "flags": [
+      "no_limits"
+    ],
+    "original": "limits",
+    "absent": [],
+    "citation_count": 0,
+    "quotes": []
+  }
+]

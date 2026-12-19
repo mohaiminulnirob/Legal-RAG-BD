@@ -1,0 +1,68 @@
+{
+  "key": "166e5d07d9779aae5a4cda889b54a913cd2e42963f344f7dde0589f6ff0584ce",
+  "raw": {
+    "id": "chatcmpl-e6125c7b-9a3c-46a3-a8cc-7374e7409f05",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"outcome\": \"uncertainty\",\n  \"information\": [],\n  \"explanation\": [],\n  \"conditions\": [],\n  \"missing_facts\": [],\n  \"limitation\": \"unverified\"\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need to output legal_answer_v1 with outcome maybe uncertainty? control \"ungrounded\" means unverified? So limitation unverified, empty spans, no info. Provide missing_facts maybe? But ungrounded means no data. So outcome \"uncertainty\"? Probably outcome \"uncertainty\". Provide empty arrays."
+        }
+      }
+    ],
+    "created": 1797647222,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_998410db10",
+    "usage": {
+      "completion_tokens": 125,
+      "prompt_tokens": 558,
+      "total_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.059148104,
+      "prompt_time": 0.016316248,
+      "completion_time": 0.260070725,
+      "total_time": 0.276386973
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma61zhh7e049pt1b1v43sas7",
+      "seed": 1857692693
+    }
+  },
+  "seconds": 0.5200158000225201,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "20",
+    "x-ratelimit-remaining-tokens": "7050",
+    "x-ratelimit-reset-requests": "19h12m0s",
+    "x-ratelimit-reset-tokens": "7.125s"
+  },
+  "usd": 0
+}

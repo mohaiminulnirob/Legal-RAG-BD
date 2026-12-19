@@ -1,0 +1,212 @@
+{
+  "benchmark_sha256": "c33ae9162f58ad9aa7c176dc49d902751e06ae5a0420d9ff19b26c0a3745825f",
+  "call_count": 74,
+  "categories": {
+    "ambiguous_scenario": {
+      "external_facts": 2,
+      "neither": 1
+    },
+    "case_application": {
+      "both_correct": 1
+    },
+    "competing_provisions": {
+      "neither": 1
+    },
+    "direct_legal_lookup": {
+      "both_correct": 15,
+      "conditioned_only": 1,
+      "raw_only": 5
+    },
+    "evidence_grounded_retrieval": {
+      "raw_only": 9
+    },
+    "evidence_question": {
+      "raw_only": 1
+    },
+    "insufficient_evidence": {
+      "external_facts": 2
+    },
+    "missing_facts": {
+      "external_facts": 2
+    },
+    "multi_step_case": {
+      "conditioned_only": 2,
+      "neither": 1,
+      "raw_only": 2
+    },
+    "multi_step_procedural": {
+      "raw_only": 1
+    },
+    "out_of_scope": {
+      "both_correct": 3
+    },
+    "procedural_question": {
+      "both_correct": 4,
+      "raw_only": 2
+    }
+  },
+  "findings": {
+    "agreement": 23,
+    "annotated factual uncertainty, supported plan": 2,
+    "external facts unavailable": 6,
+    "gold hit, uncertain assessment": 1,
+    "supported plan, conditioned step miss": 20,
+    "uncertain assessment, conditioned step miss": 3
+  },
+  "groups": {
+    "both_correct": 23,
+    "conditioned_only": 3,
+    "external_facts": 6,
+    "neither": 3,
+    "raw_only": 20
+  },
+  "legal_review": "pending",
+  "matched_means": {
+    "final_recall": 0.6837606837606838,
+    "initial_recall": 0.6581196581196581
+  },
+  "matrices": {
+    "comparable": {
+      "answer": {
+        "answer": 20,
+        "uncertainty": 1
+      },
+      "out_of_scope": {
+        "out_of_scope": 3
+      },
+      "uncertainty": {
+        "answer": 22,
+        "uncertainty": 3
+      }
+    },
+    "conditioned": {
+      "answer": {
+        "answer": 20,
+        "uncertainty": 1
+      },
+      "clarify": {
+        "answer": 6
+      },
+      "out_of_scope": {
+        "out_of_scope": 3
+      },
+      "uncertainty": {
+        "answer": 22,
+        "uncertainty": 3
+      }
+    },
+    "raw": {
+      "answer": {
+        "answer": 40,
+        "uncertainty": 4
+      },
+      "clarify": {
+        "answer": 6
+      },
+      "out_of_scope": {
+        "out_of_scope": 3
+      },
+      "uncertainty": {
+        "answer": 2
+      }
+    }
+  },
+  "paired_hits": {
+    "0/0": 6,
+    "0/1": 4,
+    "1/0": 1,
+    "1/1": 41
+  },
+  "planned_steps": 60,
+  "steps": {
+    "matched/absent": 10,
+    "matched/other_call": 1,
+    "matched/own_final": 28,
+    "occurrence_shortfall/other_call": 2,
+    "type_absent/absent": 4,
+    "type_absent/other_call": 17
+  },
+  "verified_phase16_metrics": {
+    "adaptive_outcome_accuracy": 0.4727272727272727,
+    "adaptive_outcome_accuracy_information_comparable": 0.5306122448979592,
+    "adaptive_outcome_accuracy_vs_annotations": 0.7818181818181819,
+    "adaptive_outcome_confusion": {
+      "answer": {
+        "answer": 20,
+        "uncertainty": 1
+      },
+      "clarify": {
+        "answer": 6
+      },
+      "out_of_scope": {
+        "out_of_scope": 3
+      },
+      "uncertainty": {
+        "answer": 22,
+        "uncertainty": 3
+      }
+    },
+    "adaptive_outcome_confusion_vs_annotations": {
+      "answer": {
+        "answer": 40,
+        "uncertainty": 4
+      },
+      "clarify": {
+        "answer": 6
+      },
+      "out_of_scope": {
+        "out_of_scope": 3
+      },
+      "uncertainty": {
+        "answer": 2
+      }
+    },
+    "adaptive_retrieval_cost": {
+      "mean_calls_per_query": 1.3454545454545455,
+      "mean_unique_records_per_query": 6.127272727272727,
+      "total_calls": 74,
+      "total_records_returned": 465,
+      "total_unique_records_returned": 337
+    },
+    "clarification_gold_facts_not_supplied_cases": 6,
+    "final_evidence_coverage": {
+      "evidence_evaluable_count": 52,
+      "hit_rate": 0.8653846153846154,
+      "mean_precision": 0.1658653846153846,
+      "mean_recall": 0.8012820512820512
+    },
+    "initial_retrieval": {
+      "phase14_adaptive": {
+        "evidence_evaluable_count": 52,
+        "hit_rate@5": 0.8653846153846154,
+        "mean_precision@5": 0.18076923076923077,
+        "mean_recall@5": 0.7852564102564104
+      },
+      "phase8_baseline": {
+        "evidence_evaluable_count": 52,
+        "hit_rate@5": 0.8076923076923077,
+        "mean_precision@5": 0.17692307692307693,
+        "mean_recall@5": 0.7596153846153846
+      }
+    },
+    "per_step_final_coverage": {
+      "evidence_evaluable_count": 62,
+      "hit_rate": 0.45161290322580644,
+      "mean_precision": 0.08655913978494624,
+      "mean_recall": 0.43010752688172044
+    },
+    "per_step_initial_retrieval": {
+      "evidence_evaluable_count": 62,
+      "hit_rate@5": 0.43548387096774194,
+      "mean_precision@5": 0.0903225806451613,
+      "mean_recall@5": 0.41397849462365593
+    },
+    "phase8_retrieval_cost": {
+      "mean_calls_per_query": 1.0,
+      "mean_unique_records_per_query": 5.0,
+      "total_calls": 55,
+      "total_records_returned": 275,
+      "total_unique_records_returned": 275
+    }
+  }
+}

@@ -3,11 +3,29 @@
 This is the living implementation record for the Bangladesh Legal RAG project.
 Update it whenever code, dependencies, data artifacts, tests, or project structure change.
 
-Last updated: 2026-10-11
+Last updated: 2026-12-19
 
 ## Current phase
 
-**Phase 16 - Corrected comparison complete; Phase 15 pilot frozen, independent legal-domain review pending**
+**Final pre-manuscript handover complete.** The [handover index](reports/final_handover/RESEARCH_JOURNEY.md) connects the full experiment register, methodology, diagrams and independent review procedures. Use the [archive-aware checksum instructions](reports/final_handover/REPRODUCIBILITY.md) for the historical documents. No further architecture or generation work is active.
+
+**Phase 19C.2 closed at the pre-manuscript checkpoint.** The [final experiment](reports/phase19c2/REPORT.md) exhausted Free requests after 15 attempts. Seven hosted abstentions and five local responses passed across 24 scheduled assignments. Eight HTTP 400s affected 11 assignments and q050 conventional was unattempted. No valid substantive answers. The acceptance requirements cannot be met. No full run, retuning or integration.
+
+The [new verifier](reports/phase19c2/verify.py) covers the frozen protocol, prior archives, two blank 22-item review packets and results. All 220 existing tests passed with the original empty-cache fixture plus 11 new tests. See [reproduction notes](reports/phase19c2/REPRODUCE.md) for the populated-cache failure. Independent legal assessment, corpus verification and authorized sealed confirmation remain outstanding. No Phase 21.
+
+## Previous checkpoint
+
+**Phase 19C.1 hosted pilot completed. The frozen gate failed. This generation version is closed and the full study was not run.**
+
+The [hosted report](reports/hosted19c/REPORT.md) records 13 free requests, 16 completed outputs, 16 schema passes and three strict passes. No retuning, changes to the default system or production integration occurred. The [current verifier](reports/hosted19c/verify_hosted.py) covers the archived document versions and pilot packets.
+
+See the [research report](FINAL_RESEARCH_REPORT.md), [readiness assessment](MANUSCRIPT_READINESS.md), [technical guide](reports/phase20e/GUIDE.md) and [tables](reports/phase20e/INDEX.md). The research candidate uses repeated-objective planning with native controls. On 55 development questions it gained six exact step hits across four questions. Raw action agreement dropped from 43 to 42 while common fixed agreement rose from 26 to 27. Hosted technical checks do not supply legal quality scores.
+
+The [Phase 18C report](reports/phase18c/REPORT.md) covers frozen reassessment and fresh execution with both planners. All four arms used native attribution. The [Phase 18B allocator](reports/phase18b/REPORT.md) remains isolated.
+
+The [Phase 17D verification report](reports/phase17d/REPORT.md) covers reviewer intake, agreement, release integrity, offline rescoring and planned research controls. No human responses or adjudicated mappings are available.
+
+The [Phase 17C comparison](reports/phase17c/REPORT.md) builds on the [failure analysis](reports/phase17b/REPORT.md) of 55 queries, 62 expected steps, 60 planned steps and 74 calls. Only scoring rules varied in Phase 17C.
 
 Phase 8 conventional baseline remains available as the comparison system.
 
@@ -46,8 +64,33 @@ Phase 8 conventional baseline remains available as the comparison system.
 | 2026-10-11 | Phase 15 adaptive reasoning benchmark construction | Added a 55-query pilot with reasoning steps/dependencies, corpus-linked provisions, sufficiency, clarification, uncertainty, support labels, provenance, and per-item review status. Added annotation guidelines, a dataset card, and a validating loader. Existing 36-query retrieval benchmark left unchanged. | Benchmark loader verifies schema, annotation consistency, and citation metadata against the v2 corpus; focused validation tests pass. Independent legal-domain review remains pending. |
 | 2026-10-11 | Phase 15 pilot freeze and Phase 16 evaluator | Validator errors now include query IDs and field paths; added a frozen validation report with category counts and SHA-256 hashes. Added a same-query Phase 8/14 evidence and deterministic-outcome comparison runner. | Ten benchmark/comparison unit tests pass. Initial 55-query comparison completed with local indexes and no answer-generation API. |
 | 2026-10-11 | Phase 16 evaluator audit and Phase 14 failure debugging | Split initial retrieval, per-step retrieval, final evidence coverage, retrieval cost, outcome labels, and failure-stage reporting. Fixed direct legal lookup planning, procedural/contract query classification, narrow provision sufficiency matches, and explicit missing-fact action priority. Clarification cases depending on external fact annotations are flagged as unobservable when those facts are not supplied. | Corrected 55-query comparison completed as version 1.1 on benchmark 1.0.1; focused regression/evaluator tests pass. Historical comparison remains unchanged. Independent legal review remains pending. |
+| 2026-12-18 | Phase 17A environment and baseline verification | Repaired the local Python environment and audited saved comparison metrics. | 105 pins match, pip check clean, 103 tests passed, 140 hashes unchanged. |
+| 2026-12-18 | Phase 17B failure analysis | Exported frozen traces, reconciled outcomes and documented attribution limits. | 103 original and eight analysis tests passed. All 140 protected hashes matched. |
+| 2026-12-18 | Phase 17C alignment sensitivity | Prepared a two-stage review package and compared frozen scoring rules. | 111 prior and eight new tests passed. All 140 protected hashes matched. |
+| 2026-12-18 | Phase 17D review infrastructure | Added two-stage intake, agreement, adjudication, versioned mapping and separate calibration tools. Documented metadata findings and experiment designs. | 119 prior and 13 new tests passed. All 140 protected files and 30 prior report artifacts matched. |
+| 2026-12-18 | Phase 18A repeated objectives | Ran 55 fresh control and 55 experimental executions offline. Preserved the default planner. | 132 prior and 11 new tests passed. All 140 protected hashes matched. Original scorer verified both exact results. |
+| 2026-12-18 | Phase 18B evidence attribution | Replayed two planners with native and selective assignment at fixed retrieval volume and attachment count. | 143 prior and 13 new tests passed. All 140 protected and 57 previous artifact hashes matched. |
+| 2026-12-18 | Phase 18C evidence sufficiency | Reconstructed 152 assessments and ran 220 fresh executions. Retain original checker. | 156 prior and 12 new tests passed. Verified 140 baseline and 72 earlier artifact hashes. |
+| 2026-12-19 | [Phase 18C.1](reports/phase18c1/REPORT.md) | Isolated general-rule pathway tested in 110 fresh executions. Excluded on fixed agreement. | [Checkpoint](reports/phase20d/checks/18c1.log) |
+| 2026-12-19 | [Phase 18D](reports/phase18d/REPORT.md) | Bounded retries saved candidates but lost pooled recall. Matched static searches completed. | [Checkpoint](reports/phase20d/checks/18d.log) |
+| 2026-12-19 | [Phase 18E](reports/phase18e/REPORT.md) | All six clarification cases detected with one extra. Scripted continuation only. | [Checkpoint](reports/phase20d/checks/18e.log) |
+| 2026-12-19 | [Phase 18F](reports/phase18f/REPORT.md) | Terminal dual-rank safeguard excluded after three fewer raw matches. | [Checkpoint](reports/phase20d/checks/18f.log) |
+| 2026-12-19 | [Phase 18G](reports/phase18g/REPORT.md) | Native repeated-objective candidate selected for research only. | [Checkpoint](reports/phase20d/checks/18g.log) |
+| 2026-12-19 | [Phase 18H](reports/phase18h/REPORT.md) | Ablations and equal-volume comparisons completed on development questions. | [Checkpoint](reports/phase20d/checks/18h.log) |
+| 2026-12-19 | [Phase 19A](reports/phase19a/REPORT.md) | Common format, reference checks and rubric implemented. | [Checkpoint](reports/phase20d/checks/19a.log) |
+| 2026-12-19 | [Phase 19B](reports/phase19b/REPORT.md) | Confirmed-free hosted generation and technical review. See the snapshot for exclusions. | [Checkpoint](reports/phase20d/checks/19b.log) |
+| 2026-12-19 | [Phase 20A](reports/phase20a/REPORT.md) | Candidate masking and release adapter ready. No independent submissions. | [Checkpoint](reports/phase20d/checks/20a.log) |
+| 2026-12-19 | [Phase 20B](reports/phase20b/REPORT.md) | Power sensitivity and independent custody checks ready. No held-out data obtained. | [Checkpoint](reports/phase20d/checks/20b.log) |
+| 2026-12-19 | [Phase 20C](reports/phase20c/REPORT.md) | Proposed protocol and freeze gate ready. Confirmation blocked. | [Checkpoint](reports/phase20d/checks/20c.log) |
+| 2026-12-19 | [Phase 20D](reports/phase20d/REPORT.md) | Paired estimates, dependence sensitivity and cumulative regression audit. | [Checkpoint](reports/phase20d/checks/20d.log) |
+| 2026-12-19 | [Phase 20E](reports/phase20e/REPORT.md) | Technical package and readiness record. Independent legal and confirmatory evidence pending. | [Checkpoint](reports/phase20d/checks/20e.log) |
+| 2026-12-19 | [Phase 19C](reports/phase19c/REPORT.md) | Audited all prior hosted responses and isolated a schema and citation repair. Hosted pilot blocked by free capacity. | 201 existing and 16 additional tests passed. |
+| 2026-12-19 | [Evaluation resume](reports/resume19c/REPORT.md) | Earlier quota preflight and independent review preparation. | 217 existing and three coordinator tests passed. |
+| 2026-12-19 | [Hosted 19C.1](reports/hosted19c/REPORT.md) | Strict validation failed on 13/16 assignments. All 220 full-study slots remain unattempted. | 220 tests passed and 16 outputs per blinded packet verified. |
 
 ## Current project artifacts
+
+The [Phase 17A report and proposed Phase 17B plan](reports/phase17a/REPORT.md) link to the audit, test log and pre-repair manifest.
 
 | Artifact | Purpose | Status |
 | --- | --- | --- |
@@ -124,6 +167,8 @@ The source act number cannot serve as a unique identifier because it may be reus
 
 ## Verification summary
 
+Phase 17A verified the existing packages with Python 3.13.5 and reproduced all saved comparison aggregates from frozen traces. Independent review and fresh retrieval replication remain outstanding.
+
 - 2026-09-20 retrieval ablation completed: 48 configurations on the unchanged 36 queries plus one excluded diagnostic. Added `src/evaluation/retrieval_ablation.py`, three passing tests, and a README command. Results, raw ranks and run manifest are in `data/benchmark/ablations/2026-09-20/`; see `REPORT.md` for all single-factor comparisons and limitations. Production defaults remain unchanged.
 - Ablation control reproduced Hybrid RRF Recall@5 0.833333, Recall@10 0.916667, MRR@10 0.672718. Pool 100 alone yielded 0.861111 / 0.972222 / 0.680556. Best grid MRR@10 was 0.692008 (pool 100, RRF 60, weights 0.8/1.2); highest Recall@5 was 0.888889. Treat this benchmark as development data after tuning; validate on independent queries before promoting a setting.
 
@@ -179,17 +224,18 @@ approximation, not semantic equivalence.
 | Returned records | 275 | 465 |
 
 Adaptive final evidence coverage over 52 evidence-evaluable queries is mean
-Recall 0.801282, mean Precision 0.165865, and Hit 0.865385. Its 62 matched
-reasoning steps have mean first-call Recall@5 0.413978 and final per-step
-coverage 0.430108. Adaptive retrieval returned 337 unique records overall
+Recall 0.801282, mean Precision 0.165865, and Hit 0.865385. Across 62 gold-bearing
+expected steps (39 matched and 23 unmatched scored as zero), mean first-call
+Recall@5 is 0.413978 and final step recall is 0.430108. Summing per-query
+unique record counts gives 337 for adaptive retrieval
 (6.127 unique records per query on average), compared with 275 for the baseline.
 These figures answer different questions and should not be collapsed into one
 comparison score.
 
 Raw outcome-label accuracy against annotations is 0.781818. Evidence-conditioned
 outcome accuracy is 0.472727 (0.530612 on the information-comparable subset).
-The latter changes expected `answer` to `uncertainty` when no annotated evidence
-was retrieved. Six clarification cases depend on externally annotated missing
+Conditioning changes `answer` to `uncertainty` if any gold-bearing expected
+step lacks a final hit on that step, including unmatched steps. Six clarification cases depend on externally annotated missing
 facts that were not supplied to the system; those cases are marked
 unobservable for evaluating the system's current fact-detection behavior. The
 failure report groups all queries by expected/predicted outcome, category, and
@@ -208,13 +254,51 @@ not legal-correctness claims.
 
 These results are from the initial 36-query benchmark. Hybrid RRF is the strongest configuration and is therefore the baseline RAG retriever. The reranker remains available for experiments but is not part of the default baseline. The benchmark should be expanded and independently reviewed before treating the figures as final thesis results.
 
+## Phase 17B technical findings
+
+Of 62 expected steps, 28 had an own-step hit, 20 had annotated evidence elsewhere and 14 had no hit on any call. Of the 23 unmatched steps, 19 had evidence elsewhere. Only 10 of the 14 absent cases had a matching system step. Mean final recall was 43.01% across expected steps and 68.38% on the selected 39 matched steps. Neither comparison establishes semantic equivalence.
+
+The [outcome analysis](reports/phase17b/OUTCOMES.md) reconciles 43/55 raw, 26/55 conditioned and 26/49 comparable decisions. Of 22 answers against conditioned uncertainty, 20 followed a target switch and two were originally uncertain. One conditioned answer ended uncertain, and six external clarification cases were analyzed separately. Eight matched misses were assessed supported. These are trace observations with incomplete gold labels possible and no independent assessment of answer quality.
+
+Run `python reports/phase17b/analyze.py` in the repaired environment to verify the frozen inputs and reproduce the [exports](reports/phase17b/export/summary.json) in memory.
+
+## Phase 17C provisional results
+
+The [comparison table](reports/phase17c/export/metrics.csv) preserves the exact control of 39/62 aligned steps, 43.01% mean final recall and 26/55 conditioned correct. Compatible type matching yielded 51/62, 59.68% and 35/55. A separate explicit wording proxy yielded 45/62, 52.69% and 32/55. Pooling yielded 48/62 hits, 75.00% recall and 40/55 conditioned correct without assigning steps. Predictions stayed fixed. These retrospective scores quantify evaluation sensitivity and cannot establish better legal reasoning. Independent semantic results remain unavailable.
+
+The [review protocol](reports/phase17c/REVIEW.md) separates objective matching from inspection of 274 sections. Two section labels differ between corpus snapshots. Both versions are included for expert review. Run `python reports/phase17c/evaluate.py` in the repaired environment to verify the protected inputs and all eight exports.
+
+## Phase 17D technical preparation
+
+The [review workflow](reports/phase17d/WORKFLOW.md) uses the original blank forms. All eight Phase 17C exports reproduced byte for byte. Original machine mapping replay retained 26/55 conditioned and 26/49 comparable decisions. No independent agreement or rescoring result exists. Real submission and release validation remain pending.
+
+The [metadata investigation](reports/phase17d/CORPUS.md) found that chunk 0342 contains section 300 Exceptions 1–5 and chunk 0343 corresponds to section 301. No corpus, index or annotation was changed. The [held-out protocol](reports/phase17d/HELD_OUT.md) and [experiment plan](reports/phase17d/EXPERIMENTS.md) are proposals only.
+
+## Phase 18A exploratory planner results
+
+The [isolated planner and run design](reports/phase18a/DESIGN.md) changed four plans. The [fresh results](reports/phase18a/fresh/summary.json) show 60 to 64 planned steps, 60 to 62 executed steps, 39 to 45 exact matches and 51 to 57 provisionally compatible matches. Exact final step recall rose from 43.01% to 52.69% and final query recall from 80.13% to 82.24%. Calls increased from 74 to 78. The total retrieval budget varied.
+
+Only q043 changed decision. Its first general-rule assessment path terminated uncertain before two later objectives could run. Exact conditioned agreement rose from 26/55 to 27/55 while raw agreement fell from 43/55 to 42/55. These are development diagnostics. Do not integrate the experimental planner on this evidence.
+
+## Phase 18B exploratory attribution results
+
+The [isolated allocator](reports/phase18b/attribute.py) recovered one additional Phase 14 step hit (q051) and none under Phase 18A. Exact step recall rose from 43.01% to 44.62% under Phase 14 and stayed at 52.69% under Phase 18A. Three other transfers per planner lacked target annotation overlap. Complete query coverage and decision agreement stayed unchanged on frozen paths. No live execution effects were measured.
+
+The [20-case reconciliation](reports/phase18b/results/prior20.csv) found no exact Phase 14 recipient for 19 earlier misses. Under Phase 18A, four already had hits and 16 lacked a recipient. Pooling future or unassigned evidence is diagnostic only. Keep native attribution and the q043 sufficiency limitation unchanged. Run `python reports/phase18b/replay.py` to verify the deterministic exports.
+
 ## Deferred work
 
-- Phase 17 ablation/error analysis remains deferred until independent legal-domain review of the Phase 15 annotations. Corrected Phase 16 findings are development diagnostics, not legal-correctness claims.
+- Independent review of the Phase 15 pilot, held-out evaluation and legal answer assessment remain outstanding. The 19C.1 full run is blocked by technical acceptance failure.
 
-## Next implementation task
+## Phase 18C exploratory sufficiency results
 
-Phase 17: after independent legal-domain review, analyze the corrected Phase 16 failure traces and run ablations for clarification, sufficiency assessment, adaptive retrieval, and uncertainty handling.
+The [experimental checker](reports/phase18c/checker.py) allowed Phase 18A q043 to progress through all three objectives. On fixed evidence, exact supported misses stayed at 8/11 and 6/9 for Phase 14 and 18A respectively. Withheld hits rose from 1/28 to 5/28 and 2/34 to 5/34. These comparisons use annotation overlap as a proxy. Factual sufficiency remains unassessed.
+
+Fresh execution used five additional calls per planner. Raw outcome agreement fell from 43/55 and 42/55 to 40/55 each. Exact conditioned agreement rose by one case each with recomputed targets but fell to 25/55 each with original targets held fixed. See the [paired changes](reports/phase18c/stage_b/changes.csv) and [verification log](reports/phase18c/verification.log).
+
+## Research handoff
+
+Keep 19B, 19C.1 and 19C.2 separate. Follow the [human validation guide](reports/final_handover/HUMAN_VALIDATION_GUIDE.md) for independent reviews and custody. Both full 19C schedules remain unattempted. No manuscript or Phase 21 work has begun.
 
 ## Update rule
 

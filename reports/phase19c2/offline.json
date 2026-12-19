@@ -1,0 +1,130 @@
+[
+  {
+    "id": "q001_single",
+    "original": "prose",
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": "prose",
+    "route": "generate"
+  },
+  {
+    "id": "q001_memory",
+    "original": "limitations",
+    "supplied": "unverified",
+    "derived": "uncertainty",
+    "after_limit_only": null,
+    "route": "generate"
+  },
+  {
+    "id": "q001_control_original",
+    "original": "prose",
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": "prose",
+    "route": "generate"
+  },
+  {
+    "id": "q001_experimental_original",
+    "original": "prose",
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": "prose",
+    "route": "generate"
+  },
+  {
+    "id": "q043_control_original",
+    "original": "too_many_points",
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": "too_many_points",
+    "route": "generate"
+  },
+  {
+    "id": "q043_experimental_original",
+    "original": null,
+    "supplied": "uncertainty",
+    "derived": "uncertainty",
+    "after_limit_only": null,
+    "route": "uncertainty"
+  },
+  {
+    "id": "q043_single",
+    "original": "terminal_claim",
+    "supplied": "uncertainty",
+    "derived": "uncertainty",
+    "after_limit_only": "terminal_claim",
+    "route": "generate"
+  },
+  {
+    "id": "q043_memory",
+    "original": "limitations",
+    "supplied": "unverified",
+    "derived": "uncertainty",
+    "after_limit_only": null,
+    "route": "generate"
+  },
+  {
+    "id": "q048_experimental_original",
+    "original": null,
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": null,
+    "route": "generate"
+  },
+  {
+    "id": "q048_single",
+    "original": "prose",
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": "prose",
+    "route": "generate"
+  },
+  {
+    "id": "q048_memory",
+    "original": "limitations",
+    "supplied": "unverified",
+    "derived": "uncertainty",
+    "after_limit_only": null,
+    "route": "generate"
+  },
+  {
+    "id": "q048_control_original",
+    "original": null,
+    "supplied": "information_only",
+    "derived": "information_only",
+    "after_limit_only": null,
+    "route": "generate"
+  },
+  {
+    "id": "q049_single",
+    "original": "limitations",
+    "supplied": "clarify",
+    "derived": "uncertainty",
+    "after_limit_only": "terminal_claim",
+    "route": "generate"
+  },
+  {
+    "id": "q049_memory",
+    "original": "limitations",
+    "supplied": "unverified",
+    "derived": "uncertainty",
+    "after_limit_only": null,
+    "route": "generate"
+  },
+  {
+    "id": "q049_control_original",
+    "original": "limitations",
+    "supplied": "clarify",
+    "derived": "out_of_scope",
+    "after_limit_only": "terminal_claim",
+    "route": "out_of_scope"
+  },
+  {
+    "id": "q049_experimental_original",
+    "original": "limitations",
+    "supplied": "clarify",
+    "derived": "out_of_scope",
+    "after_limit_only": "terminal_claim",
+    "route": "out_of_scope"
+  }
+]

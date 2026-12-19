@@ -1,0 +1,27 @@
+{
+  "purpose": "nonstudy quota verification",
+  "checked": "2026-12-19T07:28:57.422203+06:00",
+  "model": "openai/gpt-oss-120b",
+  "max_completion_tokens": 1,
+  "usd": 0,
+  "status": 200,
+  "usage": {
+    "completion_tokens": 1,
+    "prompt_tokens": 72,
+    "total_tokens": 73,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "queue_time": 0.307042246,
+    "prompt_time": 0.001327302,
+    "completion_time": 0.002817262,
+    "total_time": 0.004144564
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "25",
+    "x-ratelimit-remaining-tokens": "7927",
+    "x-ratelimit-reset-requests": "18h0m0s",
+    "x-ratelimit-reset-tokens": "547ms"
+  }
+}

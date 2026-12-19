@@ -1,0 +1,24 @@
+{
+  "error": "BadRequestError",
+  "status": 400,
+  "retry_after": null,
+  "details": {
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition2' does not validate with /properties/response/anyOf/0/properties/condition2/type: expected string, but got object",
+    "type": "invalid_request_error",
+    "code": "json_validate_failed",
+    "failed_generation": "{\n  \"response\": {\n    \"outcome\": \"answer\",\n    \"information\": {\n      \"text\": \"The business may recover monetary damages.\"\n    },\n    \"explanation\": {\n      \"text\": \"Damages are limited to amounts that compensate for the loss caused by the breach, such as expectation loss, reliance costs, or restitution of benefits conferred.\"\n    },\n    \"condition1\": {\n      \"text\": \"Only if the breach is proven and the loss is proven to be caused by the breach.\"\n    },\n    \"condition2\": {\n      \"text\": \"Only if the loss is not prohibited by any contractual limitation of liability or statutory cap.\"\n    },\n    \"cautions\": [\n      \"facts\",\n      \"exceptions\"\n    ]\n  }\n}"
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "6",
+    "x-ratelimit-remaining-tokens": "7330",
+    "x-ratelimit-reset-requests": "22h33m36s",
+    "x-ratelimit-reset-tokens": "5.025s"
+  },
+  "key": "1fc6a9d7e3b8755b5b8b2b30dabc75431d91b713c8f754eee570071bc65096f0",
+  "stage": "pilot",
+  "start": "2026-12-19T02:56:52.098533+00:00",
+  "seconds": 0.512687599984929,
+  "usd": 0
+}

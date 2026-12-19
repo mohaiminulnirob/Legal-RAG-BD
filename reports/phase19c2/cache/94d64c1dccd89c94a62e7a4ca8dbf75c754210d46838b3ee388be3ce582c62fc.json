@@ -1,0 +1,70 @@
+{
+  "raw": {
+    "id": "chatcmpl-a30151b1-6932-45fe-8da9-563e6f244c80",
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "{\n  \"response\": {\n    \"outcome\": \"uncertainty\",\n    \"cautions\": [\n      \"facts\",\n      \"scope\",\n      \"insufficient\"\n    ]\n  }\n}",
+          "refusal": null,
+          "role": "assistant",
+          "annotations": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": null,
+          "reasoning": "We need to output legal_answer_v2. Issue: minor contract under pressure -> need consent, capacity, consideration maybe. Spans about consideration (P1-P9) and minors not present. No specific minor capacity text given. Might be insufficient. So outcome uncertainty with cautions facts, scope, insufficient."
+        }
+      }
+    ],
+    "created": 1797648702,
+    "model": "openai/gpt-oss-120b",
+    "object": "chat.completion",
+    "metadata": null,
+    "moderation": null,
+    "service_tier": "on_demand",
+    "system_fingerprint": "fp_fa8e5365bb",
+    "usage": {
+      "completion_tokens": 118,
+      "prompt_tokens": 3978,
+      "total_tokens": 4096,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 63,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 256,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "queue_time": 0.162159961,
+      "prompt_time": 0.088159547,
+      "completion_time": 0.235881412,
+      "total_time": 0.324040959
+    },
+    "usage_breakdown": null,
+    "x_groq": {
+      "id": "req_01ma63cpgkehr8zxt3jmrhqv04",
+      "seed": 1197505287
+    }
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "11",
+    "x-ratelimit-remaining-tokens": "3951",
+    "x-ratelimit-reset-requests": "21h21m36s",
+    "x-ratelimit-reset-tokens": "30.367s"
+  },
+  "key": "94d64c1dccd89c94a62e7a4ca8dbf75c754210d46838b3ee388be3ce582c62fc",
+  "stage": "pilot",
+  "start": "2026-12-19T02:51:42.232847+00:00",
+  "seconds": 0.6550219000200741,
+  "usd": 0
+}

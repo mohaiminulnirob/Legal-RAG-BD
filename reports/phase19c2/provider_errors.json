@@ -1,0 +1,136 @@
+[
+  {
+    "id": "q001_single",
+    "key": "83ffe3dfdc8c7ad6e3c38b80144c0f14e54cf6aaa67caa4b68fda973d83f2c6f",
+    "status": 400,
+    "code": null,
+    "message": null,
+    "artifact": false,
+    "local_schema": null
+  },
+  {
+    "id": "q001_control_original",
+    "key": "1bc40218dbc85c0036353aa5663151b3bdf4ab83f27e3e4c187ecdb43e7da807",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": true,
+    "distinct_span_refs": 1
+  },
+  {
+    "id": "q001_experimental_original",
+    "key": "1bc40218dbc85c0036353aa5663151b3bdf4ab83f27e3e4c187ecdb43e7da807",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": true,
+    "distinct_span_refs": 1
+  },
+  {
+    "id": "q043_memory",
+    "key": "7c6f50121bafe4c18923c385b904b3686b360e952f1c6292604585f2c2b1e2a6",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/type: expected string, but got object",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": true,
+    "distinct_span_refs": 0
+  },
+  {
+    "id": "q048_experimental_original",
+    "key": "2434a3c24417c1a219435440db75d37d40a3c73d4c28a2c41cdc77a1d6544525",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": true,
+    "distinct_span_refs": 2
+  },
+  {
+    "id": "q048_single",
+    "key": "47b76b3ca728f036868cd9ebcae9db1ffbcbbcc18dc3c1248ba8f345f433688f",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/type: expected string, but got object",
+    "artifact": true,
+    "local_schema": false,
+    "violations": [
+      "{'primary': 'NONE', 'secondary': 'NONE', 'text': 'NONE'} is not valid under any of the given schemas",
+      "'answer' is not one of ['uncertainty']",
+      "Additional properties are not allowed ('condition1', 'condition2', 'explanation', 'information' were unexpected)"
+    ]
+  },
+  {
+    "id": "q048_memory",
+    "key": "1fc6a9d7e3b8755b5b8b2b30dabc75431d91b713c8f754eee570071bc65096f0",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition2' does not validate with /properties/response/anyOf/0/properties/condition2/type: expected string, but got object",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": true,
+    "distinct_span_refs": 0
+  },
+  {
+    "id": "q048_control_original",
+    "key": "2434a3c24417c1a219435440db75d37d40a3c73d4c28a2c41cdc77a1d6544525",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": true,
+    "distinct_span_refs": 2
+  },
+  {
+    "id": "q002_control_original",
+    "key": "d1d68391cb5a8c99a72eec369af810c82ba613b108f7ecccbe75ad96aea55302",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": false,
+    "reason": "prose"
+  },
+  {
+    "id": "q002_experimental_original",
+    "key": "d1d68391cb5a8c99a72eec369af810c82ba613b108f7ecccbe75ad96aea55302",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/anyOf/0/type: expected object, but got string",
+    "artifact": true,
+    "local_schema": true,
+    "draft_action": "answer",
+    "draft_guard": false,
+    "reason": "prose"
+  },
+  {
+    "id": "q002_single",
+    "key": "6d2445f50984cab9ebeef444a607c9e0d330b3d9f66436494cffaccb25ce71a8",
+    "status": 400,
+    "code": "json_validate_failed",
+    "message": "Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/response/condition1' does not validate with /properties/response/anyOf/0/properties/condition1/type: expected string, but got object",
+    "artifact": true,
+    "local_schema": false,
+    "violations": [
+      "{'text': 'NONE', 'primary': 'NONE', 'secondary': 'NONE'} is not valid under any of the given schemas",
+      "{'text': 'NONE', 'primary': 'NONE', 'secondary': 'NONE'} is not valid under any of the given schemas",
+      "'answer' is not one of ['uncertainty']",
+      "Additional properties are not allowed ('condition1', 'condition2', 'explanation', 'information' were unexpected)"
+    ]
+  }
+]
