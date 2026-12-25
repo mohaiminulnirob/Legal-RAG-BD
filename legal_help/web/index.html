@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AinPath · Bangladesh legal guide</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="#home" class="brand"><span data-icon="scales"></span>AinPath</a>
+<nav aria-label="Main"><a href="#home">Home</a><a href="#case">Case help</a><a href="#saved"><span data-icon="bookmark"></span>Saved<span id="count"></span></a><button id="about">About</button></nav>
+<button id="aid" class="solid"><span data-icon="phone"></span>Legal aid</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap stage">
+<img src="/court.svg" alt="" class="court">
+<div class="intro"><div class="eyebrow"><i></i>Bangladesh legal guide</div>
+<h1>Find legal help, <em>simply.</em></h1>
+<p>Search Bangladesh laws and explore the sections relevant to you.</p></div>
+<form id="form"><span data-icon="search"></span><input id="query" type="search" aria-label="Search Bangladesh laws" maxlength="400" required placeholder="Search a topic or Act…" autocomplete="off" spellcheck="false"><button class="solid">Search <span data-icon="arrow"></span></button></form>
+<div class="privacy"><span data-icon="lock"></span> Keyword searches stay on this device.</div>
+<a class="caseLink" href="#case">Describe your case for an AI explanation <span data-icon="arrow"></span></a>
+</div></section>
+<div class="wrap content">
+<section id="case" hidden>
+<div class="resultHead"><h2>Describe your situation</h2><a href="#home">Local search</a></div>
+<p>Tell us what happened in Bangladesh and what you want to know. Use roles like “tenant” instead of real names.</p>
+<div class="caseGrid">
+<form id="caseForm" autocomplete="off">
+<div class="resultHead"><label for="scenario">Your case</label><button id="example" type="button">Use example</button></div>
+<textarea id="scenario" maxlength="2400" minlength="15" required spellcheck="false" placeholder="What happened? Where and when? What was agreed, and what is still unclear?"></textarea>
+<div class="counter"><button type="button" id="clear">Clear case</button><span id="length">0 / 2400</span></div>
+<p id="config" role="status"></p>
+<label class="consent"><input type="checkbox" id="consent" required>I removed personal details and agree to send this case and retrieved excerpts to Groq for AI processing.</label>
+<button class="solid" id="ask" disabled>Get an explanation <span data-icon="arrow"></span></button>
+</form>
+<section id="response" aria-live="polite" aria-busy="false"></section>
+</div>
+<p class="warning"><strong>AI can make mistakes.</strong> References show the retrieved text. They cannot establish that the interpretation is correct or the law is current. Confirm any decision or deadline with a qualified Bangladesh lawyer. <button id="support">Contact legal aid</button></p>
+</section>
+<section id="home">
+<h2>Browse by topic</h2><div id="topics"></div>
+<div class="lower"><section><h2>Common questions</h2><div id="popular"></div></section>
+<aside><span data-icon="headset"></span><h3>Need to speak to someone?</h3><p>Reach Bangladesh’s national legal aid helpline for personal guidance.</p>
+<button id="call">Call 16699 <span data-icon="diagonal"></span></button></aside></div>
+</section>
+<section id="list" hidden><div class="resultHead"><h2 id="heading" tabindex="-1"></h2><a href="#home">Back to home</a></div>
+<p id="note"></p><div id="rows" aria-live="polite"></div></section>
+</div></main>
+<footer class="wrap"><span data-icon="info"></span>For information only. Verify current law with a qualified Bangladesh lawyer.</footer>
+<dialog id="modal" aria-labelledby="title"><div class="modalHead"><h2 id="title"></h2><button aria-label="Close" id="close"><span data-icon="close"></span></button></div><div id="detail"></div></dialog>
+</body></html>
